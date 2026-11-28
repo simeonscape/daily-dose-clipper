@@ -126,6 +126,9 @@
     ],
     "2939917221": [
       5153.53
+    ],
+    "2943252066": [
+      7812.0
     ]
   },
   "posted": [
@@ -1089,6 +1092,28 @@
       "hook": "NO WAY THIS IS REAL",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "ohnepixel",
+      "moment": "2943252066",
+      "t": 7812.0,
+      "score": 1068,
+      "viral": 0.5939,
+      "source": "clips",
+      "video_id": "V6Nrlhp7P-Q",
+      "title": "Set influencer on fire and threw her off xD (ohnepixel) \ud83d\ude33",
+      "clip_title": "Set influencer on fire and threw her off xD",
+      "clip_ids": [
+        "AnimatedTriumphantMonkeyTwitchRPG-ChAhSNxiNA4_wa9D"
+      ],
+      "day": "2026-11-28",
+      "at": "2026-11-28T23:00:04+00:00",
+      "slot": "2026-11-28T23:00:00+00:00",
+      "quota_day": "2026-11-28",
+      "layout": "split",
+      "hook": "CHAT WAS SPEECHLESS",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -1157,7 +1182,8 @@
     "CredulousImpartialClipzRiPepperonis-FdhShoYHhgzvc1Kh",
     "BlueBlitheMarjoramWoofer-ZSasg_aIiI5hO6pA",
     "TangibleCoyTarsierMVGame-dMIUS7zj_yw38lp9",
-    "VibrantSuspiciousGullSeemsGood-z1mukVMoerRPEK9w"
+    "VibrantSuspiciousGullSeemsGood-z1mukVMoerRPEK9w",
+    "AnimatedTriumphantMonkeyTwitchRPG-ChAhSNxiNA4_wa9D"
   ],
   "rejected": []
 }
