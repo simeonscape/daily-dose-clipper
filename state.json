@@ -123,6 +123,9 @@
     ],
     "2942754066": [
       513.19
+    ],
+    "2939917221": [
+      5153.53
     ]
   },
   "posted": [
@@ -1064,6 +1067,28 @@
       "hook": "NICE SCOOTER",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "TypicalGamer",
+      "moment": "2939917221",
+      "t": 5153.53,
+      "score": 1833,
+      "viral": 0.3208,
+      "source": "clips",
+      "video_id": "s3PSnBbwj04",
+      "title": "Nobody saw this coming (TypicalGamer)",
+      "clip_title": "LMFAOOO",
+      "clip_ids": [
+        "VibrantSuspiciousGullSeemsGood-z1mukVMoerRPEK9w"
+      ],
+      "day": "2026-11-28",
+      "at": "2026-11-28T21:00:02+00:00",
+      "slot": "2026-11-28T21:00:00+00:00",
+      "quota_day": "2026-11-28",
+      "layout": "split",
+      "hook": "NO WAY THIS IS REAL",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -1131,7 +1156,8 @@
     "WrongDeadBubbleteaImGlitch-p5Ab6ItFQKshiBQl",
     "CredulousImpartialClipzRiPepperonis-FdhShoYHhgzvc1Kh",
     "BlueBlitheMarjoramWoofer-ZSasg_aIiI5hO6pA",
-    "TangibleCoyTarsierMVGame-dMIUS7zj_yw38lp9"
+    "TangibleCoyTarsierMVGame-dMIUS7zj_yw38lp9",
+    "VibrantSuspiciousGullSeemsGood-z1mukVMoerRPEK9w"
   ],
   "rejected": []
 }
