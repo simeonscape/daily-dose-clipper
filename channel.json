@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T14:45:00+00:00",
+  "updated": "2026-11-28T15:43:14+00:00",
   "timezone": "America/New_York",
   "today": "2026-11-28",
   "post_times": [
@@ -17,11 +17,40 @@
     "url": "https://www.youtube.com/channel/UCi-m2DxOpVMscZFNbVjfibg",
     "subscribers": 1,
     "subscribers_hidden": false,
-    "views": 431,
-    "videos": 49
+    "views": 464,
+    "videos": 50
   },
-  "today_videos": [],
+  "today_videos": [
+    {
+      "id": "R1zRUiInB8I",
+      "title": "Wwww kai (Kai Cenat) 😳",
+      "published": "2026-11-28T15:00:28Z",
+      "thumbnail": "https://i.ytimg.com/vi/R1zRUiInB8I/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/R1zRUiInB8I",
+      "privacy": "public",
+      "duration": "PT42S",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "streamer": "Kai Cenat",
+      "day": "2026-11-28"
+    }
+  ],
   "recent": [
+    {
+      "id": "R1zRUiInB8I",
+      "title": "Wwww kai (Kai Cenat) 😳",
+      "published": "2026-11-28T15:00:28Z",
+      "thumbnail": "https://i.ytimg.com/vi/R1zRUiInB8I/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/R1zRUiInB8I",
+      "privacy": "public",
+      "duration": "PT42S",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "streamer": "Kai Cenat",
+      "day": "2026-11-28"
+    },
     {
       "id": "7sL5nsmj2Aw",
       "title": "HOLY CHECKMATE (Jynxzi) 😳",
@@ -30,7 +59,7 @@
       "url": "https://youtube.com/shorts/7sL5nsmj2Aw",
       "privacy": "public",
       "duration": "PT30S",
-      "views": 3,
+      "views": 4,
       "likes": 1,
       "comments": 1,
       "streamer": "Jynxzi",
@@ -226,7 +255,7 @@
       "url": "https://youtube.com/shorts/1aEoso0KDbI",
       "privacy": "public",
       "duration": "PT55S",
-      "views": 2,
+      "views": 1,
       "likes": 0,
       "comments": 1,
       "streamer": "Kai Cenat",
@@ -286,20 +315,6 @@
       "likes": 1,
       "comments": 1,
       "streamer": "CaseOh",
-      "day": "2026-11-24"
-    },
-    {
-      "id": "e6eQbP3NuIo",
-      "title": "Kai wildn (Kai Cenat) 😂",
-      "published": "2026-11-24T17:00:25Z",
-      "thumbnail": "https://i.ytimg.com/vi/e6eQbP3NuIo/mqdefault.jpg",
-      "url": "https://youtube.com/shorts/e6eQbP3NuIo",
-      "privacy": "public",
-      "duration": "PT48S",
-      "views": 1,
-      "likes": 1,
-      "comments": 1,
-      "streamer": "Kai Cenat",
       "day": "2026-11-24"
     }
   ]
