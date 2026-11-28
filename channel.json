@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T17:41:24+00:00",
+  "updated": "2026-11-28T18:43:06+00:00",
   "timezone": "America/New_York",
   "today": "2026-11-28",
   "post_times": [
@@ -18,9 +18,23 @@
     "subscribers": 1,
     "subscribers_hidden": false,
     "views": 464,
-    "videos": 50
+    "videos": 51
   },
   "today_videos": [
+    {
+      "id": "hDpZWZD4Wtc",
+      "title": "Nice scooter (CaseOh) 😳",
+      "published": "2026-11-28T18:00:27Z",
+      "thumbnail": "https://i.ytimg.com/vi/hDpZWZD4Wtc/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/hDpZWZD4Wtc",
+      "privacy": "public",
+      "duration": "PT30S",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "streamer": "CaseOh",
+      "day": "2026-11-28"
+    },
     {
       "id": "R1zRUiInB8I",
       "title": "Wwww kai (Kai Cenat) 😳",
@@ -37,6 +51,20 @@
     }
   ],
   "recent": [
+    {
+      "id": "hDpZWZD4Wtc",
+      "title": "Nice scooter (CaseOh) 😳",
+      "published": "2026-11-28T18:00:27Z",
+      "thumbnail": "https://i.ytimg.com/vi/hDpZWZD4Wtc/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/hDpZWZD4Wtc",
+      "privacy": "public",
+      "duration": "PT30S",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "streamer": "CaseOh",
+      "day": "2026-11-28"
+    },
     {
       "id": "R1zRUiInB8I",
       "title": "Wwww kai (Kai Cenat) 😳",
@@ -301,20 +329,6 @@
       "likes": 1,
       "comments": 1,
       "streamer": "TypicalGamer",
-      "day": "2026-11-24"
-    },
-    {
-      "id": "JpUI1avHZtg",
-      "title": "Get away (CaseOh) 😂",
-      "published": "2026-11-24T20:00:22Z",
-      "thumbnail": "https://i.ytimg.com/vi/JpUI1avHZtg/mqdefault.jpg",
-      "url": "https://youtube.com/shorts/JpUI1avHZtg",
-      "privacy": "public",
-      "duration": "PT27S",
-      "views": 7,
-      "likes": 1,
-      "comments": 1,
-      "streamer": "CaseOh",
       "day": "2026-11-24"
     }
   ]
