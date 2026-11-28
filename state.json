@@ -76,7 +76,8 @@
       17367.02
     ],
     "2937666104": [
-      2604.0
+      2604.0,
+      6420.0
     ],
     "2938664561": [
       9334.26
@@ -1040,6 +1041,29 @@
       "hook": "WWWW KAI",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "CaseOh",
+      "moment": "2937666104",
+      "t": 6420.0,
+      "score": 13739,
+      "viral": 0.3787,
+      "source": "clips",
+      "video_id": "hDpZWZD4Wtc",
+      "title": "Nice scooter (CaseOh) \ud83d\ude33",
+      "clip_title": "nice scooter",
+      "clip_ids": [
+        "BlueBlitheMarjoramWoofer-ZSasg_aIiI5hO6pA",
+        "TangibleCoyTarsierMVGame-dMIUS7zj_yw38lp9"
+      ],
+      "day": "2026-11-28",
+      "at": "2026-11-28T18:00:02+00:00",
+      "slot": "2026-11-28T18:00:00+00:00",
+      "quota_day": "2026-11-28",
+      "layout": "split",
+      "hook": "NICE SCOOTER",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -1105,7 +1129,9 @@
     "CogentHorribleRavenBlargNaut-89E8wCkc8RKc452N",
     "BreakableWimpyStarlingFutureMan-8I8IqOwAd2RtZEY2",
     "WrongDeadBubbleteaImGlitch-p5Ab6ItFQKshiBQl",
-    "CredulousImpartialClipzRiPepperonis-FdhShoYHhgzvc1Kh"
+    "CredulousImpartialClipzRiPepperonis-FdhShoYHhgzvc1Kh",
+    "BlueBlitheMarjoramWoofer-ZSasg_aIiI5hO6pA",
+    "TangibleCoyTarsierMVGame-dMIUS7zj_yw38lp9"
   ],
   "rejected": []
 }
