@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T20:43:27+00:00",
+  "updated": "2026-11-28T21:41:48+00:00",
   "timezone": "America/New_York",
   "today": "2026-11-28",
   "post_times": [
@@ -18,9 +18,23 @@
     "subscribers": 1,
     "subscribers_hidden": false,
     "views": 464,
-    "videos": 51
+    "videos": 52
   },
   "today_videos": [
+    {
+      "id": "s3PSnBbwj04",
+      "title": "Nobody saw this coming (TypicalGamer)",
+      "published": "2026-11-28T21:00:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/s3PSnBbwj04/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/s3PSnBbwj04",
+      "privacy": "public",
+      "duration": "PT28S",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "streamer": "TypicalGamer",
+      "day": "2026-11-28"
+    },
     {
       "id": "hDpZWZD4Wtc",
       "title": "Nice scooter (CaseOh) 😳",
@@ -51,6 +65,20 @@
     }
   ],
   "recent": [
+    {
+      "id": "s3PSnBbwj04",
+      "title": "Nobody saw this coming (TypicalGamer)",
+      "published": "2026-11-28T21:00:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/s3PSnBbwj04/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/s3PSnBbwj04",
+      "privacy": "public",
+      "duration": "PT28S",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "streamer": "TypicalGamer",
+      "day": "2026-11-28"
+    },
     {
       "id": "hDpZWZD4Wtc",
       "title": "Nice scooter (CaseOh) 😳",
@@ -101,7 +129,7 @@
       "url": "https://youtube.com/shorts/DNDfStMaiQA",
       "privacy": "public",
       "duration": "PT21S",
-      "views": 4,
+      "views": 5,
       "likes": 1,
       "comments": 1,
       "streamer": "ohnepixel",
@@ -315,20 +343,6 @@
       "likes": 0,
       "comments": 1,
       "streamer": "ohnepixel",
-      "day": "2026-11-24"
-    },
-    {
-      "id": "GNwuckdozmg",
-      "title": "Typical gamer finds unknown island with a lost phone on it (TypicalGamer) 😳",
-      "published": "2026-11-24T22:00:22Z",
-      "thumbnail": "https://i.ytimg.com/vi/GNwuckdozmg/mqdefault.jpg",
-      "url": "https://youtube.com/shorts/GNwuckdozmg",
-      "privacy": "public",
-      "duration": "PT30S",
-      "views": 8,
-      "likes": 1,
-      "comments": 1,
-      "streamer": "TypicalGamer",
       "day": "2026-11-24"
     }
   ]
