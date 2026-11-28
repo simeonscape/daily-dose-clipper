@@ -119,6 +119,9 @@
     ],
     "2941757172": [
       7505.0
+    ],
+    "2942754066": [
+      513.19
     ]
   },
   "posted": [
@@ -1015,6 +1018,28 @@
       "hook": "HOLY CHECKMATE",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "Kai Cenat",
+      "moment": "2942754066",
+      "t": 513.19,
+      "score": 3042,
+      "viral": 0.4204,
+      "source": "clips",
+      "video_id": "R1zRUiInB8I",
+      "title": "Wwww kai (Kai Cenat) \ud83d\ude33",
+      "clip_title": "wwww kai",
+      "clip_ids": [
+        "CredulousImpartialClipzRiPepperonis-FdhShoYHhgzvc1Kh"
+      ],
+      "day": "2026-11-28",
+      "at": "2026-11-28T15:00:02+00:00",
+      "slot": "2026-11-28T15:00:00+00:00",
+      "quota_day": "2026-11-28",
+      "layout": "split",
+      "hook": "WWWW KAI",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -1079,7 +1104,8 @@
     "EntertainingArtisticPuffinJKanStyle-sa4sq_vfsuzt0vZI",
     "CogentHorribleRavenBlargNaut-89E8wCkc8RKc452N",
     "BreakableWimpyStarlingFutureMan-8I8IqOwAd2RtZEY2",
-    "WrongDeadBubbleteaImGlitch-p5Ab6ItFQKshiBQl"
+    "WrongDeadBubbleteaImGlitch-p5Ab6ItFQKshiBQl",
+    "CredulousImpartialClipzRiPepperonis-FdhShoYHhgzvc1Kh"
   ],
   "rejected": []
 }
