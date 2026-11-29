@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T20:46:00+00:00",
+  "updated": "2026-11-29T21:43:53+00:00",
   "timezone": "America/New_York",
   "today": "2026-11-29",
   "post_times": [
@@ -18,9 +18,23 @@
     "subscribers": 1,
     "subscribers_hidden": false,
     "views": 491,
-    "videos": 56
+    "videos": 57
   },
   "today_videos": [
+    {
+      "id": "CRu0I3YUWME",
+      "title": "Best output (TypicalGamer) 😳",
+      "published": "2026-11-29T21:00:33Z",
+      "thumbnail": "https://i.ytimg.com/vi/CRu0I3YUWME/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/CRu0I3YUWME",
+      "privacy": "public",
+      "duration": "PT30S",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "streamer": "TypicalGamer",
+      "day": "2026-11-29"
+    },
     {
       "id": "SJFyhCexkjM",
       "title": "Is it (CaseOh) 😳",
@@ -51,6 +65,20 @@
     }
   ],
   "recent": [
+    {
+      "id": "CRu0I3YUWME",
+      "title": "Best output (TypicalGamer) 😳",
+      "published": "2026-11-29T21:00:33Z",
+      "thumbnail": "https://i.ytimg.com/vi/CRu0I3YUWME/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/CRu0I3YUWME",
+      "privacy": "public",
+      "duration": "PT30S",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "streamer": "TypicalGamer",
+      "day": "2026-11-29"
+    },
     {
       "id": "SJFyhCexkjM",
       "title": "Is it (CaseOh) 😳",
@@ -87,7 +115,7 @@
       "url": "https://youtube.com/shorts/I31F_AW1ujM",
       "privacy": "public",
       "duration": "PT30S",
-      "views": 5,
+      "views": 4,
       "likes": 0,
       "comments": 1,
       "streamer": "Jynxzi",
@@ -315,20 +343,6 @@
       "likes": 0,
       "comments": 1,
       "streamer": "ohnepixel",
-      "day": "2026-11-25"
-    },
-    {
-      "id": "Nvfeq5up-QI",
-      "title": "Pirate token in gta 6 (TypicalGamer) 😳",
-      "published": "2026-11-25T22:00:40Z",
-      "thumbnail": "https://i.ytimg.com/vi/Nvfeq5up-QI/mqdefault.jpg",
-      "url": "https://youtube.com/shorts/Nvfeq5up-QI",
-      "privacy": "public",
-      "duration": "PT30S",
-      "views": 10,
-      "likes": 0,
-      "comments": 1,
-      "streamer": "TypicalGamer",
       "day": "2026-11-25"
     }
   ]
