@@ -135,6 +135,9 @@
     ],
     "2942559633": [
       1853.0
+    ],
+    "2938342600": [
+      19573.19
     ]
   },
   "posted": [
@@ -1209,6 +1212,29 @@
       "hook": "BEST OUTPUT",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "ohnepixel",
+      "moment": "2938342600",
+      "t": 19573.19,
+      "score": 8321,
+      "viral": 0.5965,
+      "source": "clips",
+      "video_id": "MRr1PhPqvD4",
+      "title": "Double dih (ohnepixel) \ud83d\ude33",
+      "clip_title": "Double dih",
+      "clip_ids": [
+        "ApatheticEvilStingrayPeteZaroll-AWyD3X4rcA4LCxAu",
+        "EnergeticArbitrarySquirrelDoritosChip-n3lt2tw-JSC6usvg"
+      ],
+      "day": "2026-11-29",
+      "at": "2026-11-29T23:00:02+00:00",
+      "slot": "2026-11-29T23:00:00+00:00",
+      "quota_day": "2026-11-29",
+      "layout": "split",
+      "hook": "DOUBLE DIH",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -1283,7 +1309,9 @@
     "BitterStylishLemurSSSsss-bthG6IGi-VdPRf1u",
     "OutstandingPoorMuleTooSpicy-EPG7Mkqz0hYMboIi",
     "CuriousGleamingEggplantKevinTurtle-DMbLt9FD5xWR0ssn",
-    "CautiousSlipperyBarracudaAsianGlow-KWOMmeFV-TyAhOw-"
+    "CautiousSlipperyBarracudaAsianGlow-KWOMmeFV-TyAhOw-",
+    "ApatheticEvilStingrayPeteZaroll-AWyD3X4rcA4LCxAu",
+    "EnergeticArbitrarySquirrelDoritosChip-n3lt2tw-JSC6usvg"
   ],
   "rejected": []
 }
