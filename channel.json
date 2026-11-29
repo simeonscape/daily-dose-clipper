@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T00:57:28+00:00",
+  "updated": "2026-11-29T02:12:45+00:00",
   "timezone": "America/New_York",
   "today": "2026-11-28",
   "post_times": [
@@ -18,9 +18,23 @@
     "subscribers": 1,
     "subscribers_hidden": false,
     "views": 464,
-    "videos": 53
+    "videos": 54
   },
   "today_videos": [
+    {
+      "id": "I31F_AW1ujM",
+      "title": "Jynxzi did NOT expect this 😳",
+      "published": "2026-11-29T02:00:33Z",
+      "thumbnail": "https://i.ytimg.com/vi/I31F_AW1ujM/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/I31F_AW1ujM",
+      "privacy": "public",
+      "duration": "PT30S",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "streamer": "Jynxzi",
+      "day": "2026-11-28"
+    },
     {
       "id": "V6Nrlhp7P-Q",
       "title": "Set influencer on fire and threw her off xD (ohnepixel) 😳",
@@ -79,6 +93,20 @@
     }
   ],
   "recent": [
+    {
+      "id": "I31F_AW1ujM",
+      "title": "Jynxzi did NOT expect this 😳",
+      "published": "2026-11-29T02:00:33Z",
+      "thumbnail": "https://i.ytimg.com/vi/I31F_AW1ujM/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/I31F_AW1ujM",
+      "privacy": "public",
+      "duration": "PT30S",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "streamer": "Jynxzi",
+      "day": "2026-11-28"
+    },
     {
       "id": "V6Nrlhp7P-Q",
       "title": "Set influencer on fire and threw her off xD (ohnepixel) 😳",
@@ -171,7 +199,7 @@
       "url": "https://youtube.com/shorts/2l-bMTt4Y2E",
       "privacy": "public",
       "duration": "PT30S",
-      "views": 7,
+      "views": 8,
       "likes": 1,
       "comments": 1,
       "streamer": "TypicalGamer",
@@ -344,20 +372,6 @@
       "comments": 1,
       "streamer": "Kai Cenat",
       "day": "2026-11-25"
-    },
-    {
-      "id": "C_d0bVYTveM",
-      "title": "Levy sees everything (Jynxzi) 😂",
-      "published": "2026-11-25T02:00:23Z",
-      "thumbnail": "https://i.ytimg.com/vi/C_d0bVYTveM/mqdefault.jpg",
-      "url": "https://youtube.com/shorts/C_d0bVYTveM",
-      "privacy": "public",
-      "duration": "PT33S",
-      "views": 2,
-      "likes": 2,
-      "comments": 1,
-      "streamer": "Jynxzi",
-      "day": "2026-11-24"
     }
   ]
 }
