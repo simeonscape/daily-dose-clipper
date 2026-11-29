@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T17:41:44+00:00",
+  "updated": "2026-11-29T18:45:53+00:00",
   "timezone": "America/New_York",
   "today": "2026-11-29",
   "post_times": [
@@ -17,10 +17,24 @@
     "url": "https://www.youtube.com/channel/UCi-m2DxOpVMscZFNbVjfibg",
     "subscribers": 1,
     "subscribers_hidden": false,
-    "views": 482,
-    "videos": 55
+    "views": 491,
+    "videos": 56
   },
   "today_videos": [
+    {
+      "id": "SJFyhCexkjM",
+      "title": "Is it (CaseOh) 😳",
+      "published": "2026-11-29T18:00:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/SJFyhCexkjM/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/SJFyhCexkjM",
+      "privacy": "public",
+      "duration": "PT38S",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "streamer": "CaseOh",
+      "day": "2026-11-29"
+    },
     {
       "id": "cIIAtj79CSk",
       "title": "Ron and marlon? (Kai Cenat) 😳",
@@ -29,7 +43,7 @@
       "url": "https://youtube.com/shorts/cIIAtj79CSk",
       "privacy": "public",
       "duration": "PT41S",
-      "views": 0,
+      "views": 3,
       "likes": 0,
       "comments": 1,
       "streamer": "Kai Cenat",
@@ -38,6 +52,20 @@
   ],
   "recent": [
     {
+      "id": "SJFyhCexkjM",
+      "title": "Is it (CaseOh) 😳",
+      "published": "2026-11-29T18:00:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/SJFyhCexkjM/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/SJFyhCexkjM",
+      "privacy": "public",
+      "duration": "PT38S",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "streamer": "CaseOh",
+      "day": "2026-11-29"
+    },
+    {
       "id": "cIIAtj79CSk",
       "title": "Ron and marlon? (Kai Cenat) 😳",
       "published": "2026-11-29T15:00:21Z",
@@ -45,7 +73,7 @@
       "url": "https://youtube.com/shorts/cIIAtj79CSk",
       "privacy": "public",
       "duration": "PT41S",
-      "views": 0,
+      "views": 3,
       "likes": 0,
       "comments": 1,
       "streamer": "Kai Cenat",
@@ -101,7 +129,7 @@
       "url": "https://youtube.com/shorts/hDpZWZD4Wtc",
       "privacy": "public",
       "duration": "PT30S",
-      "views": 2,
+      "views": 3,
       "likes": 1,
       "comments": 1,
       "streamer": "CaseOh",
@@ -301,20 +329,6 @@
       "likes": 0,
       "comments": 1,
       "streamer": "TypicalGamer",
-      "day": "2026-11-25"
-    },
-    {
-      "id": "sa8ymSI-aY4",
-      "title": "CaseOh's chat couldn't believe it",
-      "published": "2026-11-25T20:00:31Z",
-      "thumbnail": "https://i.ytimg.com/vi/sa8ymSI-aY4/mqdefault.jpg",
-      "url": "https://youtube.com/shorts/sa8ymSI-aY4",
-      "privacy": "public",
-      "duration": "PT31S",
-      "views": 42,
-      "likes": 0,
-      "comments": 1,
-      "streamer": "CaseOh",
       "day": "2026-11-25"
     }
   ]
