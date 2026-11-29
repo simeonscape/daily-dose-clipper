@@ -91,7 +91,8 @@
       28888.07
     ],
     "2938912600": [
-      482.0
+      482.0,
+      9554.0
     ],
     "2939550825": [
       20842.98
@@ -1186,6 +1187,28 @@
       "hook": "IS IT",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "TypicalGamer",
+      "moment": "2938912600",
+      "t": 9554.0,
+      "score": 705,
+      "viral": 0.2966,
+      "source": "clips",
+      "video_id": "CRu0I3YUWME",
+      "title": "Best output (TypicalGamer) \ud83d\ude33",
+      "clip_title": "best output",
+      "clip_ids": [
+        "CautiousSlipperyBarracudaAsianGlow-KWOMmeFV-TyAhOw-"
+      ],
+      "day": "2026-11-29",
+      "at": "2026-11-29T21:00:03+00:00",
+      "slot": "2026-11-29T21:00:00+00:00",
+      "quota_day": "2026-11-29",
+      "layout": "pip",
+      "hook": "BEST OUTPUT",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -1259,7 +1282,8 @@
     "DeadSpikyDonkeyRuleFive-e0GrGpXt9WjyBYQD",
     "BitterStylishLemurSSSsss-bthG6IGi-VdPRf1u",
     "OutstandingPoorMuleTooSpicy-EPG7Mkqz0hYMboIi",
-    "CuriousGleamingEggplantKevinTurtle-DMbLt9FD5xWR0ssn"
+    "CuriousGleamingEggplantKevinTurtle-DMbLt9FD5xWR0ssn",
+    "CautiousSlipperyBarracudaAsianGlow-KWOMmeFV-TyAhOw-"
   ],
   "rejected": []
 }
