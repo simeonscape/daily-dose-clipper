@@ -83,7 +83,8 @@
       9334.26
     ],
     "2939504732": [
-      10848.58
+      10848.58,
+      17448.28
     ],
     "2938655753": [
       28888.07
@@ -1139,6 +1140,28 @@
       "hook": "HE DIDN'T EXPECT THIS",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "Kai Cenat",
+      "moment": "2939504732",
+      "t": 17448.28,
+      "score": 5632,
+      "viral": 0.3606,
+      "source": "clips",
+      "video_id": "cIIAtj79CSk",
+      "title": "Ron and marlon? (Kai Cenat) \ud83d\ude33",
+      "clip_title": "ron and marlon?",
+      "clip_ids": [
+        "BitterStylishLemurSSSsss-bthG6IGi-VdPRf1u"
+      ],
+      "day": "2026-11-29",
+      "at": "2026-11-29T15:00:02+00:00",
+      "slot": "2026-11-29T15:00:00+00:00",
+      "quota_day": "2026-11-29",
+      "layout": "split",
+      "hook": "RON AND MARLON?",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -1209,7 +1232,8 @@
     "TangibleCoyTarsierMVGame-dMIUS7zj_yw38lp9",
     "VibrantSuspiciousGullSeemsGood-z1mukVMoerRPEK9w",
     "AnimatedTriumphantMonkeyTwitchRPG-ChAhSNxiNA4_wa9D",
-    "DeadSpikyDonkeyRuleFive-e0GrGpXt9WjyBYQD"
+    "DeadSpikyDonkeyRuleFive-e0GrGpXt9WjyBYQD",
+    "BitterStylishLemurSSSsss-bthG6IGi-VdPRf1u"
   ],
   "rejected": []
 }
