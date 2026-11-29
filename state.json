@@ -77,7 +77,8 @@
     ],
     "2937666104": [
       2604.0,
-      6420.0
+      6420.0,
+      8907.9
     ],
     "2938664561": [
       9334.26
@@ -1162,6 +1163,29 @@
       "hook": "RON AND MARLON?",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "CaseOh",
+      "moment": "2937666104",
+      "t": 8907.9,
+      "score": 8456,
+      "viral": 0.4046,
+      "source": "clips",
+      "video_id": "SJFyhCexkjM",
+      "title": "Is it (CaseOh) \ud83d\ude33",
+      "clip_title": "is it",
+      "clip_ids": [
+        "OutstandingPoorMuleTooSpicy-EPG7Mkqz0hYMboIi",
+        "CuriousGleamingEggplantKevinTurtle-DMbLt9FD5xWR0ssn"
+      ],
+      "day": "2026-11-29",
+      "at": "2026-11-29T18:00:02+00:00",
+      "slot": "2026-11-29T18:00:00+00:00",
+      "quota_day": "2026-11-29",
+      "layout": "split",
+      "hook": "IS IT",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -1233,7 +1257,9 @@
     "VibrantSuspiciousGullSeemsGood-z1mukVMoerRPEK9w",
     "AnimatedTriumphantMonkeyTwitchRPG-ChAhSNxiNA4_wa9D",
     "DeadSpikyDonkeyRuleFive-e0GrGpXt9WjyBYQD",
-    "BitterStylishLemurSSSsss-bthG6IGi-VdPRf1u"
+    "BitterStylishLemurSSSsss-bthG6IGi-VdPRf1u",
+    "OutstandingPoorMuleTooSpicy-EPG7Mkqz0hYMboIi",
+    "CuriousGleamingEggplantKevinTurtle-DMbLt9FD5xWR0ssn"
   ],
   "rejected": []
 }
