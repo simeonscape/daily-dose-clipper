@@ -1,7 +1,7 @@
 {
-  "updated": "2026-11-29T04:35:13+00:00",
+  "updated": "2026-11-29T05:55:40+00:00",
   "timezone": "America/New_York",
-  "today": "2026-11-28",
+  "today": "2026-11-29",
   "post_times": [
     "12:00",
     "14:00",
@@ -20,78 +20,7 @@
     "views": 482,
     "videos": 54
   },
-  "today_videos": [
-    {
-      "id": "I31F_AW1ujM",
-      "title": "Jynxzi did NOT expect this 😳",
-      "published": "2026-11-29T02:00:33Z",
-      "thumbnail": "https://i.ytimg.com/vi/I31F_AW1ujM/mqdefault.jpg",
-      "url": "https://youtube.com/shorts/I31F_AW1ujM",
-      "privacy": "public",
-      "duration": "PT30S",
-      "views": 0,
-      "likes": 0,
-      "comments": 1,
-      "streamer": "Jynxzi",
-      "day": "2026-11-28"
-    },
-    {
-      "id": "V6Nrlhp7P-Q",
-      "title": "Set influencer on fire and threw her off xD (ohnepixel) 😳",
-      "published": "2026-11-28T23:00:40Z",
-      "thumbnail": "https://i.ytimg.com/vi/V6Nrlhp7P-Q/mqdefault.jpg",
-      "url": "https://youtube.com/shorts/V6Nrlhp7P-Q",
-      "privacy": "public",
-      "duration": "PT1M",
-      "views": 0,
-      "likes": 0,
-      "comments": 1,
-      "streamer": "ohnepixel",
-      "day": "2026-11-28"
-    },
-    {
-      "id": "s3PSnBbwj04",
-      "title": "Nobody saw this coming (TypicalGamer)",
-      "published": "2026-11-28T21:00:26Z",
-      "thumbnail": "https://i.ytimg.com/vi/s3PSnBbwj04/mqdefault.jpg",
-      "url": "https://youtube.com/shorts/s3PSnBbwj04",
-      "privacy": "public",
-      "duration": "PT28S",
-      "views": 0,
-      "likes": 0,
-      "comments": 1,
-      "streamer": "TypicalGamer",
-      "day": "2026-11-28"
-    },
-    {
-      "id": "hDpZWZD4Wtc",
-      "title": "Nice scooter (CaseOh) 😳",
-      "published": "2026-11-28T18:00:27Z",
-      "thumbnail": "https://i.ytimg.com/vi/hDpZWZD4Wtc/mqdefault.jpg",
-      "url": "https://youtube.com/shorts/hDpZWZD4Wtc",
-      "privacy": "public",
-      "duration": "PT30S",
-      "views": 0,
-      "likes": 0,
-      "comments": 1,
-      "streamer": "CaseOh",
-      "day": "2026-11-28"
-    },
-    {
-      "id": "R1zRUiInB8I",
-      "title": "Wwww kai (Kai Cenat) 😳",
-      "published": "2026-11-28T15:00:28Z",
-      "thumbnail": "https://i.ytimg.com/vi/R1zRUiInB8I/mqdefault.jpg",
-      "url": "https://youtube.com/shorts/R1zRUiInB8I",
-      "privacy": "public",
-      "duration": "PT42S",
-      "views": 0,
-      "likes": 0,
-      "comments": 1,
-      "streamer": "Kai Cenat",
-      "day": "2026-11-28"
-    }
-  ],
+  "today_videos": [],
   "recent": [
     {
       "id": "I31F_AW1ujM",
