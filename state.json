@@ -143,6 +143,9 @@
     ],
     "2944963551": [
       13723.37
+    ],
+    "2944114876": [
+      1128.95
     ]
   },
   "posted": [
@@ -1306,6 +1309,28 @@
       "hook": "CASEOH DIED",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "TypicalGamer",
+      "moment": "2944114876",
+      "t": 1128.95,
+      "score": 1573,
+      "viral": 0.3565,
+      "source": "clips",
+      "video_id": "FsoLd0qqix0",
+      "title": "Oatley Baseball (TypicalGamer) \ud83d\ude33",
+      "clip_title": "Oatley Baseball",
+      "clip_ids": [
+        "RoundPlainLouseCoolCat-SFBanKMPUJAvUOgD"
+      ],
+      "day": "2026-11-30",
+      "at": "2026-11-30T22:00:02+00:00",
+      "slot": "2026-11-30T22:00:00+00:00",
+      "quota_day": "2026-11-30",
+      "layout": "pip",
+      "hook": "OATLEY BASEBALL",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -1385,7 +1410,8 @@
     "EnergeticArbitrarySquirrelDoritosChip-n3lt2tw-JSC6usvg",
     "SparklingDeliciousElephantDuDudu-7ZtEIG3eWcRoA8BV",
     "VainHilariousWallabyCclamChamp-iX7auG-nIhQ_TD4D",
-    "UnusualSingleKoupreyPipeHype-Zb4A-aeSjFGo-ij_"
+    "UnusualSingleKoupreyPipeHype-Zb4A-aeSjFGo-ij_",
+    "RoundPlainLouseCoolCat-SFBanKMPUJAvUOgD"
   ],
   "rejected": []
 }
