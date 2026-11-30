@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T17:04:43+00:00",
+  "updated": "2026-11-30T18:26:47+00:00",
   "timezone": "America/New_York",
   "today": "2026-11-30",
   "post_times": [
@@ -17,7 +17,7 @@
     "url": "https://www.youtube.com/channel/UCi-m2DxOpVMscZFNbVjfibg",
     "subscribers": 1,
     "subscribers_hidden": false,
-    "views": 525,
+    "views": 535,
     "videos": 60
   },
   "today_videos": [
@@ -115,7 +115,7 @@
       "url": "https://youtube.com/shorts/cIIAtj79CSk",
       "privacy": "public",
       "duration": "PT41S",
-      "views": 3,
+      "views": 2,
       "likes": 0,
       "comments": 1,
       "streamer": "Kai Cenat",
