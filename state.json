@@ -140,6 +140,9 @@
     ],
     "2938342600": [
       19573.19
+    ],
+    "2944963551": [
+      13723.37
     ]
   },
   "posted": [
@@ -1281,6 +1284,28 @@
       "hook": "WAIT FOR IT",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "CaseOh",
+      "moment": "2944963551",
+      "t": 13723.37,
+      "score": 2916,
+      "viral": 0.4152,
+      "source": "clips",
+      "video_id": "VM320gD7LT8",
+      "title": "Caseoh died \ud83d\ude33",
+      "clip_title": "Caseoh died",
+      "clip_ids": [
+        "UnusualSingleKoupreyPipeHype-Zb4A-aeSjFGo-ij_"
+      ],
+      "day": "2026-11-30",
+      "at": "2026-11-30T19:00:02+00:00",
+      "slot": "2026-11-30T19:00:00+00:00",
+      "quota_day": "2026-11-30",
+      "layout": "split",
+      "hook": "CASEOH DIED",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -1359,7 +1384,8 @@
     "ApatheticEvilStingrayPeteZaroll-AWyD3X4rcA4LCxAu",
     "EnergeticArbitrarySquirrelDoritosChip-n3lt2tw-JSC6usvg",
     "SparklingDeliciousElephantDuDudu-7ZtEIG3eWcRoA8BV",
-    "VainHilariousWallabyCclamChamp-iX7auG-nIhQ_TD4D"
+    "VainHilariousWallabyCclamChamp-iX7auG-nIhQ_TD4D",
+    "UnusualSingleKoupreyPipeHype-Zb4A-aeSjFGo-ij_"
   ],
   "rejected": []
 }
