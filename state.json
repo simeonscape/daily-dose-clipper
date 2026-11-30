@@ -36,7 +36,8 @@
       30913.84,
       10355.0,
       22405.0,
-      30379.0
+      30379.0,
+      124481.0
     ],
     "2931106673": [
       7061.0
@@ -1258,6 +1259,28 @@
       "hook": "JYNXZI CHECKS ON NICKEH30",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "Kai Cenat",
+      "moment": "2932305259",
+      "t": 124481.0,
+      "score": 2063,
+      "viral": 0.37,
+      "source": "clips",
+      "video_id": "bRA9CewyTwY",
+      "title": "Kai Cenat's chat couldn't believe it",
+      "clip_title": "kkkkkkk",
+      "clip_ids": [
+        "VainHilariousWallabyCclamChamp-iX7auG-nIhQ_TD4D"
+      ],
+      "day": "2026-11-30",
+      "at": "2026-11-30T17:00:02+00:00",
+      "slot": "2026-11-30T17:00:00+00:00",
+      "quota_day": "2026-11-30",
+      "layout": "split",
+      "hook": "WAIT FOR IT",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -1335,7 +1358,8 @@
     "CautiousSlipperyBarracudaAsianGlow-KWOMmeFV-TyAhOw-",
     "ApatheticEvilStingrayPeteZaroll-AWyD3X4rcA4LCxAu",
     "EnergeticArbitrarySquirrelDoritosChip-n3lt2tw-JSC6usvg",
-    "SparklingDeliciousElephantDuDudu-7ZtEIG3eWcRoA8BV"
+    "SparklingDeliciousElephantDuDudu-7ZtEIG3eWcRoA8BV",
+    "VainHilariousWallabyCclamChamp-iX7auG-nIhQ_TD4D"
   ],
   "rejected": []
 }
