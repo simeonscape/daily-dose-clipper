@@ -81,7 +81,8 @@
       8907.9
     ],
     "2938664561": [
-      9334.26
+      9334.26,
+      20715.0
     ],
     "2939504732": [
       10848.58,
@@ -1235,6 +1236,28 @@
       "hook": "DOUBLE DIH",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "Jynxzi",
+      "moment": "2938664561",
+      "t": 20715.0,
+      "score": 16999,
+      "viral": 0.3767,
+      "source": "clips",
+      "video_id": "-9-A143nreU",
+      "title": "Jynxzi checks on nickeh30 \ud83d\ude33",
+      "clip_title": "jynxzi checks on nickeh30",
+      "clip_ids": [
+        "SparklingDeliciousElephantDuDudu-7ZtEIG3eWcRoA8BV"
+      ],
+      "day": "2026-11-30",
+      "at": "2026-11-30T02:00:03+00:00",
+      "slot": "2026-11-30T02:00:00+00:00",
+      "quota_day": "2026-11-29",
+      "layout": "split",
+      "hook": "JYNXZI CHECKS ON NICKEH30",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -1311,7 +1334,8 @@
     "CuriousGleamingEggplantKevinTurtle-DMbLt9FD5xWR0ssn",
     "CautiousSlipperyBarracudaAsianGlow-KWOMmeFV-TyAhOw-",
     "ApatheticEvilStingrayPeteZaroll-AWyD3X4rcA4LCxAu",
-    "EnergeticArbitrarySquirrelDoritosChip-n3lt2tw-JSC6usvg"
+    "EnergeticArbitrarySquirrelDoritosChip-n3lt2tw-JSC6usvg",
+    "SparklingDeliciousElephantDuDudu-7ZtEIG3eWcRoA8BV"
   ],
   "rejected": []
 }
