@@ -162,7 +162,7 @@ live:
   min_reactions: 8       # and at least this many reaction messages
   skip_start_min: 5      # ignore the first minutes of a stream (everybody saying hello)
 
-# quality: leave out for the best (source) quality
+# video_quality: leave out for the best (source) quality, or e.g. 720p60
 whisper_model: small   # tiny / base / small / medium (bigger = better subtitles, slower)
 privacy: public        # set to private to check videos before they go live
 
