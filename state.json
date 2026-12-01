@@ -152,6 +152,9 @@
     ],
     "2944459037": [
       5338.0
+    ],
+    "2945762113": [
+      1380.28
     ]
   },
   "posted": [
@@ -1381,6 +1384,28 @@
       "hook": "NO WAY THIS IS REAL",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "Kai Cenat",
+      "moment": "2945762113",
+      "t": 1380.28,
+      "score": 1622,
+      "viral": 0.439,
+      "source": "clips",
+      "video_id": "1CYT0eOQl8Q",
+      "title": "Kai reacts to Emily as a Tone ambassador (Kai Cenat) \ud83d\ude33",
+      "clip_title": "Kai reacts to Emily as a Tone ambassador",
+      "clip_ids": [
+        "PoorFaithfulAlpacaStrawBeary-gFll7IRweCQwkLVU"
+      ],
+      "day": "2026-12-01",
+      "at": "2026-12-01T19:00:02+00:00",
+      "slot": "2026-12-01T19:00:00+00:00",
+      "quota_day": "2026-12-01",
+      "layout": "pip",
+      "hook": "WAIT FOR IT",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -1463,7 +1488,8 @@
     "UnusualSingleKoupreyPipeHype-Zb4A-aeSjFGo-ij_",
     "RoundPlainLouseCoolCat-SFBanKMPUJAvUOgD",
     "WildDeliciousStarVoteNay-wqeCzYPrB53PbXMg",
-    "CoyImpartialWeaselAsianGlow-WfSlzXJCDoOTatKq"
+    "CoyImpartialWeaselAsianGlow-WfSlzXJCDoOTatKq",
+    "PoorFaithfulAlpacaStrawBeary-gFll7IRweCQwkLVU"
   ],
   "rejected": []
 }
