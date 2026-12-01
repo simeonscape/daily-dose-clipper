@@ -113,6 +113,14 @@ def main():
     for v in videos:
         v["day"] = datetime.fromisoformat(v["published"].replace("Z", "+00:00")).astimezone(tz).date().isoformat()
 
+    # YouTube's own channel view total lags days behind the Shorts (it said 546
+    # while the Shorts had over 3,000), so add up every video's views instead.
+    # Shorts not read this run count with their last saved numbers.
+    days = history.get("days", {})
+    per_video = {k: v[0] for k, v in (days[max(days)]["per_video"] if days else {}).items()}
+    per_video.update({v["id"]: v["views"] for v in videos})
+    yt_views = int(st.get("viewCount", 0))
+
     data = {
         "updated": now.isoformat(timespec="seconds"),
         "timezone": str(tz),
@@ -126,7 +134,8 @@ def main():
             "url": f"https://www.youtube.com/channel/{ch['id']}",
             "subscribers": int(st.get("subscriberCount", 0)),
             "subscribers_hidden": st.get("hiddenSubscriberCount", False),
-            "views": int(st.get("viewCount", 0)),
+            "views": max(yt_views, sum(per_video.values())),
+            "views_youtube_total": yt_views,
             "videos": int(st.get("videoCount", 0)),
         },
         "today_videos": [v for v in videos if v["day"] == today],

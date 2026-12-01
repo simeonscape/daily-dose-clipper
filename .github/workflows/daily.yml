@@ -70,8 +70,11 @@ jobs:
           "$HOME/ffmpeg/bin/ffmpeg" -hide_banner -filters | grep -q subtitles
 
       - name: Install Python packages
-        timeout-minutes: 10
-        run: pip install -r requirements.txt
+        timeout-minutes: 15
+        run: |
+          # PyTorch for the music check, the small CPU-only build (no graphics card on GitHub)
+          pip install --index-url https://download.pytorch.org/whl/cpu torch==2.5.1 torchaudio==2.5.1
+          pip install -r requirements.txt
 
       - name: Install TwitchDownloaderCLI
         env:
@@ -91,6 +94,14 @@ jobs:
         with:
           path: ~/.cache/huggingface
           key: whisper-small
+
+      - name: Cache music-check models
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/panns_data
+            ~/.cache/torch/hub
+          key: music-models-v1
 
       - name: Reuse chats downloaded by earlier runs (only needed when a streamer has no clips)
         uses: actions/cache@v4

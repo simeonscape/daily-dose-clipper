@@ -8,3 +8,6 @@ opencv-python-headless
 numpy
 tzdata
 nudenet
+demucs
+panns-inference
+librosa

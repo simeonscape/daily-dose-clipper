@@ -118,6 +118,17 @@ safety:
   classes: [FEMALE_BREAST_EXPOSED, FEMALE_GENITALIA_EXPOSED, MALE_GENITALIA_EXPOSED,
             BUTTOCKS_EXPOSED, ANUS_EXPOSED]
 
+# Copyrighted music: songs playing on stream get Shorts claimed or muted by
+# YouTube. Every clip is checked (PANNs sound model, free, on GitHub); where
+# music plays, only the voices are kept there (Demucs separates them), so the
+# streamer still talks and reacts but the song is gone. The rest of the clip
+# keeps its sound. Each clip's .json says what was found under "music".
+music:
+  enabled: true
+  threshold: 0.35          # how sure the model must be that music is playing (lower = stricter)
+  min_s: 2                 # ignore music shorter than this many seconds
+  singing_threshold: 0.4   # a singer with nobody talking over them is muted
+
 # Layout per clip (see engine/framing.py):
 #   split - facecam on top, whole screen below (default with a good facecam)
 #   pip   - gameplay big, following the action, small facecam in the corner
