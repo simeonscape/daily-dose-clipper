@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T23:05:35+00:00",
+  "updated": "2026-12-01T00:22:22+00:00",
   "timezone": "America/New_York",
   "today": "2026-11-30",
   "post_times": [
@@ -18,9 +18,23 @@
     "subscribers": 1,
     "subscribers_hidden": false,
     "views": 535,
-    "videos": 62
+    "videos": 63
   },
   "today_videos": [
+    {
+      "id": "X2daLaeQMhA",
+      "title": "OhnePixel zap 😳",
+      "published": "2026-12-01T00:00:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/X2daLaeQMhA/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/X2daLaeQMhA",
+      "privacy": "public",
+      "duration": "PT22S",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "streamer": "ohnepixel",
+      "day": "2026-11-30"
+    },
     {
       "id": "FsoLd0qqix0",
       "title": "Oatley Baseball (TypicalGamer) 😳",
@@ -65,6 +79,20 @@
     }
   ],
   "recent": [
+    {
+      "id": "X2daLaeQMhA",
+      "title": "OhnePixel zap 😳",
+      "published": "2026-12-01T00:00:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/X2daLaeQMhA/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/X2daLaeQMhA",
+      "privacy": "public",
+      "duration": "PT22S",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "streamer": "ohnepixel",
+      "day": "2026-11-30"
+    },
     {
       "id": "FsoLd0qqix0",
       "title": "Oatley Baseball (TypicalGamer) 😳",
@@ -171,7 +199,7 @@
       "url": "https://youtube.com/shorts/cIIAtj79CSk",
       "privacy": "public",
       "duration": "PT41S",
-      "views": 2,
+      "views": 3,
       "likes": 0,
       "comments": 1,
       "streamer": "Kai Cenat",
@@ -329,20 +357,6 @@
       "likes": 0,
       "comments": 1,
       "streamer": "Jynxzi",
-      "day": "2026-11-26"
-    },
-    {
-      "id": "1l-JoR839MI",
-      "title": "Ohne Bricked Up!! (ohnepixel) 😳",
-      "published": "2026-11-27T00:00:22Z",
-      "thumbnail": "https://i.ytimg.com/vi/1l-JoR839MI/mqdefault.jpg",
-      "url": "https://youtube.com/shorts/1l-JoR839MI",
-      "privacy": "public",
-      "duration": "PT59S",
-      "views": 2,
-      "likes": 1,
-      "comments": 1,
-      "streamer": "ohnepixel",
       "day": "2026-11-26"
     }
   ]
