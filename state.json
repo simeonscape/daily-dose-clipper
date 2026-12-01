@@ -146,6 +146,9 @@
     ],
     "2944114876": [
       1128.95
+    ],
+    "2945234870": [
+      1915.84
     ]
   },
   "posted": [
@@ -1331,6 +1334,28 @@
       "hook": "OATLEY BASEBALL",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "ohnepixel",
+      "moment": "2945234870",
+      "t": 1915.84,
+      "score": 7523,
+      "viral": 0.4486,
+      "source": "clips",
+      "video_id": "X2daLaeQMhA",
+      "title": "OhnePixel zap \ud83d\ude33",
+      "clip_title": "ohnePixel zap",
+      "clip_ids": [
+        "WildDeliciousStarVoteNay-wqeCzYPrB53PbXMg"
+      ],
+      "day": "2026-12-01",
+      "at": "2026-12-01T00:00:02+00:00",
+      "slot": "2026-12-01T00:00:00+00:00",
+      "quota_day": "2026-11-30",
+      "layout": "split",
+      "hook": "OHNEPIXEL ZAP",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -1411,7 +1436,8 @@
     "SparklingDeliciousElephantDuDudu-7ZtEIG3eWcRoA8BV",
     "VainHilariousWallabyCclamChamp-iX7auG-nIhQ_TD4D",
     "UnusualSingleKoupreyPipeHype-Zb4A-aeSjFGo-ij_",
-    "RoundPlainLouseCoolCat-SFBanKMPUJAvUOgD"
+    "RoundPlainLouseCoolCat-SFBanKMPUJAvUOgD",
+    "WildDeliciousStarVoteNay-wqeCzYPrB53PbXMg"
   ],
   "rejected": []
 }
