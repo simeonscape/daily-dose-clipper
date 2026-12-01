@@ -1,6 +1,6 @@
 """From a downloaded piece of stream to a finished, branded Short.
 
-    cut the best window -> blur explicit spots -> subtitles -> title/hook ->
+    cut the best window -> blur explicit spots -> take out music -> subtitles -> title/hook ->
     pick the layout and follow the action -> render
 
 Used by run.py (scheduled Shorts from VODs and clips) and live moments the watcher signals (run.py --live).
@@ -14,6 +14,7 @@ import framing
 import judge
 import layout
 import metadata
+import music
 import safety
 import virality
 
@@ -78,6 +79,7 @@ def make_short(s, seg, msgs, cfg, tag, outdir, workdir, clip_title="", notes=Non
 
     seg, safety_report = safety.censor(seg, cfg.get("safety", {}) or {},
                                        debug_path=out.replace(".mp4", "_blurred.jpg"))
+    seg, music_report = music.strip(seg, cfg.get("music", {}) or {})
 
     words, text = editor.transcribe(seg, cfg.get("whisper_model", "small"))
     stream_url = f"https://twitch.tv/{s['login']}"
@@ -109,6 +111,7 @@ def make_short(s, seg, msgs, cfg, tag, outdir, workdir, clip_title="", notes=Non
     editor.render(seg, out, meta["hook"], s["name"], words, p, login=s["login"], workdir=workdir)
     meta["layout"] = p["mode"]
     meta["safety"] = safety_report
+    meta["music"] = music_report
     with open(out.replace(".mp4", ".json"), "w") as f:
         json.dump(meta, f, indent=2, ensure_ascii=False)
     print(f"  rendered {os.path.basename(out)}\n  title: {meta['title']}\n  hook:  {meta['hook']}")
