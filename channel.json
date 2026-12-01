@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T21:29:42+00:00",
+  "updated": "2026-12-01T23:16:18+00:00",
   "timezone": "America/New_York",
   "today": "2026-12-01",
   "post_times": [
@@ -17,11 +17,25 @@
     "url": "https://www.youtube.com/channel/UCi-m2DxOpVMscZFNbVjfibg",
     "subscribers": 1,
     "subscribers_hidden": false,
-    "views": 3920,
+    "views": 4036,
     "views_youtube_total": 3770,
-    "videos": 65
+    "videos": 66
   },
   "today_videos": [
+    {
+      "id": "uabxyDDdSDg",
+      "title": "Who's outside? (CaseOh) 😳",
+      "published": "2026-12-01T22:03:59Z",
+      "thumbnail": "https://i.ytimg.com/vi/uabxyDDdSDg/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/uabxyDDdSDg",
+      "privacy": "public",
+      "duration": "PT40S",
+      "views": 50,
+      "likes": 2,
+      "comments": 1,
+      "streamer": "CaseOh",
+      "day": "2026-12-01"
+    },
     {
       "id": "1CYT0eOQl8Q",
       "title": "Kai reacts to Emily as a Tone ambassador (Kai Cenat) 😳",
@@ -30,7 +44,7 @@
       "url": "https://youtube.com/shorts/1CYT0eOQl8Q",
       "privacy": "public",
       "duration": "PT21S",
-      "views": 6,
+      "views": 47,
       "likes": 0,
       "comments": 1,
       "streamer": "Kai Cenat",
@@ -39,6 +53,20 @@
   ],
   "recent": [
     {
+      "id": "uabxyDDdSDg",
+      "title": "Who's outside? (CaseOh) 😳",
+      "published": "2026-12-01T22:03:59Z",
+      "thumbnail": "https://i.ytimg.com/vi/uabxyDDdSDg/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/uabxyDDdSDg",
+      "privacy": "public",
+      "duration": "PT40S",
+      "views": 50,
+      "likes": 2,
+      "comments": 1,
+      "streamer": "CaseOh",
+      "day": "2026-12-01"
+    },
+    {
       "id": "1CYT0eOQl8Q",
       "title": "Kai reacts to Emily as a Tone ambassador (Kai Cenat) 😳",
       "published": "2026-12-01T19:00:28Z",
@@ -46,7 +74,7 @@
       "url": "https://youtube.com/shorts/1CYT0eOQl8Q",
       "privacy": "public",
       "duration": "PT21S",
-      "views": 6,
+      "views": 47,
       "likes": 0,
       "comments": 1,
       "streamer": "Kai Cenat",
@@ -74,7 +102,7 @@
       "url": "https://youtube.com/shorts/X2daLaeQMhA",
       "privacy": "public",
       "duration": "PT22S",
-      "views": 299,
+      "views": 319,
       "likes": 2,
       "comments": 1,
       "streamer": "ohnepixel",
@@ -88,7 +116,7 @@
       "url": "https://youtube.com/shorts/FsoLd0qqix0",
       "privacy": "public",
       "duration": "PT29S",
-      "views": 475,
+      "views": 483,
       "likes": 3,
       "comments": 2,
       "streamer": "TypicalGamer",
@@ -186,7 +214,7 @@
       "url": "https://youtube.com/shorts/cIIAtj79CSk",
       "privacy": "public",
       "duration": "PT41S",
-      "views": 289,
+      "views": 286,
       "likes": 6,
       "comments": 1,
       "streamer": "Kai Cenat",
@@ -302,20 +330,6 @@
       "likes": 1,
       "comments": 1,
       "streamer": "TypicalGamer",
-      "day": "2026-11-27"
-    },
-    {
-      "id": "qIBFO_DjKLU",
-      "title": "Oh lord (CaseOh) 😳",
-      "published": "2026-11-27T19:00:32Z",
-      "thumbnail": "https://i.ytimg.com/vi/qIBFO_DjKLU/mqdefault.jpg",
-      "url": "https://youtube.com/shorts/qIBFO_DjKLU",
-      "privacy": "public",
-      "duration": "PT26S",
-      "views": 3,
-      "likes": 1,
-      "comments": 1,
-      "streamer": "CaseOh",
       "day": "2026-11-27"
     }
   ]
