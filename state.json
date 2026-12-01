@@ -155,6 +155,9 @@
     ],
     "2945762113": [
       1380.28
+    ],
+    "2945860555": [
+      4803.0
     ]
   },
   "posted": [
@@ -1406,6 +1409,29 @@
       "hook": "WAIT FOR IT",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "CaseOh",
+      "moment": "2945860555",
+      "t": 4803.0,
+      "score": 3104,
+      "viral": 0.3988,
+      "source": "clips",
+      "video_id": "uabxyDDdSDg",
+      "title": "Who's outside? (CaseOh) \ud83d\ude33",
+      "clip_title": "Who's outside?",
+      "clip_ids": [
+        "TenuousSuperPuffinYouDontSay-BwsFHPO3vmdYEIXi",
+        "EncouragingAntsyDolphinPeoplesChamp-DP88-2htv55XDNS9"
+      ],
+      "day": "2026-12-01",
+      "at": "2026-12-01T22:03:42+00:00",
+      "slot": "2026-12-01T22:00:00+00:00",
+      "quota_day": "2026-12-01",
+      "layout": "game",
+      "hook": "WHO'S OUTSIDE?",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -1489,7 +1515,9 @@
     "RoundPlainLouseCoolCat-SFBanKMPUJAvUOgD",
     "WildDeliciousStarVoteNay-wqeCzYPrB53PbXMg",
     "CoyImpartialWeaselAsianGlow-WfSlzXJCDoOTatKq",
-    "PoorFaithfulAlpacaStrawBeary-gFll7IRweCQwkLVU"
+    "PoorFaithfulAlpacaStrawBeary-gFll7IRweCQwkLVU",
+    "TenuousSuperPuffinYouDontSay-BwsFHPO3vmdYEIXi",
+    "EncouragingAntsyDolphinPeoplesChamp-DP88-2htv55XDNS9"
   ],
   "rejected": []
 }
