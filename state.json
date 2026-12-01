@@ -149,6 +149,9 @@
     ],
     "2945234870": [
       1915.84
+    ],
+    "2944459037": [
+      5338.0
     ]
   },
   "posted": [
@@ -1356,6 +1359,28 @@
       "hook": "OHNEPIXEL ZAP",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "Jynxzi",
+      "moment": "2944459037",
+      "t": 5338.0,
+      "score": 6259,
+      "viral": 0.3746,
+      "source": "clips",
+      "video_id": "60-wIE2uSIQ",
+      "title": "\"Like it's a handball, but natural position\" \ud83d\ude33 (Jynxzi)",
+      "clip_title": ".",
+      "clip_ids": [
+        "CoyImpartialWeaselAsianGlow-WfSlzXJCDoOTatKq"
+      ],
+      "day": "2026-12-01",
+      "at": "2026-12-01T02:00:01+00:00",
+      "slot": "2026-12-01T02:00:00+00:00",
+      "quota_day": "2026-11-30",
+      "layout": "split",
+      "hook": "NO WAY THIS IS REAL",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -1437,7 +1462,8 @@
     "VainHilariousWallabyCclamChamp-iX7auG-nIhQ_TD4D",
     "UnusualSingleKoupreyPipeHype-Zb4A-aeSjFGo-ij_",
     "RoundPlainLouseCoolCat-SFBanKMPUJAvUOgD",
-    "WildDeliciousStarVoteNay-wqeCzYPrB53PbXMg"
+    "WildDeliciousStarVoteNay-wqeCzYPrB53PbXMg",
+    "CoyImpartialWeaselAsianGlow-WfSlzXJCDoOTatKq"
   ],
   "rejected": []
 }
