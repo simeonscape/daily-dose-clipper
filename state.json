@@ -160,6 +160,9 @@
     ],
     "2945860555": [
       4803.0
+    ],
+    "2945503974": [
+      4958.6
     ]
   },
   "posted": [
@@ -1478,6 +1481,28 @@
       "hook": "NOBODY SAW THIS COMING",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "Jynxzi",
+      "moment": "2945503974",
+      "t": 4958.6,
+      "score": 1834,
+      "viral": 0.3948,
+      "source": "clips",
+      "video_id": "JV3iGfreOMw",
+      "title": "Jynxzi-s first one in a krillion \ud83d\udd25",
+      "clip_title": "Jynxzi-s first one in a krillion",
+      "clip_ids": [
+        "CorrectPreciousApeANELE-o27za61xbr5YYhSn"
+      ],
+      "day": "2026-12-02",
+      "at": "2026-12-02T17:12:19+00:00",
+      "slot": "2026-12-02T17:00:00+00:00",
+      "quota_day": "2026-12-02",
+      "layout": "split",
+      "hook": "JYNXZI-S FIRST ONE IN A KRILLION",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -1565,7 +1590,8 @@
     "TenuousSuperPuffinYouDontSay-BwsFHPO3vmdYEIXi",
     "EncouragingAntsyDolphinPeoplesChamp-DP88-2htv55XDNS9",
     "MuddyThankfulHamburgerWOOP-32I2qIowZGpSVcd8",
-    "FitTsundereSnoodRickroll-PnKiIRH7d0EMn7H7"
+    "FitTsundereSnoodRickroll-PnKiIRH7d0EMn7H7",
+    "CorrectPreciousApeANELE-o27za61xbr5YYhSn"
   ],
   "rejected": []
 }
