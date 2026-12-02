@@ -133,7 +133,8 @@
       5153.53
     ],
     "2943252066": [
-      7812.0
+      7812.0,
+      14207.01
     ],
     "2942559633": [
       1853.0
@@ -1432,6 +1433,28 @@
       "hook": "WHO'S OUTSIDE?",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "ohnepixel",
+      "moment": "2943252066",
+      "t": 14207.01,
+      "score": 28835,
+      "viral": 0.4213,
+      "source": "clips",
+      "video_id": "mHMif1stCDg",
+      "title": "Ohne during his 60-second \u201cbreaks\u201d (ohnepixel)",
+      "clip_title": "Ohne during his 60-second \u201cbreaks\u201d",
+      "clip_ids": [
+        "MuddyThankfulHamburgerWOOP-32I2qIowZGpSVcd8"
+      ],
+      "day": "2026-12-02",
+      "at": "2026-12-02T00:00:02+00:00",
+      "slot": "2026-12-02T00:00:00+00:00",
+      "quota_day": "2026-12-01",
+      "layout": "split",
+      "hook": "OHNE DURING HIS 60-SECOND \u201cBREAKS\u201d",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -1517,7 +1540,8 @@
     "CoyImpartialWeaselAsianGlow-WfSlzXJCDoOTatKq",
     "PoorFaithfulAlpacaStrawBeary-gFll7IRweCQwkLVU",
     "TenuousSuperPuffinYouDontSay-BwsFHPO3vmdYEIXi",
-    "EncouragingAntsyDolphinPeoplesChamp-DP88-2htv55XDNS9"
+    "EncouragingAntsyDolphinPeoplesChamp-DP88-2htv55XDNS9",
+    "MuddyThankfulHamburgerWOOP-32I2qIowZGpSVcd8"
   ],
   "rejected": []
 }
