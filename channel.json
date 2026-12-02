@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T18:52:32+00:00",
+  "updated": "2026-12-02T20:59:01+00:00",
   "timezone": "America/New_York",
   "today": "2026-12-02",
   "post_times": [
@@ -17,11 +17,25 @@
     "url": "https://www.youtube.com/channel/UCi-m2DxOpVMscZFNbVjfibg",
     "subscribers": 1,
     "subscribers_hidden": false,
-    "views": 6641,
-    "views_youtube_total": 4019,
-    "videos": 69
+    "views": 7285,
+    "views_youtube_total": 6445,
+    "videos": 70
   },
   "today_videos": [
+    {
+      "id": "yw5ad6cLtdk",
+      "title": "Kai Cenat Watches a Witness Get a Flying Kick for Calling the Cops 😂",
+      "published": "2026-12-02T19:24:40Z",
+      "thumbnail": "https://i.ytimg.com/vi/yw5ad6cLtdk/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/yw5ad6cLtdk",
+      "privacy": "public",
+      "duration": "PT48S",
+      "views": 152,
+      "likes": 1,
+      "comments": 1,
+      "streamer": "Kai Cenat",
+      "day": "2026-12-02"
+    },
     {
       "id": "JV3iGfreOMw",
       "title": "Jynxzi-s first one in a krillion 🔥",
@@ -30,8 +44,8 @@
       "url": "https://youtube.com/shorts/JV3iGfreOMw",
       "privacy": "public",
       "duration": "PT25S",
-      "views": 179,
-      "likes": 2,
+      "views": 690,
+      "likes": 18,
       "comments": 1,
       "streamer": "Jynxzi",
       "day": "2026-12-02"
@@ -39,6 +53,20 @@
   ],
   "recent": [
     {
+      "id": "yw5ad6cLtdk",
+      "title": "Kai Cenat Watches a Witness Get a Flying Kick for Calling the Cops 😂",
+      "published": "2026-12-02T19:24:40Z",
+      "thumbnail": "https://i.ytimg.com/vi/yw5ad6cLtdk/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/yw5ad6cLtdk",
+      "privacy": "public",
+      "duration": "PT48S",
+      "views": 152,
+      "likes": 1,
+      "comments": 1,
+      "streamer": "Kai Cenat",
+      "day": "2026-12-02"
+    },
+    {
       "id": "JV3iGfreOMw",
       "title": "Jynxzi-s first one in a krillion 🔥",
       "published": "2026-12-02T17:12:38Z",
@@ -46,8 +74,8 @@
       "url": "https://youtube.com/shorts/JV3iGfreOMw",
       "privacy": "public",
       "duration": "PT25S",
-      "views": 179,
-      "likes": 2,
+      "views": 690,
+      "likes": 18,
       "comments": 1,
       "streamer": "Jynxzi",
       "day": "2026-12-02"
@@ -60,7 +88,7 @@
       "url": "https://youtube.com/shorts/hGAn9AoDnaQ",
       "privacy": "public",
       "duration": "PT30S",
-      "views": 240,
+      "views": 252,
       "likes": 3,
       "comments": 1,
       "streamer": "TypicalGamer",
@@ -74,7 +102,7 @@
       "url": "https://youtube.com/shorts/mHMif1stCDg",
       "privacy": "public",
       "duration": "PT25S",
-      "views": 1947,
+      "views": 1925,
       "likes": 9,
       "comments": 1,
       "streamer": "ohnepixel",
@@ -88,7 +116,7 @@
       "url": "https://youtube.com/shorts/uabxyDDdSDg",
       "privacy": "public",
       "duration": "PT40S",
-      "views": 168,
+      "views": 164,
       "likes": 3,
       "comments": 1,
       "streamer": "CaseOh",
@@ -102,7 +130,7 @@
       "url": "https://youtube.com/shorts/1CYT0eOQl8Q",
       "privacy": "public",
       "duration": "PT21S",
-      "views": 62,
+      "views": 59,
       "likes": 2,
       "comments": 1,
       "streamer": "Kai Cenat",
@@ -200,7 +228,7 @@
       "url": "https://youtube.com/shorts/MRr1PhPqvD4",
       "privacy": "public",
       "duration": "PT32S",
-      "views": 1,
+      "views": 0,
       "likes": 0,
       "comments": 1,
       "streamer": "ohnepixel",
@@ -214,7 +242,7 @@
       "url": "https://youtube.com/shorts/CRu0I3YUWME",
       "privacy": "public",
       "duration": "PT30S",
-      "views": 1,
+      "views": 0,
       "likes": 0,
       "comments": 1,
       "streamer": "TypicalGamer",
@@ -302,20 +330,6 @@
       "likes": 1,
       "comments": 1,
       "streamer": "CaseOh",
-      "day": "2026-11-28"
-    },
-    {
-      "id": "R1zRUiInB8I",
-      "title": "Wwww kai (Kai Cenat) 😳",
-      "published": "2026-11-28T15:00:28Z",
-      "thumbnail": "https://i.ytimg.com/vi/R1zRUiInB8I/mqdefault.jpg",
-      "url": "https://youtube.com/shorts/R1zRUiInB8I",
-      "privacy": "public",
-      "duration": "PT42S",
-      "views": 1,
-      "likes": 1,
-      "comments": 1,
-      "streamer": "Kai Cenat",
       "day": "2026-11-28"
     }
   ]
