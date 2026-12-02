@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T20:59:01+00:00",
+  "updated": "2026-12-02T22:51:13+00:00",
   "timezone": "America/New_York",
   "today": "2026-12-02",
   "post_times": [
@@ -15,13 +15,27 @@
     "handle": "@daiiydoseofstreamers",
     "thumbnail": "https://yt3.ggpht.com/Uu6O8X3IEwHtJjxxFUBu73TnciuhwBZyfExiINoKdZ390SkOebQybjR8oGgx3DWCYJLi56u-_2w=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/channel/UCi-m2DxOpVMscZFNbVjfibg",
-    "subscribers": 1,
+    "subscribers": 4,
     "subscribers_hidden": false,
-    "views": 7285,
+    "views": 8464,
     "views_youtube_total": 6445,
-    "videos": 70
+    "videos": 71
   },
   "today_videos": [
+    {
+      "id": "Wg36-2PpccM",
+      "title": "HES ALIVE???? (CaseOh) 😂",
+      "published": "2026-12-02T22:08:53Z",
+      "thumbnail": "https://i.ytimg.com/vi/Wg36-2PpccM/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/Wg36-2PpccM",
+      "privacy": "public",
+      "duration": "PT28S",
+      "views": 271,
+      "likes": 10,
+      "comments": 2,
+      "streamer": "CaseOh",
+      "day": "2026-12-02"
+    },
     {
       "id": "yw5ad6cLtdk",
       "title": "Kai Cenat Watches a Witness Get a Flying Kick for Calling the Cops 😂",
@@ -30,8 +44,8 @@
       "url": "https://youtube.com/shorts/yw5ad6cLtdk",
       "privacy": "public",
       "duration": "PT48S",
-      "views": 152,
-      "likes": 1,
+      "views": 735,
+      "likes": 10,
       "comments": 1,
       "streamer": "Kai Cenat",
       "day": "2026-12-02"
@@ -44,8 +58,8 @@
       "url": "https://youtube.com/shorts/JV3iGfreOMw",
       "privacy": "public",
       "duration": "PT25S",
-      "views": 690,
-      "likes": 18,
+      "views": 999,
+      "likes": 20,
       "comments": 1,
       "streamer": "Jynxzi",
       "day": "2026-12-02"
@@ -53,6 +67,20 @@
   ],
   "recent": [
     {
+      "id": "Wg36-2PpccM",
+      "title": "HES ALIVE???? (CaseOh) 😂",
+      "published": "2026-12-02T22:08:53Z",
+      "thumbnail": "https://i.ytimg.com/vi/Wg36-2PpccM/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/Wg36-2PpccM",
+      "privacy": "public",
+      "duration": "PT28S",
+      "views": 271,
+      "likes": 10,
+      "comments": 2,
+      "streamer": "CaseOh",
+      "day": "2026-12-02"
+    },
+    {
       "id": "yw5ad6cLtdk",
       "title": "Kai Cenat Watches a Witness Get a Flying Kick for Calling the Cops 😂",
       "published": "2026-12-02T19:24:40Z",
@@ -60,8 +88,8 @@
       "url": "https://youtube.com/shorts/yw5ad6cLtdk",
       "privacy": "public",
       "duration": "PT48S",
-      "views": 152,
-      "likes": 1,
+      "views": 735,
+      "likes": 10,
       "comments": 1,
       "streamer": "Kai Cenat",
       "day": "2026-12-02"
@@ -74,8 +102,8 @@
       "url": "https://youtube.com/shorts/JV3iGfreOMw",
       "privacy": "public",
       "duration": "PT25S",
-      "views": 690,
-      "likes": 18,
+      "views": 999,
+      "likes": 20,
       "comments": 1,
       "streamer": "Jynxzi",
       "day": "2026-12-02"
@@ -88,8 +116,8 @@
       "url": "https://youtube.com/shorts/hGAn9AoDnaQ",
       "privacy": "public",
       "duration": "PT30S",
-      "views": 252,
-      "likes": 3,
+      "views": 262,
+      "likes": 4,
       "comments": 1,
       "streamer": "TypicalGamer",
       "day": "2026-12-01"
@@ -130,7 +158,7 @@
       "url": "https://youtube.com/shorts/1CYT0eOQl8Q",
       "privacy": "public",
       "duration": "PT21S",
-      "views": 59,
+      "views": 61,
       "likes": 2,
       "comments": 1,
       "streamer": "Kai Cenat",
@@ -144,7 +172,7 @@
       "url": "https://youtube.com/shorts/60-wIE2uSIQ",
       "privacy": "public",
       "duration": "PT30S",
-      "views": 268,
+      "views": 272,
       "likes": 1,
       "comments": 1,
       "streamer": "Jynxzi",
@@ -316,20 +344,6 @@
       "likes": 1,
       "comments": 1,
       "streamer": "TypicalGamer",
-      "day": "2026-11-28"
-    },
-    {
-      "id": "hDpZWZD4Wtc",
-      "title": "Nice scooter (CaseOh) 😳",
-      "published": "2026-11-28T18:00:27Z",
-      "thumbnail": "https://i.ytimg.com/vi/hDpZWZD4Wtc/mqdefault.jpg",
-      "url": "https://youtube.com/shorts/hDpZWZD4Wtc",
-      "privacy": "public",
-      "duration": "PT30S",
-      "views": 4,
-      "likes": 1,
-      "comments": 1,
-      "streamer": "CaseOh",
       "day": "2026-11-28"
     }
   ]
