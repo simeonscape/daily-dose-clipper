@@ -37,7 +37,8 @@
       10355.0,
       22405.0,
       30379.0,
-      124481.0
+      124481.0,
+      31561.0
     ],
     "2931106673": [
       7061.0
@@ -1503,6 +1504,28 @@
       "hook": "JYNXZI-S FIRST ONE IN A KRILLION",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "Kai Cenat",
+      "moment": "2932305259",
+      "t": 31561.0,
+      "score": 3098,
+      "viral": 0.459,
+      "source": "clips",
+      "video_id": "yw5ad6cLtdk",
+      "title": "Kai Cenat Watches a Witness Get a Flying Kick for Calling the Cops \ud83d\ude02",
+      "clip_title": "Kai Cenat Watches a Witness Get a Flying Kick for Calling the Cops \ud83d\ude02",
+      "clip_ids": [
+        "ResourcefulPleasantCasetteBIRB-o4dpCMlGWX1vzPry"
+      ],
+      "day": "2026-12-02",
+      "at": "2026-12-02T19:24:09+00:00",
+      "slot": "2026-12-02T19:00:00+00:00",
+      "quota_day": "2026-12-02",
+      "layout": "pip",
+      "hook": "HE CAN'T STOP LAUGHING",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -1591,7 +1614,8 @@
     "EncouragingAntsyDolphinPeoplesChamp-DP88-2htv55XDNS9",
     "MuddyThankfulHamburgerWOOP-32I2qIowZGpSVcd8",
     "FitTsundereSnoodRickroll-PnKiIRH7d0EMn7H7",
-    "CorrectPreciousApeANELE-o27za61xbr5YYhSn"
+    "CorrectPreciousApeANELE-o27za61xbr5YYhSn",
+    "ResourcefulPleasantCasetteBIRB-o4dpCMlGWX1vzPry"
   ],
   "rejected": []
 }
