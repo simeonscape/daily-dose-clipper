@@ -88,7 +88,7 @@ def get_segment(m, cfg, tag, streamer=""):
             end = min(end, m.vod["duration"])
         print(f"  downloading {start:.0f}-{end:.0f}s of VOD {m.vod['id']}{' (live)' if m.live else ''}")
         try:
-            twitch.download_segment(m.vod["id"], start, end, seg, quality=cfg.get("quality"))
+            twitch.download_segment(m.vod["id"], start, end, seg, quality=cfg.get("video_quality"))
         except Exception as e:
             if not m.clip_id:
                 raise

@@ -145,7 +145,7 @@ def download_segment(vod_id, start, end, out, quality=None):
     """Part of a VOD. With no quality given, TwitchDownloader takes the best (source)."""
     base = [CLI, "videodownload", "--id", str(vod_id), "-b", str(int(start)), "-e", str(int(end)),
             "-o", out, "--ffmpeg-path", FFMPEG]
-    if quality:
+    if isinstance(quality, str) and quality:
         try:
             subprocess.run(base + ["-q", quality], check=True)
             return out
