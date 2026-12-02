@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T01:09:31+00:00",
+  "updated": "2026-12-02T03:50:15+00:00",
   "timezone": "America/New_York",
   "today": "2026-12-01",
   "post_times": [
@@ -17,11 +17,25 @@
     "url": "https://www.youtube.com/channel/UCi-m2DxOpVMscZFNbVjfibg",
     "subscribers": 1,
     "subscribers_hidden": false,
-    "views": 5885,
+    "views": 6262,
     "views_youtube_total": 3770,
-    "videos": 67
+    "videos": 68
   },
   "today_videos": [
+    {
+      "id": "hGAn9AoDnaQ",
+      "title": "He figures out a infinite money glitch that actually works (TypicalGamer) 😳",
+      "published": "2026-12-02T02:19:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/hGAn9AoDnaQ/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/hGAn9AoDnaQ",
+      "privacy": "public",
+      "duration": "PT30S",
+      "views": 148,
+      "likes": 1,
+      "comments": 1,
+      "streamer": "TypicalGamer",
+      "day": "2026-12-01"
+    },
     {
       "id": "mHMif1stCDg",
       "title": "Ohne during his 60-second “breaks” (ohnepixel)",
@@ -30,7 +44,7 @@
       "url": "https://youtube.com/shorts/mHMif1stCDg",
       "privacy": "public",
       "duration": "PT25S",
-      "views": 1771,
+      "views": 1928,
       "likes": 8,
       "comments": 1,
       "streamer": "ohnepixel",
@@ -58,7 +72,7 @@
       "url": "https://youtube.com/shorts/1CYT0eOQl8Q",
       "privacy": "public",
       "duration": "PT21S",
-      "views": 47,
+      "views": 51,
       "likes": 0,
       "comments": 1,
       "streamer": "Kai Cenat",
@@ -67,6 +81,20 @@
   ],
   "recent": [
     {
+      "id": "hGAn9AoDnaQ",
+      "title": "He figures out a infinite money glitch that actually works (TypicalGamer) 😳",
+      "published": "2026-12-02T02:19:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/hGAn9AoDnaQ/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/hGAn9AoDnaQ",
+      "privacy": "public",
+      "duration": "PT30S",
+      "views": 148,
+      "likes": 1,
+      "comments": 1,
+      "streamer": "TypicalGamer",
+      "day": "2026-12-01"
+    },
+    {
       "id": "mHMif1stCDg",
       "title": "Ohne during his 60-second “breaks” (ohnepixel)",
       "published": "2026-12-02T00:00:17Z",
@@ -74,7 +102,7 @@
       "url": "https://youtube.com/shorts/mHMif1stCDg",
       "privacy": "public",
       "duration": "PT25S",
-      "views": 1771,
+      "views": 1928,
       "likes": 8,
       "comments": 1,
       "streamer": "ohnepixel",
@@ -102,7 +130,7 @@
       "url": "https://youtube.com/shorts/1CYT0eOQl8Q",
       "privacy": "public",
       "duration": "PT21S",
-      "views": 47,
+      "views": 51,
       "likes": 0,
       "comments": 1,
       "streamer": "Kai Cenat",
@@ -130,7 +158,7 @@
       "url": "https://youtube.com/shorts/X2daLaeQMhA",
       "privacy": "public",
       "duration": "PT22S",
-      "views": 319,
+      "views": 344,
       "likes": 2,
       "comments": 1,
       "streamer": "ohnepixel",
@@ -144,7 +172,7 @@
       "url": "https://youtube.com/shorts/FsoLd0qqix0",
       "privacy": "public",
       "duration": "PT29S",
-      "views": 483,
+      "views": 491,
       "likes": 3,
       "comments": 2,
       "streamer": "TypicalGamer",
@@ -330,20 +358,6 @@
       "likes": 1,
       "comments": 1,
       "streamer": "Jynxzi",
-      "day": "2026-11-27"
-    },
-    {
-      "id": "DNDfStMaiQA",
-      "title": "ohnepixel did NOT expect this 😳",
-      "published": "2026-11-28T00:00:28Z",
-      "thumbnail": "https://i.ytimg.com/vi/DNDfStMaiQA/mqdefault.jpg",
-      "url": "https://youtube.com/shorts/DNDfStMaiQA",
-      "privacy": "public",
-      "duration": "PT21S",
-      "views": 6,
-      "likes": 1,
-      "comments": 1,
-      "streamer": "ohnepixel",
       "day": "2026-11-27"
     }
   ]
