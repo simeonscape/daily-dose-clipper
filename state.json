@@ -164,6 +164,9 @@
     ],
     "2945503974": [
       4958.6
+    ],
+    "2946779841": [
+      2796.0
     ]
   },
   "posted": [
@@ -1526,6 +1529,28 @@
       "hook": "HE CAN'T STOP LAUGHING",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "CaseOh",
+      "moment": "2946779841",
+      "t": 2796.0,
+      "score": 2651,
+      "viral": 0.3922,
+      "source": "clips",
+      "video_id": "Wg36-2PpccM",
+      "title": "HES ALIVE???? (CaseOh) \ud83d\ude02",
+      "clip_title": "HES ALIVE????",
+      "clip_ids": [
+        "NimblePreciousFriseeDoritosChip-8GTU3z7V-bFQa0Fu"
+      ],
+      "day": "2026-12-02",
+      "at": "2026-12-02T22:08:23+00:00",
+      "slot": "2026-12-02T22:00:00+00:00",
+      "quota_day": "2026-12-02",
+      "layout": "pip",
+      "hook": "HES ALIVE????",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -1615,7 +1640,8 @@
     "MuddyThankfulHamburgerWOOP-32I2qIowZGpSVcd8",
     "FitTsundereSnoodRickroll-PnKiIRH7d0EMn7H7",
     "CorrectPreciousApeANELE-o27za61xbr5YYhSn",
-    "ResourcefulPleasantCasetteBIRB-o4dpCMlGWX1vzPry"
+    "ResourcefulPleasantCasetteBIRB-o4dpCMlGWX1vzPry",
+    "NimblePreciousFriseeDoritosChip-8GTU3z7V-bFQa0Fu"
   ],
   "rejected": []
 }
