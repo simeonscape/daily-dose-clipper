@@ -171,6 +171,9 @@
     ],
     "2945861566": [
       91340.0
+    ],
+    "2947333912": [
+      4051.0
     ]
   },
   "posted": [
@@ -1599,6 +1602,28 @@
       "hook": "DID THAT JUST HAPPEN?",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "Jynxzi",
+      "moment": "2947333912",
+      "t": 4051.0,
+      "score": 1491,
+      "viral": 0.3596,
+      "source": "clips",
+      "video_id": "Z4tlydczBb4",
+      "title": "Jynxzi reacts to BIGBAYGUCCI \ud83d\udc80",
+      "clip_title": "Jynxzi reacts to BIGBAYGUCCI",
+      "clip_ids": [
+        "SparklingObliqueSquidFailFish-FjiB1vOC_LNBP_Fn"
+      ],
+      "day": "2026-12-03",
+      "at": "2026-12-03T17:15:34+00:00",
+      "slot": "2026-12-03T17:00:00+00:00",
+      "quota_day": "2026-12-03",
+      "layout": "split",
+      "hook": "JYNXZI REACTS TO BIGBAYGUCCI",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -1691,7 +1716,8 @@
     "ResourcefulPleasantCasetteBIRB-o4dpCMlGWX1vzPry",
     "NimblePreciousFriseeDoritosChip-8GTU3z7V-bFQa0Fu",
     "DaintyEndearingFiddleheadsChocolateRain-DAntBYcGD0dwitB-",
-    "GiftedIcyRavenPunchTrees-lZXDmtKRqDGVri8e"
+    "GiftedIcyRavenPunchTrees-lZXDmtKRqDGVri8e",
+    "SparklingObliqueSquidFailFish-FjiB1vOC_LNBP_Fn"
   ],
   "rejected": []
 }
