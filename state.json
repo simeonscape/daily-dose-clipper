@@ -175,6 +175,9 @@
     ],
     "2947333912": [
       4051.0
+    ],
+    "2947692748": [
+      672.0
     ]
   },
   "posted": [
@@ -1647,6 +1650,28 @@
       "hook": "KAI WAS UP 500K AND DIED",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "CaseOh",
+      "moment": "2947692748",
+      "t": 672.0,
+      "score": 1508,
+      "viral": 0.4068,
+      "source": "clips",
+      "video_id": "ijoJKaHkvTI",
+      "title": "Case wrapped (CaseOh) \ud83d\ude02",
+      "clip_title": "case wrapped",
+      "clip_ids": [
+        "ComfortablePopularPicklesSmoocherZ-xtLhmPWNdgPlFS7Y"
+      ],
+      "day": "2026-12-03",
+      "at": "2026-12-03T22:06:12+00:00",
+      "slot": "2026-12-03T22:00:00+00:00",
+      "quota_day": "2026-12-03",
+      "layout": "split",
+      "hook": "CASE WRAPPED",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -1741,7 +1766,8 @@
     "DaintyEndearingFiddleheadsChocolateRain-DAntBYcGD0dwitB-",
     "GiftedIcyRavenPunchTrees-lZXDmtKRqDGVri8e",
     "SparklingObliqueSquidFailFish-FjiB1vOC_LNBP_Fn",
-    "ImpartialDifferentSwordPJSalt-ABHS8ykaYRatR_VW"
+    "ImpartialDifferentSwordPJSalt-ABHS8ykaYRatR_VW",
+    "ComfortablePopularPicklesSmoocherZ-xtLhmPWNdgPlFS7Y"
   ],
   "rejected": []
 }
