@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T22:51:13+00:00",
+  "updated": "2026-12-03T00:55:05+00:00",
   "timezone": "America/New_York",
   "today": "2026-12-02",
   "post_times": [
@@ -17,11 +17,25 @@
     "url": "https://www.youtube.com/channel/UCi-m2DxOpVMscZFNbVjfibg",
     "subscribers": 4,
     "subscribers_hidden": false,
-    "views": 8464,
+    "views": 9414,
     "views_youtube_total": 6445,
-    "videos": 71
+    "videos": 72
   },
   "today_videos": [
+    {
+      "id": "AbMlY9cA-SU",
+      "title": "A gatti is a gatii (ohnepixel) 😳",
+      "published": "2026-12-03T00:05:35Z",
+      "thumbnail": "https://i.ytimg.com/vi/AbMlY9cA-SU/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/AbMlY9cA-SU",
+      "privacy": "public",
+      "duration": "PT26S",
+      "views": 191,
+      "likes": 3,
+      "comments": 1,
+      "streamer": "ohnepixel",
+      "day": "2026-12-02"
+    },
     {
       "id": "Wg36-2PpccM",
       "title": "HES ALIVE???? (CaseOh) 😂",
@@ -30,8 +44,8 @@
       "url": "https://youtube.com/shorts/Wg36-2PpccM",
       "privacy": "public",
       "duration": "PT28S",
-      "views": 271,
-      "likes": 10,
+      "views": 728,
+      "likes": 23,
       "comments": 2,
       "streamer": "CaseOh",
       "day": "2026-12-02"
@@ -44,8 +58,8 @@
       "url": "https://youtube.com/shorts/yw5ad6cLtdk",
       "privacy": "public",
       "duration": "PT48S",
-      "views": 735,
-      "likes": 10,
+      "views": 994,
+      "likes": 7,
       "comments": 1,
       "streamer": "Kai Cenat",
       "day": "2026-12-02"
@@ -58,8 +72,8 @@
       "url": "https://youtube.com/shorts/JV3iGfreOMw",
       "privacy": "public",
       "duration": "PT25S",
-      "views": 999,
-      "likes": 20,
+      "views": 1041,
+      "likes": 18,
       "comments": 1,
       "streamer": "Jynxzi",
       "day": "2026-12-02"
@@ -67,6 +81,20 @@
   ],
   "recent": [
     {
+      "id": "AbMlY9cA-SU",
+      "title": "A gatti is a gatii (ohnepixel) 😳",
+      "published": "2026-12-03T00:05:35Z",
+      "thumbnail": "https://i.ytimg.com/vi/AbMlY9cA-SU/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/AbMlY9cA-SU",
+      "privacy": "public",
+      "duration": "PT26S",
+      "views": 191,
+      "likes": 3,
+      "comments": 1,
+      "streamer": "ohnepixel",
+      "day": "2026-12-02"
+    },
+    {
       "id": "Wg36-2PpccM",
       "title": "HES ALIVE???? (CaseOh) 😂",
       "published": "2026-12-02T22:08:53Z",
@@ -74,8 +102,8 @@
       "url": "https://youtube.com/shorts/Wg36-2PpccM",
       "privacy": "public",
       "duration": "PT28S",
-      "views": 271,
-      "likes": 10,
+      "views": 728,
+      "likes": 23,
       "comments": 2,
       "streamer": "CaseOh",
       "day": "2026-12-02"
@@ -88,8 +116,8 @@
       "url": "https://youtube.com/shorts/yw5ad6cLtdk",
       "privacy": "public",
       "duration": "PT48S",
-      "views": 735,
-      "likes": 10,
+      "views": 994,
+      "likes": 7,
       "comments": 1,
       "streamer": "Kai Cenat",
       "day": "2026-12-02"
@@ -102,8 +130,8 @@
       "url": "https://youtube.com/shorts/JV3iGfreOMw",
       "privacy": "public",
       "duration": "PT25S",
-      "views": 999,
-      "likes": 20,
+      "views": 1041,
+      "likes": 18,
       "comments": 1,
       "streamer": "Jynxzi",
       "day": "2026-12-02"
@@ -116,7 +144,7 @@
       "url": "https://youtube.com/shorts/hGAn9AoDnaQ",
       "privacy": "public",
       "duration": "PT30S",
-      "views": 262,
+      "views": 258,
       "likes": 4,
       "comments": 1,
       "streamer": "TypicalGamer",
@@ -172,7 +200,7 @@
       "url": "https://youtube.com/shorts/60-wIE2uSIQ",
       "privacy": "public",
       "duration": "PT30S",
-      "views": 272,
+      "views": 277,
       "likes": 1,
       "comments": 1,
       "streamer": "Jynxzi",
@@ -330,20 +358,6 @@
       "likes": 1,
       "comments": 1,
       "streamer": "ohnepixel",
-      "day": "2026-11-28"
-    },
-    {
-      "id": "s3PSnBbwj04",
-      "title": "Nobody saw this coming (TypicalGamer)",
-      "published": "2026-11-28T21:00:26Z",
-      "thumbnail": "https://i.ytimg.com/vi/s3PSnBbwj04/mqdefault.jpg",
-      "url": "https://youtube.com/shorts/s3PSnBbwj04",
-      "privacy": "public",
-      "duration": "PT28S",
-      "views": 1,
-      "likes": 1,
-      "comments": 1,
-      "streamer": "TypicalGamer",
       "day": "2026-11-28"
     }
   ]
