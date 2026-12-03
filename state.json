@@ -151,7 +151,8 @@
       1128.95
     ],
     "2945234870": [
-      1915.84
+      1915.84,
+      9867.85
     ],
     "2944459037": [
       5338.0
@@ -1551,6 +1552,28 @@
       "hook": "HES ALIVE????",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "ohnepixel",
+      "moment": "2945234870",
+      "t": 9867.85,
+      "score": 11146,
+      "viral": 0.3812,
+      "source": "clips",
+      "video_id": "AbMlY9cA-SU",
+      "title": "A gatti is a gatii (ohnepixel) \ud83d\ude33",
+      "clip_title": "A gatti is a gatii",
+      "clip_ids": [
+        "DaintyEndearingFiddleheadsChocolateRain-DAntBYcGD0dwitB-"
+      ],
+      "day": "2026-12-03",
+      "at": "2026-12-03T00:05:18+00:00",
+      "slot": "2026-12-03T00:00:00+00:00",
+      "quota_day": "2026-12-02",
+      "layout": "split",
+      "hook": "A GATTI IS A GATII",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -1641,7 +1664,8 @@
     "FitTsundereSnoodRickroll-PnKiIRH7d0EMn7H7",
     "CorrectPreciousApeANELE-o27za61xbr5YYhSn",
     "ResourcefulPleasantCasetteBIRB-o4dpCMlGWX1vzPry",
-    "NimblePreciousFriseeDoritosChip-8GTU3z7V-bFQa0Fu"
+    "NimblePreciousFriseeDoritosChip-8GTU3z7V-bFQa0Fu",
+    "DaintyEndearingFiddleheadsChocolateRain-DAntBYcGD0dwitB-"
   ],
   "rejected": []
 }
