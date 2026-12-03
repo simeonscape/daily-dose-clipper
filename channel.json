@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T16:43:52+00:00",
+  "updated": "2026-12-03T18:54:23+00:00",
   "timezone": "America/New_York",
   "today": "2026-12-03",
   "post_times": [
@@ -17,12 +17,41 @@
     "url": "https://www.youtube.com/channel/UCi-m2DxOpVMscZFNbVjfibg",
     "subscribers": 3,
     "subscribers_hidden": false,
-    "views": 11367,
+    "views": 11497,
     "views_youtube_total": 8265,
-    "videos": 73
+    "videos": 74
   },
-  "today_videos": [],
+  "today_videos": [
+    {
+      "id": "Z4tlydczBb4",
+      "title": "Jynxzi reacts to BIGBAYGUCCI 💀",
+      "published": "2026-12-03T17:15:52Z",
+      "thumbnail": "https://i.ytimg.com/vi/Z4tlydczBb4/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/Z4tlydczBb4",
+      "privacy": "public",
+      "duration": "PT53S",
+      "views": 15,
+      "likes": 0,
+      "comments": 1,
+      "streamer": "Jynxzi",
+      "day": "2026-12-03"
+    }
+  ],
   "recent": [
+    {
+      "id": "Z4tlydczBb4",
+      "title": "Jynxzi reacts to BIGBAYGUCCI 💀",
+      "published": "2026-12-03T17:15:52Z",
+      "thumbnail": "https://i.ytimg.com/vi/Z4tlydczBb4/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/Z4tlydczBb4",
+      "privacy": "public",
+      "duration": "PT53S",
+      "views": 15,
+      "likes": 0,
+      "comments": 1,
+      "streamer": "Jynxzi",
+      "day": "2026-12-03"
+    },
     {
       "id": "RP5BdfSTqhI",
       "title": "TypicalGamer did NOT expect this 😳",
@@ -31,7 +60,7 @@
       "url": "https://youtube.com/shorts/RP5BdfSTqhI",
       "privacy": "public",
       "duration": "PT30S",
-      "views": 259,
+      "views": 285,
       "likes": 6,
       "comments": 1,
       "streamer": "TypicalGamer",
@@ -45,7 +74,7 @@
       "url": "https://youtube.com/shorts/AbMlY9cA-SU",
       "privacy": "public",
       "duration": "PT26S",
-      "views": 1402,
+      "views": 1485,
       "likes": 34,
       "comments": 1,
       "streamer": "ohnepixel",
@@ -59,7 +88,7 @@
       "url": "https://youtube.com/shorts/Wg36-2PpccM",
       "privacy": "public",
       "duration": "PT28S",
-      "views": 1013,
+      "views": 1016,
       "likes": 23,
       "comments": 2,
       "streamer": "CaseOh",
@@ -73,7 +102,7 @@
       "url": "https://youtube.com/shorts/yw5ad6cLtdk",
       "privacy": "public",
       "duration": "PT48S",
-      "views": 1110,
+      "views": 1109,
       "likes": 8,
       "comments": 1,
       "streamer": "Kai Cenat",
@@ -101,7 +130,7 @@
       "url": "https://youtube.com/shorts/hGAn9AoDnaQ",
       "privacy": "public",
       "duration": "PT30S",
-      "views": 310,
+      "views": 313,
       "likes": 4,
       "comments": 1,
       "streamer": "TypicalGamer",
@@ -185,7 +214,7 @@
       "url": "https://youtube.com/shorts/FsoLd0qqix0",
       "privacy": "public",
       "duration": "PT29S",
-      "views": 494,
+      "views": 495,
       "likes": 3,
       "comments": 2,
       "streamer": "TypicalGamer",
@@ -288,20 +317,6 @@
       "comments": 1,
       "streamer": "Kai Cenat",
       "day": "2026-11-29"
-    },
-    {
-      "id": "I31F_AW1ujM",
-      "title": "Jynxzi did NOT expect this 😳",
-      "published": "2026-11-29T02:00:33Z",
-      "thumbnail": "https://i.ytimg.com/vi/I31F_AW1ujM/mqdefault.jpg",
-      "url": "https://youtube.com/shorts/I31F_AW1ujM",
-      "privacy": "public",
-      "duration": "PT30S",
-      "views": 6,
-      "likes": 0,
-      "comments": 1,
-      "streamer": "Jynxzi",
-      "day": "2026-11-28"
     }
   ]
 }
