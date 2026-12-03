@@ -168,6 +168,9 @@
     ],
     "2946779841": [
       2796.0
+    ],
+    "2945861566": [
+      91340.0
     ]
   },
   "posted": [
@@ -1574,6 +1577,28 @@
       "hook": "A GATTI IS A GATII",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "TypicalGamer",
+      "moment": "2945861566",
+      "t": 91340.0,
+      "score": 306,
+      "viral": 0.3346,
+      "source": "clips",
+      "video_id": "RP5BdfSTqhI",
+      "title": "TypicalGamer did NOT expect this \ud83d\ude33",
+      "clip_title": "\ud83d\udd34 10x PIRATE TOKEN SOON! \ud83d\udd34 WHEN I FIND IT = $7,000 GIVEAWAY! \ud83d\udd34 DAY 5/10 MARATHON! \ud83d\udd34",
+      "clip_ids": [
+        "GiftedIcyRavenPunchTrees-lZXDmtKRqDGVri8e"
+      ],
+      "day": "2026-12-03",
+      "at": "2026-12-03T02:36:35+00:00",
+      "slot": "2026-12-03T02:00:00+00:00",
+      "quota_day": "2026-12-02",
+      "layout": "pip",
+      "hook": "DID THAT JUST HAPPEN?",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -1665,7 +1690,8 @@
     "CorrectPreciousApeANELE-o27za61xbr5YYhSn",
     "ResourcefulPleasantCasetteBIRB-o4dpCMlGWX1vzPry",
     "NimblePreciousFriseeDoritosChip-8GTU3z7V-bFQa0Fu",
-    "DaintyEndearingFiddleheadsChocolateRain-DAntBYcGD0dwitB-"
+    "DaintyEndearingFiddleheadsChocolateRain-DAntBYcGD0dwitB-",
+    "GiftedIcyRavenPunchTrees-lZXDmtKRqDGVri8e"
   ],
   "rejected": []
 }
