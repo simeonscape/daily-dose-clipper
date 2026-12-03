@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T18:54:23+00:00",
+  "updated": "2026-12-03T21:00:12+00:00",
   "timezone": "America/New_York",
   "today": "2026-12-03",
   "post_times": [
@@ -17,11 +17,25 @@
     "url": "https://www.youtube.com/channel/UCi-m2DxOpVMscZFNbVjfibg",
     "subscribers": 3,
     "subscribers_hidden": false,
-    "views": 11497,
-    "views_youtube_total": 8265,
-    "videos": 74
+    "views": 11603,
+    "views_youtube_total": 11186,
+    "videos": 75
   },
   "today_videos": [
+    {
+      "id": "nSBwR2nc_jU",
+      "title": "Kai was up 500k and died (Kai Cenat) 💀",
+      "published": "2026-12-03T19:20:38Z",
+      "thumbnail": "https://i.ytimg.com/vi/nSBwR2nc_jU/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/nSBwR2nc_jU",
+      "privacy": "public",
+      "duration": "PT35S",
+      "views": 12,
+      "likes": 0,
+      "comments": 1,
+      "streamer": "Kai Cenat",
+      "day": "2026-12-03"
+    },
     {
       "id": "Z4tlydczBb4",
       "title": "Jynxzi reacts to BIGBAYGUCCI 💀",
@@ -30,7 +44,7 @@
       "url": "https://youtube.com/shorts/Z4tlydczBb4",
       "privacy": "public",
       "duration": "PT53S",
-      "views": 15,
+      "views": 30,
       "likes": 0,
       "comments": 1,
       "streamer": "Jynxzi",
@@ -39,6 +53,20 @@
   ],
   "recent": [
     {
+      "id": "nSBwR2nc_jU",
+      "title": "Kai was up 500k and died (Kai Cenat) 💀",
+      "published": "2026-12-03T19:20:38Z",
+      "thumbnail": "https://i.ytimg.com/vi/nSBwR2nc_jU/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/nSBwR2nc_jU",
+      "privacy": "public",
+      "duration": "PT35S",
+      "views": 12,
+      "likes": 0,
+      "comments": 1,
+      "streamer": "Kai Cenat",
+      "day": "2026-12-03"
+    },
+    {
       "id": "Z4tlydczBb4",
       "title": "Jynxzi reacts to BIGBAYGUCCI 💀",
       "published": "2026-12-03T17:15:52Z",
@@ -46,7 +74,7 @@
       "url": "https://youtube.com/shorts/Z4tlydczBb4",
       "privacy": "public",
       "duration": "PT53S",
-      "views": 15,
+      "views": 30,
       "likes": 0,
       "comments": 1,
       "streamer": "Jynxzi",
@@ -60,7 +88,7 @@
       "url": "https://youtube.com/shorts/RP5BdfSTqhI",
       "privacy": "public",
       "duration": "PT30S",
-      "views": 285,
+      "views": 294,
       "likes": 6,
       "comments": 1,
       "streamer": "TypicalGamer",
@@ -74,8 +102,8 @@
       "url": "https://youtube.com/shorts/AbMlY9cA-SU",
       "privacy": "public",
       "duration": "PT26S",
-      "views": 1485,
-      "likes": 34,
+      "views": 1559,
+      "likes": 35,
       "comments": 1,
       "streamer": "ohnepixel",
       "day": "2026-12-02"
@@ -88,7 +116,7 @@
       "url": "https://youtube.com/shorts/Wg36-2PpccM",
       "privacy": "public",
       "duration": "PT28S",
-      "views": 1016,
+      "views": 1013,
       "likes": 23,
       "comments": 2,
       "streamer": "CaseOh",
@@ -102,7 +130,7 @@
       "url": "https://youtube.com/shorts/yw5ad6cLtdk",
       "privacy": "public",
       "duration": "PT48S",
-      "views": 1109,
+      "views": 1107,
       "likes": 8,
       "comments": 1,
       "streamer": "Kai Cenat",
@@ -116,7 +144,7 @@
       "url": "https://youtube.com/shorts/JV3iGfreOMw",
       "privacy": "public",
       "duration": "PT25S",
-      "views": 1062,
+      "views": 1064,
       "likes": 18,
       "comments": 1,
       "streamer": "Jynxzi",
@@ -130,7 +158,7 @@
       "url": "https://youtube.com/shorts/hGAn9AoDnaQ",
       "privacy": "public",
       "duration": "PT30S",
-      "views": 313,
+      "views": 312,
       "likes": 4,
       "comments": 1,
       "streamer": "TypicalGamer",
@@ -159,7 +187,7 @@
       "privacy": "public",
       "duration": "PT40S",
       "views": 166,
-      "likes": 3,
+      "likes": 4,
       "comments": 1,
       "streamer": "CaseOh",
       "day": "2026-12-01"
@@ -302,20 +330,6 @@
       "likes": 0,
       "comments": 1,
       "streamer": "CaseOh",
-      "day": "2026-11-29"
-    },
-    {
-      "id": "cIIAtj79CSk",
-      "title": "Ron and marlon? (Kai Cenat) 😳",
-      "published": "2026-11-29T15:00:21Z",
-      "thumbnail": "https://i.ytimg.com/vi/cIIAtj79CSk/mqdefault.jpg",
-      "url": "https://youtube.com/shorts/cIIAtj79CSk",
-      "privacy": "public",
-      "duration": "PT41S",
-      "views": 286,
-      "likes": 6,
-      "comments": 1,
-      "streamer": "Kai Cenat",
       "day": "2026-11-29"
     }
   ]
