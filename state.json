@@ -88,7 +88,8 @@
     ],
     "2939504732": [
       10848.58,
-      17448.28
+      17448.28,
+      11811.0
     ],
     "2938655753": [
       28888.07
@@ -1624,6 +1625,28 @@
       "hook": "JYNXZI REACTS TO BIGBAYGUCCI",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "Kai Cenat",
+      "moment": "2939504732",
+      "t": 11811.0,
+      "score": 2390,
+      "viral": 0.3262,
+      "source": "clips",
+      "video_id": "nSBwR2nc_jU",
+      "title": "Kai was up 500k and died (Kai Cenat) \ud83d\udc80",
+      "clip_title": "kai was up 500k and died",
+      "clip_ids": [
+        "ImpartialDifferentSwordPJSalt-ABHS8ykaYRatR_VW"
+      ],
+      "day": "2026-12-03",
+      "at": "2026-12-03T19:20:11+00:00",
+      "slot": "2026-12-03T19:00:00+00:00",
+      "quota_day": "2026-12-03",
+      "layout": "pip",
+      "hook": "KAI WAS UP 500K AND DIED",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -1717,7 +1740,8 @@
     "NimblePreciousFriseeDoritosChip-8GTU3z7V-bFQa0Fu",
     "DaintyEndearingFiddleheadsChocolateRain-DAntBYcGD0dwitB-",
     "GiftedIcyRavenPunchTrees-lZXDmtKRqDGVri8e",
-    "SparklingObliqueSquidFailFish-FjiB1vOC_LNBP_Fn"
+    "SparklingObliqueSquidFailFish-FjiB1vOC_LNBP_Fn",
+    "ImpartialDifferentSwordPJSalt-ABHS8ykaYRatR_VW"
   ],
   "rejected": []
 }
