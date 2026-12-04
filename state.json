@@ -186,6 +186,9 @@
     ],
     "2948173299": [
       6379.33
+    ],
+    "2948595916": [
+      1581.0
     ]
   },
   "posted": [
@@ -1770,6 +1773,28 @@
       "hook": "HE DIDN'T EXPECT THIS",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "CaseOh",
+      "moment": "2948595916",
+      "t": 1581.0,
+      "score": 3055,
+      "viral": 0.4111,
+      "source": "clips",
+      "video_id": "55VmKE1c76w",
+      "title": "This CaseOh moment is too funny",
+      "clip_title": "LMFAO",
+      "clip_ids": [
+        "PluckySuperRutabagaOSfrog-VWC6T1_TQLVYwmgu"
+      ],
+      "day": "2026-12-04",
+      "at": "2026-12-04T22:00:03+00:00",
+      "slot": "2026-12-04T22:00:00+00:00",
+      "quota_day": "2026-12-04",
+      "layout": "pip",
+      "hook": "I CAN'T BREATHE",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -1871,7 +1896,8 @@
     "ColdCharmingCoffeeBCouch-8fllvb3My9kx6Kx9",
     "FreezingDiligentPheasantKappaWealth-X5V7zZia6Ov_pDNC",
     "BumblingGorgeousKangarooCharlietheUnicorn-8qmAsVcOyoSEQ8Y0",
-    "ObedientClearHabaneroNomNom-8GPzfsHq2dvJ7Ntz"
+    "ObedientClearHabaneroNomNom-8GPzfsHq2dvJ7Ntz",
+    "PluckySuperRutabagaOSfrog-VWC6T1_TQLVYwmgu"
   ],
   "rejected": []
 }
