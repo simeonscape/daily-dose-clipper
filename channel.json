@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T23:11:44+00:00",
+  "updated": "2026-12-04T01:37:10+00:00",
   "timezone": "America/New_York",
   "today": "2026-12-03",
   "post_times": [
@@ -17,11 +17,25 @@
     "url": "https://www.youtube.com/channel/UCi-m2DxOpVMscZFNbVjfibg",
     "subscribers": 4,
     "subscribers_hidden": false,
-    "views": 12017,
+    "views": 13042,
     "views_youtube_total": 11186,
-    "videos": 76
+    "videos": 77
   },
   "today_videos": [
+    {
+      "id": "aUvcFVcsgQE",
+      "title": "The Perfect Escape (ohnepixel) 😳",
+      "published": "2026-12-04T00:00:19Z",
+      "thumbnail": "https://i.ytimg.com/vi/aUvcFVcsgQE/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/aUvcFVcsgQE",
+      "privacy": "public",
+      "duration": "PT28S",
+      "views": 938,
+      "likes": 0,
+      "comments": 1,
+      "streamer": "ohnepixel",
+      "day": "2026-12-03"
+    },
     {
       "id": "ijoJKaHkvTI",
       "title": "Case wrapped (CaseOh) 😂",
@@ -30,8 +44,8 @@
       "url": "https://youtube.com/shorts/ijoJKaHkvTI",
       "privacy": "public",
       "duration": "PT36S",
-      "views": 181,
-      "likes": 5,
+      "views": 244,
+      "likes": 8,
       "comments": 1,
       "streamer": "CaseOh",
       "day": "2026-12-03"
@@ -44,7 +58,7 @@
       "url": "https://youtube.com/shorts/nSBwR2nc_jU",
       "privacy": "public",
       "duration": "PT35S",
-      "views": 148,
+      "views": 165,
       "likes": 0,
       "comments": 1,
       "streamer": "Kai Cenat",
@@ -58,7 +72,7 @@
       "url": "https://youtube.com/shorts/Z4tlydczBb4",
       "privacy": "public",
       "duration": "PT53S",
-      "views": 29,
+      "views": 37,
       "likes": 0,
       "comments": 1,
       "streamer": "Jynxzi",
@@ -67,6 +81,20 @@
   ],
   "recent": [
     {
+      "id": "aUvcFVcsgQE",
+      "title": "The Perfect Escape (ohnepixel) 😳",
+      "published": "2026-12-04T00:00:19Z",
+      "thumbnail": "https://i.ytimg.com/vi/aUvcFVcsgQE/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/aUvcFVcsgQE",
+      "privacy": "public",
+      "duration": "PT28S",
+      "views": 938,
+      "likes": 0,
+      "comments": 1,
+      "streamer": "ohnepixel",
+      "day": "2026-12-03"
+    },
+    {
       "id": "ijoJKaHkvTI",
       "title": "Case wrapped (CaseOh) 😂",
       "published": "2026-12-03T22:06:43Z",
@@ -74,8 +102,8 @@
       "url": "https://youtube.com/shorts/ijoJKaHkvTI",
       "privacy": "public",
       "duration": "PT36S",
-      "views": 181,
-      "likes": 5,
+      "views": 244,
+      "likes": 8,
       "comments": 1,
       "streamer": "CaseOh",
       "day": "2026-12-03"
@@ -88,7 +116,7 @@
       "url": "https://youtube.com/shorts/nSBwR2nc_jU",
       "privacy": "public",
       "duration": "PT35S",
-      "views": 148,
+      "views": 165,
       "likes": 0,
       "comments": 1,
       "streamer": "Kai Cenat",
@@ -102,7 +130,7 @@
       "url": "https://youtube.com/shorts/Z4tlydczBb4",
       "privacy": "public",
       "duration": "PT53S",
-      "views": 29,
+      "views": 37,
       "likes": 0,
       "comments": 1,
       "streamer": "Jynxzi",
@@ -187,7 +215,7 @@
       "privacy": "public",
       "duration": "PT30S",
       "views": 315,
-      "likes": 4,
+      "likes": 5,
       "comments": 1,
       "streamer": "TypicalGamer",
       "day": "2026-12-01"
@@ -270,7 +298,7 @@
       "url": "https://youtube.com/shorts/FsoLd0qqix0",
       "privacy": "public",
       "duration": "PT29S",
-      "views": 494,
+      "views": 493,
       "likes": 3,
       "comments": 2,
       "streamer": "TypicalGamer",
@@ -330,20 +358,6 @@
       "likes": 0,
       "comments": 1,
       "streamer": "ohnepixel",
-      "day": "2026-11-29"
-    },
-    {
-      "id": "CRu0I3YUWME",
-      "title": "Best output (TypicalGamer) 😳",
-      "published": "2026-11-29T21:00:33Z",
-      "thumbnail": "https://i.ytimg.com/vi/CRu0I3YUWME/mqdefault.jpg",
-      "url": "https://youtube.com/shorts/CRu0I3YUWME",
-      "privacy": "public",
-      "duration": "PT30S",
-      "views": 0,
-      "likes": 0,
-      "comments": 1,
-      "streamer": "TypicalGamer",
       "day": "2026-11-29"
     }
   ]
