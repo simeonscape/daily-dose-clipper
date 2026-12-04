@@ -178,6 +178,9 @@
     ],
     "2947692748": [
       672.0
+    ],
+    "2947078955": [
+      13858.9
     ]
   },
   "posted": [
@@ -1672,6 +1675,29 @@
       "hook": "CASE WRAPPED",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "ohnepixel",
+      "moment": "2947078955",
+      "t": 13858.9,
+      "score": 1824,
+      "viral": 0.3898,
+      "source": "clips",
+      "video_id": "aUvcFVcsgQE",
+      "title": "The Perfect Escape (ohnepixel) \ud83d\ude33",
+      "clip_title": "The Perfect Escape",
+      "clip_ids": [
+        "OnerousAssiduousVanillaDendiFace-4RzGMLSNSsQEzO_h",
+        "StrangeSmoggyOstrichDatBoi-bGBAQk1cTtvjoddk"
+      ],
+      "day": "2026-12-04",
+      "at": "2026-12-04T00:00:02+00:00",
+      "slot": "2026-12-04T00:00:00+00:00",
+      "quota_day": "2026-12-03",
+      "layout": "split",
+      "hook": "THE PERFECT ESCAPE",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -1767,7 +1793,9 @@
     "GiftedIcyRavenPunchTrees-lZXDmtKRqDGVri8e",
     "SparklingObliqueSquidFailFish-FjiB1vOC_LNBP_Fn",
     "ImpartialDifferentSwordPJSalt-ABHS8ykaYRatR_VW",
-    "ComfortablePopularPicklesSmoocherZ-xtLhmPWNdgPlFS7Y"
+    "ComfortablePopularPicklesSmoocherZ-xtLhmPWNdgPlFS7Y",
+    "OnerousAssiduousVanillaDendiFace-4RzGMLSNSsQEzO_h",
+    "StrangeSmoggyOstrichDatBoi-bGBAQk1cTtvjoddk"
   ],
   "rejected": []
 }
