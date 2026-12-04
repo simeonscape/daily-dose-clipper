@@ -89,7 +89,8 @@
     "2939504732": [
       10848.58,
       17448.28,
-      11811.0
+      11811.0,
+      11611.0
     ],
     "2938655753": [
       28888.07
@@ -1747,6 +1748,28 @@
       "hook": "CHAT WAS SPEECHLESS",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "Kai Cenat",
+      "moment": "2939504732",
+      "t": 11611.0,
+      "score": 1920,
+      "viral": 0.4045,
+      "source": "clips",
+      "video_id": "Io44CLGa_Do",
+      "title": "Wait for Kai Cenat's reaction \ud83d\ude31",
+      "clip_title": "bruh",
+      "clip_ids": [
+        "ObedientClearHabaneroNomNom-8GPzfsHq2dvJ7Ntz"
+      ],
+      "day": "2026-12-04",
+      "at": "2026-12-04T19:00:02+00:00",
+      "slot": "2026-12-04T19:00:00+00:00",
+      "quota_day": "2026-12-04",
+      "layout": "pip",
+      "hook": "HE DIDN'T EXPECT THIS",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -1847,7 +1870,8 @@
     "StrangeSmoggyOstrichDatBoi-bGBAQk1cTtvjoddk",
     "ColdCharmingCoffeeBCouch-8fllvb3My9kx6Kx9",
     "FreezingDiligentPheasantKappaWealth-X5V7zZia6Ov_pDNC",
-    "BumblingGorgeousKangarooCharlietheUnicorn-8qmAsVcOyoSEQ8Y0"
+    "BumblingGorgeousKangarooCharlietheUnicorn-8qmAsVcOyoSEQ8Y0",
+    "ObedientClearHabaneroNomNom-8GPzfsHq2dvJ7Ntz"
   ],
   "rejected": []
 }
