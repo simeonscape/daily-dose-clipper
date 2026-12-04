@@ -182,6 +182,9 @@
     ],
     "2947078955": [
       13858.9
+    ],
+    "2948173299": [
+      6379.33
     ]
   },
   "posted": [
@@ -1722,6 +1725,28 @@
       "hook": "TG GOT TOKEN",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "Jynxzi",
+      "moment": "2948173299",
+      "t": 6379.33,
+      "score": 2750,
+      "viral": 0.5887,
+      "source": "clips",
+      "video_id": "8HE-6nphBoY",
+      "title": "Nobody saw this coming (Jynxzi)",
+      "clip_title": "intelligence",
+      "clip_ids": [
+        "BumblingGorgeousKangarooCharlietheUnicorn-8qmAsVcOyoSEQ8Y0"
+      ],
+      "day": "2026-12-04",
+      "at": "2026-12-04T17:00:02+00:00",
+      "slot": "2026-12-04T17:00:00+00:00",
+      "quota_day": "2026-12-04",
+      "layout": "split",
+      "hook": "CHAT WAS SPEECHLESS",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -1821,7 +1846,8 @@
     "OnerousAssiduousVanillaDendiFace-4RzGMLSNSsQEzO_h",
     "StrangeSmoggyOstrichDatBoi-bGBAQk1cTtvjoddk",
     "ColdCharmingCoffeeBCouch-8fllvb3My9kx6Kx9",
-    "FreezingDiligentPheasantKappaWealth-X5V7zZia6Ov_pDNC"
+    "FreezingDiligentPheasantKappaWealth-X5V7zZia6Ov_pDNC",
+    "BumblingGorgeousKangarooCharlietheUnicorn-8qmAsVcOyoSEQ8Y0"
   ],
   "rejected": []
 }
