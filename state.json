@@ -182,7 +182,8 @@
       672.0
     ],
     "2947078955": [
-      13858.9
+      13858.9,
+      1391.0
     ],
     "2948173299": [
       6379.33
@@ -1795,6 +1796,28 @@
       "hook": "I CAN'T BREATHE",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "ohnepixel",
+      "moment": "2947078955",
+      "t": 1391.0,
+      "score": 5392,
+      "viral": 0.3804,
+      "source": "clips",
+      "video_id": "fHethOzNALA",
+      "title": "Girl GTA real life realization (ohnepixel) \ud83d\ude33",
+      "clip_title": "Girl GTA real life realization",
+      "clip_ids": [
+        "ClearSpoopyPartridgeTooSpicy-OcHiMe6OjZVqykq5"
+      ],
+      "day": "2026-12-05",
+      "at": "2026-12-05T00:00:02+00:00",
+      "slot": "2026-12-05T00:00:00+00:00",
+      "quota_day": "2026-12-04",
+      "layout": "split",
+      "hook": "GIRL GTA REAL LIFE REALIZATION",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -1897,7 +1920,8 @@
     "FreezingDiligentPheasantKappaWealth-X5V7zZia6Ov_pDNC",
     "BumblingGorgeousKangarooCharlietheUnicorn-8qmAsVcOyoSEQ8Y0",
     "ObedientClearHabaneroNomNom-8GPzfsHq2dvJ7Ntz",
-    "PluckySuperRutabagaOSfrog-VWC6T1_TQLVYwmgu"
+    "PluckySuperRutabagaOSfrog-VWC6T1_TQLVYwmgu",
+    "ClearSpoopyPartridgeTooSpicy-OcHiMe6OjZVqykq5"
   ],
   "rejected": []
 }
