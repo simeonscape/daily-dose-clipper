@@ -193,6 +193,9 @@
     ],
     "2942592971": [
       37882.0
+    ],
+    "2949384961": [
+      1473.0
     ]
   },
   "posted": [
@@ -1843,6 +1846,28 @@
       "hook": "NO WAY THIS IS REAL",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "Jynxzi",
+      "moment": "2949384961",
+      "t": 1473.0,
+      "score": 1808,
+      "viral": 0.3746,
+      "source": "clips",
+      "video_id": "FD_YnXxi_ao",
+      "title": "Jynxzi's vape got cought \ud83d\udc80",
+      "clip_title": "Jynxzi's vape got cought",
+      "clip_ids": [
+        "FancyDeafGrassFeelsBadMan-q5T4GL2G5W-61iY6"
+      ],
+      "day": "2026-12-05",
+      "at": "2026-12-05T15:00:01+00:00",
+      "slot": "2026-12-05T15:00:00+00:00",
+      "quota_day": "2026-12-05",
+      "layout": "game",
+      "hook": "JYNXZI'S VAPE GOT COUGHT",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -1947,7 +1972,8 @@
     "ObedientClearHabaneroNomNom-8GPzfsHq2dvJ7Ntz",
     "PluckySuperRutabagaOSfrog-VWC6T1_TQLVYwmgu",
     "ClearSpoopyPartridgeTooSpicy-OcHiMe6OjZVqykq5",
-    "ModernAgreeableRaisinChefFrank-e70FIzhL1E0zQpwB"
+    "ModernAgreeableRaisinChefFrank-e70FIzhL1E0zQpwB",
+    "FancyDeafGrassFeelsBadMan-q5T4GL2G5W-61iY6"
   ],
   "rejected": []
 }
