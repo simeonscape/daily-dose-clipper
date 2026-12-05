@@ -160,7 +160,8 @@
       5338.0
     ],
     "2945762113": [
-      1380.28
+      1380.28,
+      8475.0
     ],
     "2945860555": [
       4803.0
@@ -1868,6 +1869,29 @@
       "hook": "JYNXZI'S VAPE GOT COUGHT",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "Kai Cenat",
+      "moment": "2945762113",
+      "t": 8475.0,
+      "score": 920,
+      "viral": 0.3268,
+      "source": "clips",
+      "video_id": "Lkb7Y6HvOms",
+      "title": "Got scammed \ud83d\ude2d (Kai Cenat)",
+      "clip_title": "got scammed \ud83d\ude2d",
+      "clip_ids": [
+        "AthleticAthleticPoxBloodTrail-v-pmwQbuKXFuPXBK",
+        "AffluentDifficultJellyfishChocolateRain-MvxZ4aWY4nbbTKY3"
+      ],
+      "day": "2026-12-05",
+      "at": "2026-12-05T18:00:02+00:00",
+      "slot": "2026-12-05T18:00:00+00:00",
+      "quota_day": "2026-12-05",
+      "layout": "cam",
+      "hook": "GOT SCAMMED \ud83d\ude2d",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -1973,7 +1997,9 @@
     "PluckySuperRutabagaOSfrog-VWC6T1_TQLVYwmgu",
     "ClearSpoopyPartridgeTooSpicy-OcHiMe6OjZVqykq5",
     "ModernAgreeableRaisinChefFrank-e70FIzhL1E0zQpwB",
-    "FancyDeafGrassFeelsBadMan-q5T4GL2G5W-61iY6"
+    "FancyDeafGrassFeelsBadMan-q5T4GL2G5W-61iY6",
+    "AthleticAthleticPoxBloodTrail-v-pmwQbuKXFuPXBK",
+    "AffluentDifficultJellyfishChocolateRain-MvxZ4aWY4nbbTKY3"
   ],
   "rejected": []
 }
