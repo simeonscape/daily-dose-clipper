@@ -190,6 +190,9 @@
     ],
     "2948595916": [
       1581.0
+    ],
+    "2942592971": [
+      37882.0
     ]
   },
   "posted": [
@@ -1818,6 +1821,28 @@
       "hook": "GIRL GTA REAL LIFE REALIZATION",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "TypicalGamer",
+      "moment": "2942592971",
+      "t": 37882.0,
+      "score": 1082,
+      "viral": 0.3534,
+      "source": "clips",
+      "video_id": "EQtpsmxv_48",
+      "title": "\"Oh, it's arena going up\" \ud83d\ude33 (TypicalGamer)",
+      "clip_title": "typical gamer",
+      "clip_ids": [
+        "ModernAgreeableRaisinChefFrank-e70FIzhL1E0zQpwB"
+      ],
+      "day": "2026-12-05",
+      "at": "2026-12-05T02:00:02+00:00",
+      "slot": "2026-12-05T02:00:00+00:00",
+      "quota_day": "2026-12-04",
+      "layout": "pip",
+      "hook": "NO WAY THIS IS REAL",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -1921,7 +1946,8 @@
     "BumblingGorgeousKangarooCharlietheUnicorn-8qmAsVcOyoSEQ8Y0",
     "ObedientClearHabaneroNomNom-8GPzfsHq2dvJ7Ntz",
     "PluckySuperRutabagaOSfrog-VWC6T1_TQLVYwmgu",
-    "ClearSpoopyPartridgeTooSpicy-OcHiMe6OjZVqykq5"
+    "ClearSpoopyPartridgeTooSpicy-OcHiMe6OjZVqykq5",
+    "ModernAgreeableRaisinChefFrank-e70FIzhL1E0zQpwB"
   ],
   "rejected": []
 }
