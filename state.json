@@ -198,6 +198,9 @@
     ],
     "2949384961": [
       1473.0
+    ],
+    "2949940903": [
+      17425.72
     ]
   },
   "posted": [
@@ -1915,6 +1918,29 @@
       "hook": "THIS GOT EVERYONE",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "ohnepixel",
+      "moment": "2949940903",
+      "t": 17425.72,
+      "score": 1983,
+      "viral": 0.4745,
+      "source": "clips",
+      "video_id": "rHqOaxnnRT0",
+      "title": "ohnepixel's chat couldn't believe it",
+      "clip_title": "WAS",
+      "clip_ids": [
+        "CallousMuddyLettuceAMPEnergyCherry-2w945Z75voily0XL",
+        "RelentlessTemperedHawkYee-MkNFruD60hvmk8wH"
+      ],
+      "day": "2026-12-05",
+      "at": "2026-12-05T23:00:02+00:00",
+      "slot": "2026-12-05T23:00:00+00:00",
+      "quota_day": "2026-12-05",
+      "layout": "split",
+      "hook": "NOBODY SAW THIS COMING",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -2023,7 +2049,9 @@
     "FancyDeafGrassFeelsBadMan-q5T4GL2G5W-61iY6",
     "AthleticAthleticPoxBloodTrail-v-pmwQbuKXFuPXBK",
     "AffluentDifficultJellyfishChocolateRain-MvxZ4aWY4nbbTKY3",
-    "EnthusiasticSassyPoultryDansGame-UEXfo8yhWr1X1JoG"
+    "EnthusiasticSassyPoultryDansGame-UEXfo8yhWr1X1JoG",
+    "CallousMuddyLettuceAMPEnergyCherry-2w945Z75voily0XL",
+    "RelentlessTemperedHawkYee-MkNFruD60hvmk8wH"
   ],
   "rejected": []
 }
