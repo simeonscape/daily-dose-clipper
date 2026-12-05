@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T03:37:00+00:00",
+  "updated": "2026-12-05T04:57:45+00:00",
   "timezone": "America/New_York",
   "today": "2026-12-04",
   "post_times": [
@@ -17,7 +17,7 @@
     "url": "https://www.youtube.com/channel/UCi-m2DxOpVMscZFNbVjfibg",
     "subscribers": 6,
     "subscribers_hidden": false,
-    "views": 17314,
+    "views": 17359,
     "views_youtube_total": 14633,
     "videos": 83
   },
@@ -30,8 +30,8 @@
       "url": "https://youtube.com/shorts/EQtpsmxv_48",
       "privacy": "public",
       "duration": "PT30S",
-      "views": 168,
-      "likes": 2,
+      "views": 174,
+      "likes": 1,
       "comments": 1,
       "streamer": "TypicalGamer",
       "day": "2026-12-04"
@@ -102,8 +102,8 @@
       "url": "https://youtube.com/shorts/EQtpsmxv_48",
       "privacy": "public",
       "duration": "PT30S",
-      "views": 168,
-      "likes": 2,
+      "views": 174,
+      "likes": 1,
       "comments": 1,
       "streamer": "TypicalGamer",
       "day": "2026-12-04"
@@ -214,7 +214,7 @@
       "url": "https://youtube.com/shorts/nSBwR2nc_jU",
       "privacy": "public",
       "duration": "PT35S",
-      "views": 430,
+      "views": 470,
       "likes": 2,
       "comments": 1,
       "streamer": "Kai Cenat",
@@ -228,7 +228,7 @@
       "url": "https://youtube.com/shorts/Z4tlydczBb4",
       "privacy": "public",
       "duration": "PT53S",
-      "views": 65,
+      "views": 63,
       "likes": 1,
       "comments": 1,
       "streamer": "Jynxzi",
@@ -242,7 +242,7 @@
       "url": "https://youtube.com/shorts/RP5BdfSTqhI",
       "privacy": "public",
       "duration": "PT30S",
-      "views": 390,
+      "views": 391,
       "likes": 10,
       "comments": 1,
       "streamer": "TypicalGamer",
@@ -257,7 +257,7 @@
       "privacy": "public",
       "duration": "PT26S",
       "views": 1852,
-      "likes": 35,
+      "likes": 36,
       "comments": 1,
       "streamer": "ohnepixel",
       "day": "2026-12-02"
