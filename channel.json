@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T15:13:40+00:00",
+  "updated": "2026-12-05T16:19:35+00:00",
   "timezone": "America/New_York",
   "today": "2026-12-05",
   "post_times": [
@@ -17,7 +17,7 @@
     "url": "https://www.youtube.com/channel/UCi-m2DxOpVMscZFNbVjfibg",
     "subscribers": 7,
     "subscribers_hidden": false,
-    "views": 18284,
+    "views": 18886,
     "views_youtube_total": 17981,
     "videos": 84
   },
@@ -30,8 +30,8 @@
       "url": "https://youtube.com/shorts/FD_YnXxi_ao",
       "privacy": "public",
       "duration": "PT26S",
-      "views": 256,
-      "likes": 0,
+      "views": 780,
+      "likes": 2,
       "comments": 1,
       "streamer": "Jynxzi",
       "day": "2026-12-05"
@@ -46,8 +46,8 @@
       "url": "https://youtube.com/shorts/FD_YnXxi_ao",
       "privacy": "public",
       "duration": "PT26S",
-      "views": 256,
-      "likes": 0,
+      "views": 780,
+      "likes": 2,
       "comments": 1,
       "streamer": "Jynxzi",
       "day": "2026-12-05"
@@ -88,7 +88,7 @@
       "url": "https://youtube.com/shorts/55VmKE1c76w",
       "privacy": "public",
       "duration": "PT32S",
-      "views": 1199,
+      "views": 1278,
       "likes": 10,
       "comments": 1,
       "streamer": "CaseOh",
@@ -186,7 +186,7 @@
       "url": "https://youtube.com/shorts/Z4tlydczBb4",
       "privacy": "public",
       "duration": "PT53S",
-      "views": 74,
+      "views": 73,
       "likes": 1,
       "comments": 1,
       "streamer": "Jynxzi",
