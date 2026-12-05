@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T05:59:22+00:00",
+  "updated": "2026-12-05T07:12:26+00:00",
   "timezone": "America/New_York",
   "today": "2026-12-05",
   "post_times": [
@@ -17,7 +17,7 @@
     "url": "https://www.youtube.com/channel/UCi-m2DxOpVMscZFNbVjfibg",
     "subscribers": 6,
     "subscribers_hidden": false,
-    "views": 17434,
+    "views": 17579,
     "views_youtube_total": 14944,
     "videos": 83
   },
@@ -45,8 +45,8 @@
       "url": "https://youtube.com/shorts/fHethOzNALA",
       "privacy": "public",
       "duration": "PT30S",
-      "views": 231,
-      "likes": 2,
+      "views": 297,
+      "likes": 3,
       "comments": 1,
       "streamer": "ohnepixel",
       "day": "2026-12-04"
@@ -59,8 +59,8 @@
       "url": "https://youtube.com/shorts/55VmKE1c76w",
       "privacy": "public",
       "duration": "PT32S",
-      "views": 981,
-      "likes": 7,
+      "views": 1058,
+      "likes": 8,
       "comments": 1,
       "streamer": "CaseOh",
       "day": "2026-12-04"
@@ -130,7 +130,7 @@
       "privacy": "public",
       "duration": "PT36S",
       "views": 872,
-      "likes": 19,
+      "likes": 20,
       "comments": 1,
       "streamer": "CaseOh",
       "day": "2026-12-03"
@@ -213,7 +213,7 @@
       "url": "https://youtube.com/shorts/yw5ad6cLtdk",
       "privacy": "public",
       "duration": "PT48S",
-      "views": 1121,
+      "views": 1123,
       "likes": 8,
       "comments": 1,
       "streamer": "Kai Cenat",
