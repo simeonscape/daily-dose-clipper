@@ -190,7 +190,8 @@
       6379.33
     ],
     "2948595916": [
-      1581.0
+      1581.0,
+      1267.36
     ],
     "2942592971": [
       37882.0
@@ -1892,6 +1893,28 @@
       "hook": "GOT SCAMMED \ud83d\ude2d",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "CaseOh",
+      "moment": "2948595916",
+      "t": 1267.36,
+      "score": 5057,
+      "viral": 0.393,
+      "source": "clips",
+      "video_id": "LrehiuY2VfM",
+      "title": "CaseOh said WHAT? \ud83d\ude02",
+      "clip_title": "AAAAHHHH",
+      "clip_ids": [
+        "EnthusiasticSassyPoultryDansGame-UEXfo8yhWr1X1JoG"
+      ],
+      "day": "2026-12-05",
+      "at": "2026-12-05T21:00:02+00:00",
+      "slot": "2026-12-05T21:00:00+00:00",
+      "quota_day": "2026-12-05",
+      "layout": "split",
+      "hook": "THIS GOT EVERYONE",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -1999,7 +2022,8 @@
     "ModernAgreeableRaisinChefFrank-e70FIzhL1E0zQpwB",
     "FancyDeafGrassFeelsBadMan-q5T4GL2G5W-61iY6",
     "AthleticAthleticPoxBloodTrail-v-pmwQbuKXFuPXBK",
-    "AffluentDifficultJellyfishChocolateRain-MvxZ4aWY4nbbTKY3"
+    "AffluentDifficultJellyfishChocolateRain-MvxZ4aWY4nbbTKY3",
+    "EnthusiasticSassyPoultryDansGame-UEXfo8yhWr1X1JoG"
   ],
   "rejected": []
 }
