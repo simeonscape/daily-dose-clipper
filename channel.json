@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T01:49:21+00:00",
+  "updated": "2026-12-06T02:50:11+00:00",
   "timezone": "America/New_York",
   "today": "2026-12-05",
   "post_times": [
@@ -17,11 +17,25 @@
     "url": "https://www.youtube.com/channel/UCi-m2DxOpVMscZFNbVjfibg",
     "subscribers": 9,
     "subscribers_hidden": false,
-    "views": 22003,
+    "views": 22432,
     "views_youtube_total": 17981,
-    "videos": 87
+    "videos": 88
   },
   "today_videos": [
+    {
+      "id": "XSgdngj1yWU",
+      "title": "TG Sings (TypicalGamer) 😳",
+      "published": "2026-12-06T02:00:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/XSgdngj1yWU/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/XSgdngj1yWU",
+      "privacy": "public",
+      "duration": "PT20S",
+      "views": 220,
+      "likes": 2,
+      "comments": 1,
+      "streamer": "TypicalGamer",
+      "day": "2026-12-05"
+    },
     {
       "id": "rHqOaxnnRT0",
       "title": "ohnepixel's chat couldn't believe it",
@@ -30,8 +44,8 @@
       "url": "https://youtube.com/shorts/rHqOaxnnRT0",
       "privacy": "public",
       "duration": "PT10S",
-      "views": 754,
-      "likes": 6,
+      "views": 963,
+      "likes": 4,
       "comments": 1,
       "streamer": "ohnepixel",
       "day": "2026-12-05"
@@ -58,7 +72,7 @@
       "url": "https://youtube.com/shorts/Lkb7Y6HvOms",
       "privacy": "public",
       "duration": "PT30S",
-      "views": 968,
+      "views": 969,
       "likes": 17,
       "comments": 1,
       "streamer": "Kai Cenat",
@@ -81,6 +95,20 @@
   ],
   "recent": [
     {
+      "id": "XSgdngj1yWU",
+      "title": "TG Sings (TypicalGamer) 😳",
+      "published": "2026-12-06T02:00:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/XSgdngj1yWU/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/XSgdngj1yWU",
+      "privacy": "public",
+      "duration": "PT20S",
+      "views": 220,
+      "likes": 2,
+      "comments": 1,
+      "streamer": "TypicalGamer",
+      "day": "2026-12-05"
+    },
+    {
       "id": "rHqOaxnnRT0",
       "title": "ohnepixel's chat couldn't believe it",
       "published": "2026-12-05T23:00:25Z",
@@ -88,8 +116,8 @@
       "url": "https://youtube.com/shorts/rHqOaxnnRT0",
       "privacy": "public",
       "duration": "PT10S",
-      "views": 754,
-      "likes": 6,
+      "views": 963,
+      "likes": 4,
       "comments": 1,
       "streamer": "ohnepixel",
       "day": "2026-12-05"
@@ -116,7 +144,7 @@
       "url": "https://youtube.com/shorts/Lkb7Y6HvOms",
       "privacy": "public",
       "duration": "PT30S",
-      "views": 968,
+      "views": 969,
       "likes": 17,
       "comments": 1,
       "streamer": "Kai Cenat",
@@ -144,7 +172,7 @@
       "url": "https://youtube.com/shorts/EQtpsmxv_48",
       "privacy": "public",
       "duration": "PT30S",
-      "views": 254,
+      "views": 239,
       "likes": 1,
       "comments": 1,
       "streamer": "TypicalGamer",
@@ -172,7 +200,7 @@
       "url": "https://youtube.com/shorts/55VmKE1c76w",
       "privacy": "public",
       "duration": "PT32S",
-      "views": 1381,
+      "views": 1389,
       "likes": 10,
       "comments": 1,
       "streamer": "CaseOh",
@@ -284,7 +312,7 @@
       "url": "https://youtube.com/shorts/RP5BdfSTqhI",
       "privacy": "public",
       "duration": "PT30S",
-      "views": 393,
+      "views": 394,
       "likes": 10,
       "comments": 1,
       "streamer": "TypicalGamer",
@@ -298,7 +326,7 @@
       "url": "https://youtube.com/shorts/AbMlY9cA-SU",
       "privacy": "public",
       "duration": "PT26S",
-      "views": 1886,
+      "views": 1888,
       "likes": 37,
       "comments": 1,
       "streamer": "ohnepixel",
@@ -326,7 +354,7 @@
       "url": "https://youtube.com/shorts/yw5ad6cLtdk",
       "privacy": "public",
       "duration": "PT48S",
-      "views": 1140,
+      "views": 1143,
       "likes": 8,
       "comments": 1,
       "streamer": "Kai Cenat",
@@ -345,20 +373,6 @@
       "comments": 1,
       "streamer": "Jynxzi",
       "day": "2026-12-02"
-    },
-    {
-      "id": "hGAn9AoDnaQ",
-      "title": "He figures out a infinite money glitch that actually works (TypicalGamer) 😳",
-      "published": "2026-12-02T02:19:15Z",
-      "thumbnail": "https://i.ytimg.com/vi/hGAn9AoDnaQ/mqdefault.jpg",
-      "url": "https://youtube.com/shorts/hGAn9AoDnaQ",
-      "privacy": "public",
-      "duration": "PT30S",
-      "views": 325,
-      "likes": 5,
-      "comments": 1,
-      "streamer": "TypicalGamer",
-      "day": "2026-12-01"
     }
   ]
 }
