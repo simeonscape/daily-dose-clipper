@@ -201,7 +201,8 @@
       1473.0
     ],
     "2949940903": [
-      17425.72
+      17425.72,
+      1029.9
     ],
     "2950537378": [
       21701.0
@@ -2039,6 +2040,28 @@
       "hook": "MY BAD",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "ohnepixel",
+      "moment": "2949940903",
+      "t": 1029.9,
+      "score": 4379,
+      "viral": 0.3951,
+      "source": "clips",
+      "video_id": "TEUHFK8sZ18",
+      "title": "Ohne co-stream pgl major (ohnepixel) \ud83d\ude33",
+      "clip_title": "ohne co-stream pgl major",
+      "clip_ids": [
+        "QuaintSincereLasagnaKappaPride-xWphL7Gjo4y2e0Fd"
+      ],
+      "day": "2026-12-06",
+      "at": "2026-12-06T23:00:01+00:00",
+      "slot": "2026-12-06T23:00:00+00:00",
+      "quota_day": "2026-12-06",
+      "layout": "split",
+      "hook": "OHNE CO-STREAM PGL MAJOR",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -2153,7 +2176,8 @@
     "LittleSteamySaladBabyRage-eIM5f_HBKD8j0-mj",
     "SpicyBrainyRedpandaCharlieBitMe-hCvBKHP7Zgk2rHIV",
     "DeterminedDullHerringHotPokket-gCi5YpFG15rz0Za5",
-    "JollySourRavenPJSalt-n0WB98cqQOq7Ja7Z"
+    "JollySourRavenPJSalt-n0WB98cqQOq7Ja7Z",
+    "QuaintSincereLasagnaKappaPride-xWphL7Gjo4y2e0Fd"
   ],
   "rejected": []
 }
