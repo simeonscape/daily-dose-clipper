@@ -202,6 +202,9 @@
     ],
     "2949940903": [
       17425.72
+    ],
+    "2950537378": [
+      21701.0
     ]
   },
   "posted": [
@@ -1964,6 +1967,28 @@
       "hook": "TG SINGS",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "Jynxzi",
+      "moment": "2950537378",
+      "t": 21701.0,
+      "score": 1419,
+      "viral": 0.5228,
+      "source": "clips",
+      "video_id": "apXjriCg8EM",
+      "title": "Hoodie aura (Jynxzi) \ud83d\ude02",
+      "clip_title": "Hoodie aura",
+      "clip_ids": [
+        "SpicyBrainyRedpandaCharlieBitMe-hCvBKHP7Zgk2rHIV"
+      ],
+      "day": "2026-12-06",
+      "at": "2026-12-06T15:00:03+00:00",
+      "slot": "2026-12-06T15:00:00+00:00",
+      "quota_day": "2026-12-06",
+      "layout": "split",
+      "hook": "HOODIE AURA",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -2075,7 +2100,8 @@
     "EnthusiasticSassyPoultryDansGame-UEXfo8yhWr1X1JoG",
     "CallousMuddyLettuceAMPEnergyCherry-2w945Z75voily0XL",
     "RelentlessTemperedHawkYee-MkNFruD60hvmk8wH",
-    "LittleSteamySaladBabyRage-eIM5f_HBKD8j0-mj"
+    "LittleSteamySaladBabyRage-eIM5f_HBKD8j0-mj",
+    "SpicyBrainyRedpandaCharlieBitMe-hCvBKHP7Zgk2rHIV"
   ],
   "rejected": []
 }
