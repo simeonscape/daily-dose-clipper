@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T11:25:15+00:00",
+  "updated": "2026-12-06T12:21:26+00:00",
   "timezone": "America/New_York",
   "today": "2026-12-06",
   "post_times": [
@@ -17,7 +17,7 @@
     "url": "https://www.youtube.com/channel/UCi-m2DxOpVMscZFNbVjfibg",
     "subscribers": 9,
     "subscribers_hidden": false,
-    "views": 23184,
+    "views": 23236,
     "views_youtube_total": 20268,
     "videos": 88
   },
@@ -31,7 +31,7 @@
       "url": "https://youtube.com/shorts/XSgdngj1yWU",
       "privacy": "public",
       "duration": "PT20S",
-      "views": 568,
+      "views": 613,
       "likes": 3,
       "comments": 1,
       "streamer": "TypicalGamer",
@@ -46,7 +46,7 @@
       "privacy": "public",
       "duration": "PT10S",
       "views": 1051,
-      "likes": 4,
+      "likes": 3,
       "comments": 1,
       "streamer": "ohnepixel",
       "day": "2026-12-05"
@@ -101,7 +101,7 @@
       "url": "https://youtube.com/shorts/EQtpsmxv_48",
       "privacy": "public",
       "duration": "PT30S",
-      "views": 272,
+      "views": 279,
       "likes": 1,
       "comments": 1,
       "streamer": "TypicalGamer",
