@@ -205,6 +205,9 @@
     ],
     "2950537378": [
       21701.0
+    ],
+    "2950148853": [
+      5248.0
     ]
   },
   "posted": [
@@ -1989,6 +1992,28 @@
       "hook": "HOODIE AURA",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "Kai Cenat",
+      "moment": "2950148853",
+      "t": 5248.0,
+      "score": 3883,
+      "viral": 0.3834,
+      "source": "clips",
+      "video_id": "qNzGYKcbvmQ",
+      "title": "HES SO CONFUSED LMAOOOOO (Kai Cenat) \ud83d\ude02",
+      "clip_title": "HES SO CONFUSED LMAOOOOO",
+      "clip_ids": [
+        "DeterminedDullHerringHotPokket-gCi5YpFG15rz0Za5"
+      ],
+      "day": "2026-12-06",
+      "at": "2026-12-06T18:00:02+00:00",
+      "slot": "2026-12-06T18:00:00+00:00",
+      "quota_day": "2026-12-06",
+      "layout": "cam",
+      "hook": "HES SO CONFUSED LMAOOOOO",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -2101,7 +2126,8 @@
     "CallousMuddyLettuceAMPEnergyCherry-2w945Z75voily0XL",
     "RelentlessTemperedHawkYee-MkNFruD60hvmk8wH",
     "LittleSteamySaladBabyRage-eIM5f_HBKD8j0-mj",
-    "SpicyBrainyRedpandaCharlieBitMe-hCvBKHP7Zgk2rHIV"
+    "SpicyBrainyRedpandaCharlieBitMe-hCvBKHP7Zgk2rHIV",
+    "DeterminedDullHerringHotPokket-gCi5YpFG15rz0Za5"
   ],
   "rejected": []
 }
