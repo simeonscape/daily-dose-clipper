@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T20:46:20+00:00",
+  "updated": "2026-12-06T21:44:40+00:00",
   "timezone": "America/New_York",
   "today": "2026-12-06",
   "post_times": [
@@ -17,11 +17,25 @@
     "url": "https://www.youtube.com/channel/UCi-m2DxOpVMscZFNbVjfibg",
     "subscribers": 9,
     "subscribers_hidden": false,
-    "views": 26802,
+    "views": 27292,
     "views_youtube_total": 23368,
-    "videos": 90
+    "videos": 91
   },
   "today_videos": [
+    {
+      "id": "5NjYp0leUtE",
+      "title": "My bad (CaseOh) 😳",
+      "published": "2026-12-06T21:00:33Z",
+      "thumbnail": "https://i.ytimg.com/vi/5NjYp0leUtE/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/5NjYp0leUtE",
+      "privacy": "public",
+      "duration": "PT23S",
+      "views": 416,
+      "likes": 3,
+      "comments": 1,
+      "streamer": "CaseOh",
+      "day": "2026-12-06"
+    },
     {
       "id": "qNzGYKcbvmQ",
       "title": "HES SO CONFUSED LMAOOOOO (Kai Cenat) 😂",
@@ -30,7 +44,7 @@
       "url": "https://youtube.com/shorts/qNzGYKcbvmQ",
       "privacy": "public",
       "duration": "PT30S",
-      "views": 1584,
+      "views": 1598,
       "likes": 4,
       "comments": 1,
       "streamer": "Kai Cenat",
@@ -44,8 +58,8 @@
       "url": "https://youtube.com/shorts/apXjriCg8EM",
       "privacy": "public",
       "duration": "PT40S",
-      "views": 1191,
-      "likes": 30,
+      "views": 1242,
+      "likes": 31,
       "comments": 1,
       "streamer": "Jynxzi",
       "day": "2026-12-06"
@@ -53,6 +67,20 @@
   ],
   "recent": [
     {
+      "id": "5NjYp0leUtE",
+      "title": "My bad (CaseOh) 😳",
+      "published": "2026-12-06T21:00:33Z",
+      "thumbnail": "https://i.ytimg.com/vi/5NjYp0leUtE/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/5NjYp0leUtE",
+      "privacy": "public",
+      "duration": "PT23S",
+      "views": 416,
+      "likes": 3,
+      "comments": 1,
+      "streamer": "CaseOh",
+      "day": "2026-12-06"
+    },
+    {
       "id": "qNzGYKcbvmQ",
       "title": "HES SO CONFUSED LMAOOOOO (Kai Cenat) 😂",
       "published": "2026-12-06T18:00:23Z",
@@ -60,7 +88,7 @@
       "url": "https://youtube.com/shorts/qNzGYKcbvmQ",
       "privacy": "public",
       "duration": "PT30S",
-      "views": 1584,
+      "views": 1598,
       "likes": 4,
       "comments": 1,
       "streamer": "Kai Cenat",
@@ -74,8 +102,8 @@
       "url": "https://youtube.com/shorts/apXjriCg8EM",
       "privacy": "public",
       "duration": "PT40S",
-      "views": 1191,
-      "likes": 30,
+      "views": 1242,
+      "likes": 31,
       "comments": 1,
       "streamer": "Jynxzi",
       "day": "2026-12-06"
@@ -88,7 +116,7 @@
       "url": "https://youtube.com/shorts/XSgdngj1yWU",
       "privacy": "public",
       "duration": "PT20S",
-      "views": 765,
+      "views": 774,
       "likes": 5,
       "comments": 1,
       "streamer": "TypicalGamer",
@@ -316,20 +344,6 @@
       "likes": 37,
       "comments": 1,
       "streamer": "ohnepixel",
-      "day": "2026-12-02"
-    },
-    {
-      "id": "Wg36-2PpccM",
-      "title": "HES ALIVE???? (CaseOh) 😂",
-      "published": "2026-12-02T22:08:53Z",
-      "thumbnail": "https://i.ytimg.com/vi/Wg36-2PpccM/mqdefault.jpg",
-      "url": "https://youtube.com/shorts/Wg36-2PpccM",
-      "privacy": "public",
-      "duration": "PT28S",
-      "views": 1022,
-      "likes": 23,
-      "comments": 2,
-      "streamer": "CaseOh",
       "day": "2026-12-02"
     }
   ]
