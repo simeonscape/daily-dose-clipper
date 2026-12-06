@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T14:45:51+00:00",
+  "updated": "2026-12-06T15:42:49+00:00",
   "timezone": "America/New_York",
   "today": "2026-12-06",
   "post_times": [
@@ -17,12 +17,41 @@
     "url": "https://www.youtube.com/channel/UCi-m2DxOpVMscZFNbVjfibg",
     "subscribers": 9,
     "subscribers_hidden": false,
-    "views": 23507,
-    "views_youtube_total": 20268,
-    "videos": 88
+    "views": 23874,
+    "views_youtube_total": 23368,
+    "videos": 89
   },
-  "today_videos": [],
+  "today_videos": [
+    {
+      "id": "apXjriCg8EM",
+      "title": "Hoodie aura (Jynxzi) 😂",
+      "published": "2026-12-06T15:00:38Z",
+      "thumbnail": "https://i.ytimg.com/vi/apXjriCg8EM/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/apXjriCg8EM",
+      "privacy": "public",
+      "duration": "PT40S",
+      "views": 286,
+      "likes": 6,
+      "comments": 1,
+      "streamer": "Jynxzi",
+      "day": "2026-12-06"
+    }
+  ],
   "recent": [
+    {
+      "id": "apXjriCg8EM",
+      "title": "Hoodie aura (Jynxzi) 😂",
+      "published": "2026-12-06T15:00:38Z",
+      "thumbnail": "https://i.ytimg.com/vi/apXjriCg8EM/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/apXjriCg8EM",
+      "privacy": "public",
+      "duration": "PT40S",
+      "views": 286,
+      "likes": 6,
+      "comments": 1,
+      "streamer": "Jynxzi",
+      "day": "2026-12-06"
+    },
     {
       "id": "XSgdngj1yWU",
       "title": "TG Sings (TypicalGamer) 😳",
@@ -45,7 +74,7 @@
       "url": "https://youtube.com/shorts/rHqOaxnnRT0",
       "privacy": "public",
       "duration": "PT10S",
-      "views": 1052,
+      "views": 1056,
       "likes": 3,
       "comments": 1,
       "streamer": "ohnepixel",
@@ -59,8 +88,8 @@
       "url": "https://youtube.com/shorts/LrehiuY2VfM",
       "privacy": "public",
       "duration": "PT28S",
-      "views": 1296,
-      "likes": 18,
+      "views": 1361,
+      "likes": 19,
       "comments": 2,
       "streamer": "CaseOh",
       "day": "2026-12-05"
@@ -73,7 +102,7 @@
       "url": "https://youtube.com/shorts/Lkb7Y6HvOms",
       "privacy": "public",
       "duration": "PT30S",
-      "views": 978,
+      "views": 979,
       "likes": 17,
       "comments": 1,
       "streamer": "Kai Cenat",
@@ -101,7 +130,7 @@
       "url": "https://youtube.com/shorts/EQtpsmxv_48",
       "privacy": "public",
       "duration": "PT30S",
-      "views": 279,
+      "views": 288,
       "likes": 1,
       "comments": 1,
       "streamer": "TypicalGamer",
@@ -115,7 +144,7 @@
       "url": "https://youtube.com/shorts/fHethOzNALA",
       "privacy": "public",
       "duration": "PT30S",
-      "views": 314,
+      "views": 316,
       "likes": 3,
       "comments": 1,
       "streamer": "ohnepixel",
@@ -129,7 +158,7 @@
       "url": "https://youtube.com/shorts/55VmKE1c76w",
       "privacy": "public",
       "duration": "PT32S",
-      "views": 1460,
+      "views": 1458,
       "likes": 10,
       "comments": 1,
       "streamer": "CaseOh",
@@ -255,7 +284,7 @@
       "url": "https://youtube.com/shorts/AbMlY9cA-SU",
       "privacy": "public",
       "duration": "PT26S",
-      "views": 1900,
+      "views": 1901,
       "likes": 37,
       "comments": 1,
       "streamer": "ohnepixel",
@@ -287,20 +316,6 @@
       "likes": 8,
       "comments": 1,
       "streamer": "Kai Cenat",
-      "day": "2026-12-02"
-    },
-    {
-      "id": "JV3iGfreOMw",
-      "title": "Jynxzi-s first one in a krillion 🔥",
-      "published": "2026-12-02T17:12:38Z",
-      "thumbnail": "https://i.ytimg.com/vi/JV3iGfreOMw/mqdefault.jpg",
-      "url": "https://youtube.com/shorts/JV3iGfreOMw",
-      "privacy": "public",
-      "duration": "PT25S",
-      "views": 1064,
-      "likes": 18,
-      "comments": 1,
-      "streamer": "Jynxzi",
       "day": "2026-12-02"
     }
   ]
