@@ -208,6 +208,9 @@
     ],
     "2950148853": [
       5248.0
+    ],
+    "2949540970": [
+      5711.0
     ]
   },
   "posted": [
@@ -2014,6 +2017,28 @@
       "hook": "HES SO CONFUSED LMAOOOOO",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "CaseOh",
+      "moment": "2949540970",
+      "t": 5711.0,
+      "score": 6494,
+      "viral": 0.3768,
+      "source": "clips",
+      "video_id": "5NjYp0leUtE",
+      "title": "My bad (CaseOh) \ud83d\ude33",
+      "clip_title": "my bad",
+      "clip_ids": [
+        "JollySourRavenPJSalt-n0WB98cqQOq7Ja7Z"
+      ],
+      "day": "2026-12-06",
+      "at": "2026-12-06T21:00:02+00:00",
+      "slot": "2026-12-06T21:00:00+00:00",
+      "quota_day": "2026-12-06",
+      "layout": "split",
+      "hook": "MY BAD",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -2127,7 +2152,8 @@
     "RelentlessTemperedHawkYee-MkNFruD60hvmk8wH",
     "LittleSteamySaladBabyRage-eIM5f_HBKD8j0-mj",
     "SpicyBrainyRedpandaCharlieBitMe-hCvBKHP7Zgk2rHIV",
-    "DeterminedDullHerringHotPokket-gCi5YpFG15rz0Za5"
+    "DeterminedDullHerringHotPokket-gCi5YpFG15rz0Za5",
+    "JollySourRavenPJSalt-n0WB98cqQOq7Ja7Z"
   ],
   "rejected": []
 }
