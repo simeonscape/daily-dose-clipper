@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T20:29:49+00:00",
+  "updated": "2026-12-07T21:35:06+00:00",
   "timezone": "America/New_York",
   "today": "2026-12-07",
   "post_times": [
@@ -15,11 +15,11 @@
     "handle": "@daiiydoseofstreamers",
     "thumbnail": "https://yt3.ggpht.com/Uu6O8X3IEwHtJjxxFUBu73TnciuhwBZyfExiINoKdZ390SkOebQybjR8oGgx3DWCYJLi56u-_2w=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/channel/UCi-m2DxOpVMscZFNbVjfibg",
-    "subscribers": 11,
+    "subscribers": 10,
     "subscribers_hidden": false,
-    "views": 30340,
-    "views_youtube_total": 29088,
-    "videos": 94
+    "views": 30627,
+    "views_youtube_total": 27194,
+    "videos": 93
   },
   "today_videos": [
     {
@@ -30,8 +30,8 @@
       "url": "https://youtube.com/shorts/DyLWIlkvfrc",
       "privacy": "public",
       "duration": "PT37S",
-      "views": 927,
-      "likes": 42,
+      "views": 1213,
+      "likes": 43,
       "comments": 1,
       "streamer": "Jynxzi",
       "day": "2026-12-07"
@@ -46,8 +46,8 @@
       "url": "https://youtube.com/shorts/DyLWIlkvfrc",
       "privacy": "public",
       "duration": "PT37S",
-      "views": 927,
-      "likes": 42,
+      "views": 1213,
+      "likes": 43,
       "comments": 1,
       "streamer": "Jynxzi",
       "day": "2026-12-07"
@@ -60,7 +60,7 @@
       "url": "https://youtube.com/shorts/U5hYEg7sQjo",
       "privacy": "public",
       "duration": "PT30S",
-      "views": 329,
+      "views": 328,
       "likes": 1,
       "comments": 1,
       "streamer": "TypicalGamer",
@@ -74,7 +74,7 @@
       "url": "https://youtube.com/shorts/TEUHFK8sZ18",
       "privacy": "public",
       "duration": "PT18S",
-      "views": 139,
+      "views": 138,
       "likes": 0,
       "comments": 1,
       "streamer": "ohnepixel",
@@ -158,7 +158,7 @@
       "url": "https://youtube.com/shorts/LrehiuY2VfM",
       "privacy": "public",
       "duration": "PT28S",
-      "views": 1856,
+      "views": 1859,
       "likes": 19,
       "comments": 2,
       "streamer": "CaseOh",
