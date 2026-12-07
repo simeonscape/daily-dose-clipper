@@ -209,7 +209,8 @@
       21701.0
     ],
     "2950148853": [
-      5248.0
+      5248.0,
+      4086.3
     ],
     "2949540970": [
       5711.0
@@ -2110,6 +2111,28 @@
       "hook": "THIS WENT SO WRONG",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "Kai Cenat",
+      "moment": "2950148853",
+      "t": 4086.3,
+      "score": 3190,
+      "viral": 0.3727,
+      "source": "clips",
+      "video_id": "F-Wae_e_c8Q",
+      "title": "Kai Cenat said WHAT? \ud83d\ude02",
+      "clip_title": "random",
+      "clip_ids": [
+        "RefinedObliquePresidentAMPEnergy-eZFGFdooIrPPviDS"
+      ],
+      "day": "2026-12-07",
+      "at": "2026-12-07T22:00:02+00:00",
+      "slot": "2026-12-07T22:00:00+00:00",
+      "quota_day": "2026-12-07",
+      "layout": "split",
+      "hook": "NOBODY WAS READY",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -2227,7 +2250,8 @@
     "JollySourRavenPJSalt-n0WB98cqQOq7Ja7Z",
     "QuaintSincereLasagnaKappaPride-xWphL7Gjo4y2e0Fd",
     "TriangularImportantGalagoPMSTwin-DffNm9DnZVbEiF_f",
-    "FragileJazzyApeTheTarFu-LooMK45idLIC-1CD"
+    "FragileJazzyApeTheTarFu-LooMK45idLIC-1CD",
+    "RefinedObliquePresidentAMPEnergy-eZFGFdooIrPPviDS"
   ],
   "rejected": []
 }
