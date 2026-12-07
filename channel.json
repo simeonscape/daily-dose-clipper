@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T13:09:22+00:00",
+  "updated": "2026-12-07T14:43:26+00:00",
   "timezone": "America/New_York",
   "today": "2026-12-07",
   "post_times": [
@@ -17,8 +17,8 @@
     "url": "https://www.youtube.com/channel/UCi-m2DxOpVMscZFNbVjfibg",
     "subscribers": 10,
     "subscribers_hidden": false,
-    "views": 29113,
-    "views_youtube_total": 23368,
+    "views": 29130,
+    "views_youtube_total": 27194,
     "videos": 93
   },
   "today_videos": [],
@@ -87,7 +87,7 @@
       "url": "https://youtube.com/shorts/apXjriCg8EM",
       "privacy": "public",
       "duration": "PT40S",
-      "views": 1671,
+      "views": 1688,
       "likes": 41,
       "comments": 1,
       "streamer": "Jynxzi",
