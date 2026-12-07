@@ -213,6 +213,9 @@
     ],
     "2949540970": [
       5711.0
+    ],
+    "2951696083": [
+      1855.6
     ]
   },
   "posted": [
@@ -2085,6 +2088,28 @@
       "hook": "IF I PULL PURPLE",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "Jynxzi",
+      "moment": "2951696083",
+      "t": 1855.6,
+      "score": 4029,
+      "viral": 0.4578,
+      "source": "clips",
+      "video_id": "DyLWIlkvfrc",
+      "title": "Jynxzi's worst moment on stream",
+      "clip_title": "PARDON???",
+      "clip_ids": [
+        "FragileJazzyApeTheTarFu-LooMK45idLIC-1CD"
+      ],
+      "day": "2026-12-07",
+      "at": "2026-12-07T17:20:22+00:00",
+      "slot": "2026-12-07T17:00:00+00:00",
+      "quota_day": "2026-12-07",
+      "layout": "cam",
+      "hook": "THIS WENT SO WRONG",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -2201,7 +2226,8 @@
     "DeterminedDullHerringHotPokket-gCi5YpFG15rz0Za5",
     "JollySourRavenPJSalt-n0WB98cqQOq7Ja7Z",
     "QuaintSincereLasagnaKappaPride-xWphL7Gjo4y2e0Fd",
-    "TriangularImportantGalagoPMSTwin-DffNm9DnZVbEiF_f"
+    "TriangularImportantGalagoPMSTwin-DffNm9DnZVbEiF_f",
+    "FragileJazzyApeTheTarFu-LooMK45idLIC-1CD"
   ],
   "rejected": []
 }
