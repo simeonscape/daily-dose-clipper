@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T21:35:06+00:00",
+  "updated": "2026-12-07T22:58:33+00:00",
   "timezone": "America/New_York",
   "today": "2026-12-07",
   "post_times": [
@@ -15,13 +15,27 @@
     "handle": "@daiiydoseofstreamers",
     "thumbnail": "https://yt3.ggpht.com/Uu6O8X3IEwHtJjxxFUBu73TnciuhwBZyfExiINoKdZ390SkOebQybjR8oGgx3DWCYJLi56u-_2w=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/channel/UCi-m2DxOpVMscZFNbVjfibg",
-    "subscribers": 10,
+    "subscribers": 12,
     "subscribers_hidden": false,
-    "views": 30627,
-    "views_youtube_total": 27194,
-    "videos": 93
+    "views": 31151,
+    "views_youtube_total": 29088,
+    "videos": 95
   },
   "today_videos": [
+    {
+      "id": "F-Wae_e_c8Q",
+      "title": "Kai Cenat said WHAT? 😂",
+      "published": "2026-12-07T22:00:28Z",
+      "thumbnail": "https://i.ytimg.com/vi/F-Wae_e_c8Q/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/F-Wae_e_c8Q",
+      "privacy": "public",
+      "duration": "PT24S",
+      "views": 340,
+      "likes": 8,
+      "comments": 1,
+      "streamer": "Kai Cenat",
+      "day": "2026-12-07"
+    },
     {
       "id": "DyLWIlkvfrc",
       "title": "Jynxzi's worst moment on stream",
@@ -30,7 +44,7 @@
       "url": "https://youtube.com/shorts/DyLWIlkvfrc",
       "privacy": "public",
       "duration": "PT37S",
-      "views": 1213,
+      "views": 1350,
       "likes": 43,
       "comments": 1,
       "streamer": "Jynxzi",
@@ -39,6 +53,20 @@
   ],
   "recent": [
     {
+      "id": "F-Wae_e_c8Q",
+      "title": "Kai Cenat said WHAT? 😂",
+      "published": "2026-12-07T22:00:28Z",
+      "thumbnail": "https://i.ytimg.com/vi/F-Wae_e_c8Q/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/F-Wae_e_c8Q",
+      "privacy": "public",
+      "duration": "PT24S",
+      "views": 340,
+      "likes": 8,
+      "comments": 1,
+      "streamer": "Kai Cenat",
+      "day": "2026-12-07"
+    },
+    {
       "id": "DyLWIlkvfrc",
       "title": "Jynxzi's worst moment on stream",
       "published": "2026-12-07T17:20:52Z",
@@ -46,7 +74,7 @@
       "url": "https://youtube.com/shorts/DyLWIlkvfrc",
       "privacy": "public",
       "duration": "PT37S",
-      "views": 1213,
+      "views": 1350,
       "likes": 43,
       "comments": 1,
       "streamer": "Jynxzi",
@@ -60,7 +88,7 @@
       "url": "https://youtube.com/shorts/U5hYEg7sQjo",
       "privacy": "public",
       "duration": "PT30S",
-      "views": 328,
+      "views": 343,
       "likes": 1,
       "comments": 1,
       "streamer": "TypicalGamer",
@@ -158,7 +186,7 @@
       "url": "https://youtube.com/shorts/LrehiuY2VfM",
       "privacy": "public",
       "duration": "PT28S",
-      "views": 1859,
+      "views": 1857,
       "likes": 19,
       "comments": 2,
       "streamer": "CaseOh",
@@ -228,8 +256,8 @@
       "url": "https://youtube.com/shorts/55VmKE1c76w",
       "privacy": "public",
       "duration": "PT32S",
-      "views": 1716,
-      "likes": 11,
+      "views": 1750,
+      "likes": 12,
       "comments": 1,
       "streamer": "CaseOh",
       "day": "2026-12-04"
@@ -302,20 +330,6 @@
       "likes": 20,
       "comments": 1,
       "streamer": "CaseOh",
-      "day": "2026-12-03"
-    },
-    {
-      "id": "nSBwR2nc_jU",
-      "title": "Kai was up 500k and died (Kai Cenat) 💀",
-      "published": "2026-12-03T19:20:38Z",
-      "thumbnail": "https://i.ytimg.com/vi/nSBwR2nc_jU/mqdefault.jpg",
-      "url": "https://youtube.com/shorts/nSBwR2nc_jU",
-      "privacy": "public",
-      "duration": "PT35S",
-      "views": 792,
-      "likes": 4,
-      "comments": 1,
-      "streamer": "Kai Cenat",
       "day": "2026-12-03"
     }
   ]
