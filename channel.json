@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T23:57:59+00:00",
+  "updated": "2026-12-08T01:12:42+00:00",
   "timezone": "America/New_York",
   "today": "2026-12-07",
   "post_times": [
@@ -15,13 +15,27 @@
     "handle": "@daiiydoseofstreamers",
     "thumbnail": "https://yt3.ggpht.com/Uu6O8X3IEwHtJjxxFUBu73TnciuhwBZyfExiINoKdZ390SkOebQybjR8oGgx3DWCYJLi56u-_2w=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/channel/UCi-m2DxOpVMscZFNbVjfibg",
-    "subscribers": 12,
+    "subscribers": 13,
     "subscribers_hidden": false,
-    "views": 31609,
+    "views": 32116,
     "views_youtube_total": 29088,
-    "videos": 95
+    "videos": 96
   },
   "today_videos": [
+    {
+      "id": "zvMPIkNm4d8",
+      "title": "Cool man (CaseOh) 😂",
+      "published": "2026-12-08T00:00:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/zvMPIkNm4d8/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/zvMPIkNm4d8",
+      "privacy": "public",
+      "duration": "PT30S",
+      "views": 316,
+      "likes": 13,
+      "comments": 7,
+      "streamer": "CaseOh",
+      "day": "2026-12-07"
+    },
     {
       "id": "F-Wae_e_c8Q",
       "title": "Kai Cenat said WHAT? 😂",
@@ -30,8 +44,8 @@
       "url": "https://youtube.com/shorts/F-Wae_e_c8Q",
       "privacy": "public",
       "duration": "PT24S",
-      "views": 786,
-      "likes": 23,
+      "views": 851,
+      "likes": 21,
       "comments": 1,
       "streamer": "Kai Cenat",
       "day": "2026-12-07"
@@ -44,8 +58,8 @@
       "url": "https://youtube.com/shorts/DyLWIlkvfrc",
       "privacy": "public",
       "duration": "PT37S",
-      "views": 1357,
-      "likes": 43,
+      "views": 1460,
+      "likes": 44,
       "comments": 1,
       "streamer": "Jynxzi",
       "day": "2026-12-07"
@@ -53,6 +67,20 @@
   ],
   "recent": [
     {
+      "id": "zvMPIkNm4d8",
+      "title": "Cool man (CaseOh) 😂",
+      "published": "2026-12-08T00:00:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/zvMPIkNm4d8/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/zvMPIkNm4d8",
+      "privacy": "public",
+      "duration": "PT30S",
+      "views": 316,
+      "likes": 13,
+      "comments": 7,
+      "streamer": "CaseOh",
+      "day": "2026-12-07"
+    },
+    {
       "id": "F-Wae_e_c8Q",
       "title": "Kai Cenat said WHAT? 😂",
       "published": "2026-12-07T22:00:28Z",
@@ -60,8 +88,8 @@
       "url": "https://youtube.com/shorts/F-Wae_e_c8Q",
       "privacy": "public",
       "duration": "PT24S",
-      "views": 786,
-      "likes": 23,
+      "views": 851,
+      "likes": 21,
       "comments": 1,
       "streamer": "Kai Cenat",
       "day": "2026-12-07"
@@ -74,8 +102,8 @@
       "url": "https://youtube.com/shorts/DyLWIlkvfrc",
       "privacy": "public",
       "duration": "PT37S",
-      "views": 1357,
-      "likes": 43,
+      "views": 1460,
+      "likes": 44,
       "comments": 1,
       "streamer": "Jynxzi",
       "day": "2026-12-07"
@@ -88,7 +116,7 @@
       "url": "https://youtube.com/shorts/U5hYEg7sQjo",
       "privacy": "public",
       "duration": "PT30S",
-      "views": 343,
+      "views": 341,
       "likes": 1,
       "comments": 1,
       "streamer": "TypicalGamer",
@@ -172,7 +200,7 @@
       "url": "https://youtube.com/shorts/rHqOaxnnRT0",
       "privacy": "public",
       "duration": "PT10S",
-      "views": 1056,
+      "views": 1055,
       "likes": 3,
       "comments": 1,
       "streamer": "ohnepixel",
@@ -186,7 +214,7 @@
       "url": "https://youtube.com/shorts/LrehiuY2VfM",
       "privacy": "public",
       "duration": "PT28S",
-      "views": 1857,
+      "views": 1858,
       "likes": 19,
       "comments": 2,
       "streamer": "CaseOh",
@@ -228,7 +256,7 @@
       "url": "https://youtube.com/shorts/EQtpsmxv_48",
       "privacy": "public",
       "duration": "PT30S",
-      "views": 327,
+      "views": 326,
       "likes": 1,
       "comments": 1,
       "streamer": "TypicalGamer",
@@ -256,7 +284,7 @@
       "url": "https://youtube.com/shorts/55VmKE1c76w",
       "privacy": "public",
       "duration": "PT32S",
-      "views": 1750,
+      "views": 1775,
       "likes": 12,
       "comments": 1,
       "streamer": "CaseOh",
@@ -316,20 +344,6 @@
       "likes": 1,
       "comments": 1,
       "streamer": "ohnepixel",
-      "day": "2026-12-03"
-    },
-    {
-      "id": "ijoJKaHkvTI",
-      "title": "Case wrapped (CaseOh) 😂",
-      "published": "2026-12-03T22:06:43Z",
-      "thumbnail": "https://i.ytimg.com/vi/ijoJKaHkvTI/mqdefault.jpg",
-      "url": "https://youtube.com/shorts/ijoJKaHkvTI",
-      "privacy": "public",
-      "duration": "PT36S",
-      "views": 968,
-      "likes": 20,
-      "comments": 1,
-      "streamer": "CaseOh",
       "day": "2026-12-03"
     }
   ]
