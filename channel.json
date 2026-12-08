@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T20:51:29+00:00",
+  "updated": "2026-12-08T21:53:12+00:00",
   "timezone": "America/New_York",
   "today": "2026-12-08",
   "post_times": [
@@ -15,11 +15,11 @@
     "handle": "@daiiydoseofstreamers",
     "thumbnail": "https://yt3.ggpht.com/Uu6O8X3IEwHtJjxxFUBu73TnciuhwBZyfExiINoKdZ390SkOebQybjR8oGgx3DWCYJLi56u-_2w=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/channel/UCi-m2DxOpVMscZFNbVjfibg",
-    "subscribers": 15,
+    "subscribers": 14,
     "subscribers_hidden": false,
-    "views": 39906,
-    "views_youtube_total": 29488,
-    "videos": 98
+    "views": 40206,
+    "views_youtube_total": 36190,
+    "videos": 99
   },
   "today_videos": [
     {
@@ -30,8 +30,8 @@
       "url": "https://youtube.com/shorts/hh550z71liw",
       "privacy": "public",
       "duration": "PT27S",
-      "views": 577,
-      "likes": 10,
+      "views": 760,
+      "likes": 12,
       "comments": 1,
       "streamer": "Jynxzi",
       "day": "2026-12-08"
@@ -44,7 +44,7 @@
       "url": "https://youtube.com/shorts/XppIyld9xpU",
       "privacy": "public",
       "duration": "PT30S",
-      "views": 346,
+      "views": 345,
       "likes": 0,
       "comments": 1,
       "streamer": "TypicalGamer",
@@ -60,8 +60,8 @@
       "url": "https://youtube.com/shorts/hh550z71liw",
       "privacy": "public",
       "duration": "PT27S",
-      "views": 577,
-      "likes": 10,
+      "views": 760,
+      "likes": 12,
       "comments": 1,
       "streamer": "Jynxzi",
       "day": "2026-12-08"
@@ -74,7 +74,7 @@
       "url": "https://youtube.com/shorts/XppIyld9xpU",
       "privacy": "public",
       "duration": "PT30S",
-      "views": 346,
+      "views": 345,
       "likes": 0,
       "comments": 1,
       "streamer": "TypicalGamer",
@@ -88,7 +88,7 @@
       "url": "https://youtube.com/shorts/1euLDEkmzDc",
       "privacy": "public",
       "duration": "PT20S",
-      "views": 971,
+      "views": 981,
       "likes": 12,
       "comments": 1,
       "streamer": "ohnepixel",
@@ -130,8 +130,8 @@
       "url": "https://youtube.com/shorts/DyLWIlkvfrc",
       "privacy": "public",
       "duration": "PT37S",
-      "views": 3029,
-      "likes": 68,
+      "views": 3133,
+      "likes": 71,
       "comments": 1,
       "streamer": "Jynxzi",
       "day": "2026-12-07"
@@ -312,7 +312,7 @@
       "url": "https://youtube.com/shorts/55VmKE1c76w",
       "privacy": "public",
       "duration": "PT32S",
-      "views": 1909,
+      "views": 1912,
       "likes": 12,
       "comments": 1,
       "streamer": "CaseOh",
