@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T01:12:42+00:00",
+  "updated": "2026-12-08T02:38:08+00:00",
   "timezone": "America/New_York",
   "today": "2026-12-07",
   "post_times": [
@@ -15,13 +15,27 @@
     "handle": "@daiiydoseofstreamers",
     "thumbnail": "https://yt3.ggpht.com/Uu6O8X3IEwHtJjxxFUBu73TnciuhwBZyfExiINoKdZ390SkOebQybjR8oGgx3DWCYJLi56u-_2w=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/channel/UCi-m2DxOpVMscZFNbVjfibg",
-    "subscribers": 13,
+    "subscribers": 14,
     "subscribers_hidden": false,
-    "views": 32116,
+    "views": 33001,
     "views_youtube_total": 29088,
-    "videos": 96
+    "videos": 97
   },
   "today_videos": [
+    {
+      "id": "1euLDEkmzDc",
+      "title": "Are you good? … no (ohnepixel)",
+      "published": "2026-12-08T02:00:30Z",
+      "thumbnail": "https://i.ytimg.com/vi/1euLDEkmzDc/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/1euLDEkmzDc",
+      "privacy": "public",
+      "duration": "PT20S",
+      "views": 132,
+      "likes": 3,
+      "comments": 1,
+      "streamer": "ohnepixel",
+      "day": "2026-12-07"
+    },
     {
       "id": "zvMPIkNm4d8",
       "title": "Cool man (CaseOh) 😂",
@@ -30,8 +44,8 @@
       "url": "https://youtube.com/shorts/zvMPIkNm4d8",
       "privacy": "public",
       "duration": "PT30S",
-      "views": 316,
-      "likes": 13,
+      "views": 706,
+      "likes": 20,
       "comments": 7,
       "streamer": "CaseOh",
       "day": "2026-12-07"
@@ -44,8 +58,8 @@
       "url": "https://youtube.com/shorts/F-Wae_e_c8Q",
       "privacy": "public",
       "duration": "PT24S",
-      "views": 851,
-      "likes": 21,
+      "views": 1090,
+      "likes": 22,
       "comments": 1,
       "streamer": "Kai Cenat",
       "day": "2026-12-07"
@@ -58,8 +72,8 @@
       "url": "https://youtube.com/shorts/DyLWIlkvfrc",
       "privacy": "public",
       "duration": "PT37S",
-      "views": 1460,
-      "likes": 44,
+      "views": 1577,
+      "likes": 46,
       "comments": 1,
       "streamer": "Jynxzi",
       "day": "2026-12-07"
@@ -67,6 +81,20 @@
   ],
   "recent": [
     {
+      "id": "1euLDEkmzDc",
+      "title": "Are you good? … no (ohnepixel)",
+      "published": "2026-12-08T02:00:30Z",
+      "thumbnail": "https://i.ytimg.com/vi/1euLDEkmzDc/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/1euLDEkmzDc",
+      "privacy": "public",
+      "duration": "PT20S",
+      "views": 132,
+      "likes": 3,
+      "comments": 1,
+      "streamer": "ohnepixel",
+      "day": "2026-12-07"
+    },
+    {
       "id": "zvMPIkNm4d8",
       "title": "Cool man (CaseOh) 😂",
       "published": "2026-12-08T00:00:26Z",
@@ -74,8 +102,8 @@
       "url": "https://youtube.com/shorts/zvMPIkNm4d8",
       "privacy": "public",
       "duration": "PT30S",
-      "views": 316,
-      "likes": 13,
+      "views": 706,
+      "likes": 20,
       "comments": 7,
       "streamer": "CaseOh",
       "day": "2026-12-07"
@@ -88,8 +116,8 @@
       "url": "https://youtube.com/shorts/F-Wae_e_c8Q",
       "privacy": "public",
       "duration": "PT24S",
-      "views": 851,
-      "likes": 21,
+      "views": 1090,
+      "likes": 22,
       "comments": 1,
       "streamer": "Kai Cenat",
       "day": "2026-12-07"
@@ -102,8 +130,8 @@
       "url": "https://youtube.com/shorts/DyLWIlkvfrc",
       "privacy": "public",
       "duration": "PT37S",
-      "views": 1460,
-      "likes": 44,
+      "views": 1577,
+      "likes": 46,
       "comments": 1,
       "streamer": "Jynxzi",
       "day": "2026-12-07"
@@ -116,7 +144,7 @@
       "url": "https://youtube.com/shorts/U5hYEg7sQjo",
       "privacy": "public",
       "duration": "PT30S",
-      "views": 341,
+      "views": 348,
       "likes": 1,
       "comments": 1,
       "streamer": "TypicalGamer",
@@ -330,20 +358,6 @@
       "likes": 8,
       "comments": 1,
       "streamer": "TypicalGamer",
-      "day": "2026-12-03"
-    },
-    {
-      "id": "aUvcFVcsgQE",
-      "title": "The Perfect Escape (ohnepixel) 😳",
-      "published": "2026-12-04T00:00:19Z",
-      "thumbnail": "https://i.ytimg.com/vi/aUvcFVcsgQE/mqdefault.jpg",
-      "url": "https://youtube.com/shorts/aUvcFVcsgQE",
-      "privacy": "public",
-      "duration": "PT28S",
-      "views": 882,
-      "likes": 1,
-      "comments": 1,
-      "streamer": "ohnepixel",
       "day": "2026-12-03"
     }
   ]
