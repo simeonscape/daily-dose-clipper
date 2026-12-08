@@ -217,6 +217,9 @@
     ],
     "2951696083": [
       1855.6
+    ],
+    "2951684585": [
+      1728.02
     ]
   },
   "posted": [
@@ -2133,6 +2136,28 @@
       "hook": "NOBODY WAS READY",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "CaseOh",
+      "moment": "2951684585",
+      "t": 1728.02,
+      "score": 2480,
+      "viral": 0.4496,
+      "source": "clips",
+      "video_id": "zvMPIkNm4d8",
+      "title": "Cool man (CaseOh) \ud83d\ude02",
+      "clip_title": "cool man",
+      "clip_ids": [
+        "AgileObedientIguanaBCouch-AIQddorch3esdJ2h"
+      ],
+      "day": "2026-12-08",
+      "at": "2026-12-08T00:00:02+00:00",
+      "slot": "2026-12-08T00:00:00+00:00",
+      "quota_day": "2026-12-07",
+      "layout": "game",
+      "hook": "COOL MAN",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -2251,7 +2276,8 @@
     "QuaintSincereLasagnaKappaPride-xWphL7Gjo4y2e0Fd",
     "TriangularImportantGalagoPMSTwin-DffNm9DnZVbEiF_f",
     "FragileJazzyApeTheTarFu-LooMK45idLIC-1CD",
-    "RefinedObliquePresidentAMPEnergy-eZFGFdooIrPPviDS"
+    "RefinedObliquePresidentAMPEnergy-eZFGFdooIrPPviDS",
+    "AgileObedientIguanaBCouch-AIQddorch3esdJ2h"
   ],
   "rejected": []
 }
