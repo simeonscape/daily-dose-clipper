@@ -217,7 +217,8 @@
       5711.0
     ],
     "2951696083": [
-      1855.6
+      1855.6,
+      1292.0
     ],
     "2951684585": [
       1728.02
@@ -2206,6 +2207,28 @@
       "hook": "WAIT FOR IT",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "Jynxzi",
+      "moment": "2951696083",
+      "t": 1292.0,
+      "score": 2693,
+      "viral": 0.3763,
+      "source": "clips",
+      "video_id": "hh550z71liw",
+      "title": "Kid tries to get in jynxzi's hotel room while they weren't there \ud83d\udc80",
+      "clip_title": "kid tries to get in jynxzi's hotel room while they weren't there",
+      "clip_ids": [
+        "IncredulousHungryTitanHoneyBadger-x9Kb5cPn9rFS1Cua"
+      ],
+      "day": "2026-12-08",
+      "at": "2026-12-08T19:00:03+00:00",
+      "slot": "2026-12-08T19:00:00+00:00",
+      "quota_day": "2026-12-08",
+      "layout": "split",
+      "hook": "HE WILL NEVER LIVE THIS DOWN",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -2327,7 +2350,8 @@
     "RefinedObliquePresidentAMPEnergy-eZFGFdooIrPPviDS",
     "AgileObedientIguanaBCouch-AIQddorch3esdJ2h",
     "FrozenAwkwardJalapenoPJSalt-EEJpc47k5cCond6U",
-    "AgreeableAnimatedMosquitoM4xHeh-1t1wxG470Lu2-R-L"
+    "AgreeableAnimatedMosquitoM4xHeh-1t1wxG470Lu2-R-L",
+    "IncredulousHungryTitanHoneyBadger-x9Kb5cPn9rFS1Cua"
   ],
   "rejected": []
 }
