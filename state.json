@@ -225,6 +225,9 @@
     ],
     "2947693641": [
       70086.0
+    ],
+    "2952485563": [
+      645.51
     ]
   },
   "posted": [
@@ -2229,6 +2232,28 @@
       "hook": "HE WILL NEVER LIVE THIS DOWN",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "Kai Cenat",
+      "moment": "2952485563",
+      "t": 645.51,
+      "score": 40453,
+      "viral": 0.4702,
+      "source": "clips",
+      "video_id": "R-i4HSyvOe4",
+      "title": "Marvel announcement (Kai Cenat) \ud83d\udd25",
+      "clip_title": "marvel announcement",
+      "clip_ids": [
+        "ModernChillyBoarFeelsBadMan-JMPZdfAJlX_1sWjT"
+      ],
+      "day": "2026-12-08",
+      "at": "2026-12-08T22:07:10+00:00",
+      "slot": "2026-12-08T22:00:00+00:00",
+      "quota_day": "2026-12-08",
+      "layout": "pip",
+      "hook": "MARVEL ANNOUNCEMENT",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -2351,7 +2376,8 @@
     "AgileObedientIguanaBCouch-AIQddorch3esdJ2h",
     "FrozenAwkwardJalapenoPJSalt-EEJpc47k5cCond6U",
     "AgreeableAnimatedMosquitoM4xHeh-1t1wxG470Lu2-R-L",
-    "IncredulousHungryTitanHoneyBadger-x9Kb5cPn9rFS1Cua"
+    "IncredulousHungryTitanHoneyBadger-x9Kb5cPn9rFS1Cua",
+    "ModernChillyBoarFeelsBadMan-JMPZdfAJlX_1sWjT"
   ],
   "rejected": []
 }
