@@ -186,7 +186,8 @@
     ],
     "2947078955": [
       13858.9,
-      1391.0
+      1391.0,
+      13209.37
     ],
     "2948173299": [
       6379.33
@@ -2158,6 +2159,28 @@
       "hook": "COOL MAN",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "ohnepixel",
+      "moment": "2947078955",
+      "t": 13209.37,
+      "score": 3955,
+      "viral": 0.3682,
+      "source": "clips",
+      "video_id": "1euLDEkmzDc",
+      "title": "Are you good? \u2026 no (ohnepixel)",
+      "clip_title": "Are you good? \u2026 no",
+      "clip_ids": [
+        "FrozenAwkwardJalapenoPJSalt-EEJpc47k5cCond6U"
+      ],
+      "day": "2026-12-08",
+      "at": "2026-12-08T02:00:02+00:00",
+      "slot": "2026-12-08T02:00:00+00:00",
+      "quota_day": "2026-12-07",
+      "layout": "split",
+      "hook": "ARE YOU GOOD? \u2026 NO",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -2277,7 +2300,8 @@
     "TriangularImportantGalagoPMSTwin-DffNm9DnZVbEiF_f",
     "FragileJazzyApeTheTarFu-LooMK45idLIC-1CD",
     "RefinedObliquePresidentAMPEnergy-eZFGFdooIrPPviDS",
-    "AgileObedientIguanaBCouch-AIQddorch3esdJ2h"
+    "AgileObedientIguanaBCouch-AIQddorch3esdJ2h",
+    "FrozenAwkwardJalapenoPJSalt-EEJpc47k5cCond6U"
   ],
   "rejected": []
 }
