@@ -221,7 +221,8 @@
       1292.0
     ],
     "2951684585": [
-      1728.02
+      1728.02,
+      2311.0
     ],
     "2947693641": [
       70086.0
@@ -2254,6 +2255,28 @@
       "hook": "MARVEL ANNOUNCEMENT",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "CaseOh",
+      "moment": "2951684585",
+      "t": 2311.0,
+      "score": 5287,
+      "viral": 0.4549,
+      "source": "clips",
+      "video_id": "Gxj0-Cv8wGI",
+      "title": "\"Look out one more time\" \ud83d\udc80 (CaseOh)",
+      "clip_title": "what",
+      "clip_ids": [
+        "LittleMildPorpoiseCoolStoryBro-9iXRgT1pDnX8QCJb"
+      ],
+      "day": "2026-12-09",
+      "at": "2026-12-09T00:00:01+00:00",
+      "slot": "2026-12-09T00:00:00+00:00",
+      "quota_day": "2026-12-08",
+      "layout": "pip",
+      "hook": "WAIT FOR THE ENDING",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -2377,7 +2400,8 @@
     "FrozenAwkwardJalapenoPJSalt-EEJpc47k5cCond6U",
     "AgreeableAnimatedMosquitoM4xHeh-1t1wxG470Lu2-R-L",
     "IncredulousHungryTitanHoneyBadger-x9Kb5cPn9rFS1Cua",
-    "ModernChillyBoarFeelsBadMan-JMPZdfAJlX_1sWjT"
+    "ModernChillyBoarFeelsBadMan-JMPZdfAJlX_1sWjT",
+    "LittleMildPorpoiseCoolStoryBro-9iXRgT1pDnX8QCJb"
   ],
   "rejected": []
 }
