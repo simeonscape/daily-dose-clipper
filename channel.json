@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T16:41:36+00:00",
+  "updated": "2026-12-09T18:16:53+00:00",
   "timezone": "America/New_York",
   "today": "2026-12-09",
   "post_times": [
@@ -17,12 +17,41 @@
     "url": "https://www.youtube.com/channel/UCi-m2DxOpVMscZFNbVjfibg",
     "subscribers": 17,
     "subscribers_hidden": false,
-    "views": 48213,
+    "views": 48829,
     "views_youtube_total": 41586,
-    "videos": 102
+    "videos": 103
   },
-  "today_videos": [],
+  "today_videos": [
+    {
+      "id": "gtrctisiDKI",
+      "title": "HE KNOWS MEEEE OMG (TypicalGamer) 😳",
+      "published": "2026-12-09T17:00:19Z",
+      "thumbnail": "https://i.ytimg.com/vi/gtrctisiDKI/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/gtrctisiDKI",
+      "privacy": "public",
+      "duration": "PT11S",
+      "views": 91,
+      "likes": 0,
+      "comments": 1,
+      "streamer": "TypicalGamer",
+      "day": "2026-12-09"
+    }
+  ],
   "recent": [
+    {
+      "id": "gtrctisiDKI",
+      "title": "HE KNOWS MEEEE OMG (TypicalGamer) 😳",
+      "published": "2026-12-09T17:00:19Z",
+      "thumbnail": "https://i.ytimg.com/vi/gtrctisiDKI/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/gtrctisiDKI",
+      "privacy": "public",
+      "duration": "PT11S",
+      "views": 91,
+      "likes": 0,
+      "comments": 1,
+      "streamer": "TypicalGamer",
+      "day": "2026-12-09"
+    },
     {
       "id": "eilEE2lhAK8",
       "title": "Ohne viewer (ohnepixel) 😳",
@@ -31,7 +60,7 @@
       "url": "https://youtube.com/shorts/eilEE2lhAK8",
       "privacy": "public",
       "duration": "PT33S",
-      "views": 1269,
+      "views": 1326,
       "likes": 9,
       "comments": 3,
       "streamer": "ohnepixel",
@@ -59,8 +88,8 @@
       "url": "https://youtube.com/shorts/R-i4HSyvOe4",
       "privacy": "public",
       "duration": "PT26S",
-      "views": 1975,
-      "likes": 23,
+      "views": 2236,
+      "likes": 25,
       "comments": 3,
       "streamer": "Kai Cenat",
       "day": "2026-12-08"
@@ -143,8 +172,8 @@
       "url": "https://youtube.com/shorts/DyLWIlkvfrc",
       "privacy": "public",
       "duration": "PT37S",
-      "views": 4068,
-      "likes": 81,
+      "views": 4271,
+      "likes": 84,
       "comments": 2,
       "streamer": "Jynxzi",
       "day": "2026-12-07"
@@ -255,7 +284,7 @@
       "url": "https://youtube.com/shorts/LrehiuY2VfM",
       "privacy": "public",
       "duration": "PT28S",
-      "views": 1937,
+      "views": 1941,
       "likes": 19,
       "comments": 2,
       "streamer": "CaseOh",
@@ -288,20 +317,6 @@
       "comments": 1,
       "streamer": "Jynxzi",
       "day": "2026-12-05"
-    },
-    {
-      "id": "EQtpsmxv_48",
-      "title": "\"Oh, it's arena going up\" 😳 (TypicalGamer)",
-      "published": "2026-12-05T02:00:23Z",
-      "thumbnail": "https://i.ytimg.com/vi/EQtpsmxv_48/mqdefault.jpg",
-      "url": "https://youtube.com/shorts/EQtpsmxv_48",
-      "privacy": "public",
-      "duration": "PT30S",
-      "views": 329,
-      "likes": 1,
-      "comments": 1,
-      "streamer": "TypicalGamer",
-      "day": "2026-12-04"
     }
   ]
 }
