@@ -228,7 +228,8 @@
       70086.0
     ],
     "2952485563": [
-      645.51
+      645.51,
+      1127.0
     ],
     "2952001871": [
       961.96
@@ -2353,6 +2354,28 @@
       "hook": "HE CAN'T STOP LAUGHING",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "Kai Cenat",
+      "moment": "2952485563",
+      "t": 1127.0,
+      "score": 4546,
+      "viral": 0.3618,
+      "source": "clips",
+      "video_id": "248HQT892bw",
+      "title": "Kai is being in a marvel movie thanking the fans (Kai Cenat) \ud83d\udd25",
+      "clip_title": "kai is being in a marvel movie thanking the fans",
+      "clip_ids": [
+        "BillowingHeadstrongPigBrokeBack-jywq7JbSJEID5SFq"
+      ],
+      "day": "2026-12-09",
+      "at": "2026-12-09T22:28:19+00:00",
+      "slot": "2026-12-09T22:00:00+00:00",
+      "quota_day": "2026-12-09",
+      "layout": "cam",
+      "hook": "CHAT WENT CRAZY",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -2481,7 +2504,8 @@
     "ReliableJoyousDugongArsonNoSexy-LHLJDYAjXjtZffEr",
     "BeautifulNimbleLaptopResidentSleeper-fgMzjXx1kgvhRgbA",
     "ObliviousAthleticDragonKappaWealth-pbWQitKAtN4nncuE",
-    "NastyGentleCakeDxAbomb-Y4gDKvqpj9v0-wOW"
+    "NastyGentleCakeDxAbomb-Y4gDKvqpj9v0-wOW",
+    "BillowingHeadstrongPigBrokeBack-jywq7JbSJEID5SFq"
   ],
   "rejected": []
 }
