@@ -232,6 +232,9 @@
     ],
     "2952001871": [
       961.96
+    ],
+    "2953417616": [
+      44.7
     ]
   },
   "posted": [
@@ -2302,6 +2305,28 @@
       "hook": "OHNE VIEWER",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "TypicalGamer",
+      "moment": "2953417616",
+      "t": 44.7,
+      "score": 534,
+      "viral": 0.3714,
+      "source": "clips",
+      "video_id": "gtrctisiDKI",
+      "title": "HE KNOWS MEEEE OMG (TypicalGamer) \ud83d\ude33",
+      "clip_title": "HE KNOWS MEEEE OMG",
+      "clip_ids": [
+        "BeautifulNimbleLaptopResidentSleeper-fgMzjXx1kgvhRgbA"
+      ],
+      "day": "2026-12-09",
+      "at": "2026-12-09T17:00:02+00:00",
+      "slot": "2026-12-09T17:00:00+00:00",
+      "quota_day": "2026-12-09",
+      "layout": "pip",
+      "hook": "HE KNOWS MEEEE OMG",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -2427,7 +2452,8 @@
     "IncredulousHungryTitanHoneyBadger-x9Kb5cPn9rFS1Cua",
     "ModernChillyBoarFeelsBadMan-JMPZdfAJlX_1sWjT",
     "LittleMildPorpoiseCoolStoryBro-9iXRgT1pDnX8QCJb",
-    "ReliableJoyousDugongArsonNoSexy-LHLJDYAjXjtZffEr"
+    "ReliableJoyousDugongArsonNoSexy-LHLJDYAjXjtZffEr",
+    "BeautifulNimbleLaptopResidentSleeper-fgMzjXx1kgvhRgbA"
   ],
   "rejected": []
 }
