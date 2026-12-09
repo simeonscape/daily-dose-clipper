@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T21:05:11+00:00",
+  "updated": "2026-12-09T22:38:50+00:00",
   "timezone": "America/New_York",
   "today": "2026-12-09",
   "post_times": [
@@ -17,11 +17,25 @@
     "url": "https://www.youtube.com/channel/UCi-m2DxOpVMscZFNbVjfibg",
     "subscribers": 17,
     "subscribers_hidden": false,
-    "views": 49752,
+    "views": 50468,
     "views_youtube_total": 46352,
-    "videos": 104
+    "videos": 105
   },
   "today_videos": [
+    {
+      "id": "248HQT892bw",
+      "title": "Kai is being in a marvel movie thanking the fans (Kai Cenat) 🔥",
+      "published": "2026-12-09T22:28:54Z",
+      "thumbnail": "https://i.ytimg.com/vi/248HQT892bw/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/248HQT892bw",
+      "privacy": "public",
+      "duration": "PT33S",
+      "views": 4,
+      "likes": 0,
+      "comments": 1,
+      "streamer": "Kai Cenat",
+      "day": "2026-12-09"
+    },
     {
       "id": "-DrrQanMpQM",
       "title": "This Jynxzi moment is too funny",
@@ -44,8 +58,8 @@
       "url": "https://youtube.com/shorts/gtrctisiDKI",
       "privacy": "public",
       "duration": "PT11S",
-      "views": 305,
-      "likes": 2,
+      "views": 380,
+      "likes": 3,
       "comments": 2,
       "streamer": "TypicalGamer",
       "day": "2026-12-09"
@@ -53,6 +67,20 @@
   ],
   "recent": [
     {
+      "id": "248HQT892bw",
+      "title": "Kai is being in a marvel movie thanking the fans (Kai Cenat) 🔥",
+      "published": "2026-12-09T22:28:54Z",
+      "thumbnail": "https://i.ytimg.com/vi/248HQT892bw/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/248HQT892bw",
+      "privacy": "public",
+      "duration": "PT33S",
+      "views": 4,
+      "likes": 0,
+      "comments": 1,
+      "streamer": "Kai Cenat",
+      "day": "2026-12-09"
+    },
+    {
       "id": "-DrrQanMpQM",
       "title": "This Jynxzi moment is too funny",
       "published": "2026-12-09T19:16:59Z",
@@ -74,8 +102,8 @@
       "url": "https://youtube.com/shorts/gtrctisiDKI",
       "privacy": "public",
       "duration": "PT11S",
-      "views": 305,
-      "likes": 2,
+      "views": 380,
+      "likes": 3,
       "comments": 2,
       "streamer": "TypicalGamer",
       "day": "2026-12-09"
@@ -102,7 +130,7 @@
       "url": "https://youtube.com/shorts/Gxj0-Cv8wGI",
       "privacy": "public",
       "duration": "PT28S",
-      "views": 923,
+      "views": 918,
       "likes": 8,
       "comments": 1,
       "streamer": "CaseOh",
@@ -116,8 +144,8 @@
       "url": "https://youtube.com/shorts/R-i4HSyvOe4",
       "privacy": "public",
       "duration": "PT26S",
-      "views": 2359,
-      "likes": 26,
+      "views": 2733,
+      "likes": 28,
       "comments": 3,
       "streamer": "Kai Cenat",
       "day": "2026-12-08"
@@ -172,7 +200,7 @@
       "url": "https://youtube.com/shorts/zvMPIkNm4d8",
       "privacy": "public",
       "duration": "PT30S",
-      "views": 1071,
+      "views": 1072,
       "likes": 16,
       "comments": 7,
       "streamer": "CaseOh",
@@ -186,7 +214,7 @@
       "url": "https://youtube.com/shorts/F-Wae_e_c8Q",
       "privacy": "public",
       "duration": "PT24S",
-      "views": 5645,
+      "views": 5682,
       "likes": 29,
       "comments": 1,
       "streamer": "Kai Cenat",
@@ -200,8 +228,8 @@
       "url": "https://youtube.com/shorts/DyLWIlkvfrc",
       "privacy": "public",
       "duration": "PT37S",
-      "views": 4487,
-      "likes": 88,
+      "views": 4697,
+      "likes": 90,
       "comments": 2,
       "streamer": "Jynxzi",
       "day": "2026-12-07"
@@ -270,8 +298,8 @@
       "url": "https://youtube.com/shorts/apXjriCg8EM",
       "privacy": "public",
       "duration": "PT40S",
-      "views": 1873,
-      "likes": 45,
+      "views": 1881,
+      "likes": 46,
       "comments": 1,
       "streamer": "Jynxzi",
       "day": "2026-12-06"
@@ -312,24 +340,10 @@
       "url": "https://youtube.com/shorts/LrehiuY2VfM",
       "privacy": "public",
       "duration": "PT28S",
-      "views": 1939,
+      "views": 1951,
       "likes": 19,
       "comments": 2,
       "streamer": "CaseOh",
-      "day": "2026-12-05"
-    },
-    {
-      "id": "Lkb7Y6HvOms",
-      "title": "Got scammed 😭 (Kai Cenat)",
-      "published": "2026-12-05T18:00:19Z",
-      "thumbnail": "https://i.ytimg.com/vi/Lkb7Y6HvOms/mqdefault.jpg",
-      "url": "https://youtube.com/shorts/Lkb7Y6HvOms",
-      "privacy": "public",
-      "duration": "PT30S",
-      "views": 1015,
-      "likes": 17,
-      "comments": 1,
-      "streamer": "Kai Cenat",
       "day": "2026-12-05"
     }
   ]
