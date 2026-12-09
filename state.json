@@ -235,6 +235,9 @@
     ],
     "2953417616": [
       44.7
+    ],
+    "2953110888": [
+      15157.13
     ]
   },
   "posted": [
@@ -2327,6 +2330,29 @@
       "hook": "HE KNOWS MEEEE OMG",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "Jynxzi",
+      "moment": "2953110888",
+      "t": 15157.13,
+      "score": 5666,
+      "viral": 0.6799,
+      "source": "clips",
+      "video_id": "-DrrQanMpQM",
+      "title": "This Jynxzi moment is too funny",
+      "clip_title": "LOL",
+      "clip_ids": [
+        "ObliviousAthleticDragonKappaWealth-pbWQitKAtN4nncuE",
+        "NastyGentleCakeDxAbomb-Y4gDKvqpj9v0-wOW"
+      ],
+      "day": "2026-12-09",
+      "at": "2026-12-09T19:16:40+00:00",
+      "slot": "2026-12-09T19:00:00+00:00",
+      "quota_day": "2026-12-09",
+      "layout": "split",
+      "hook": "HE CAN'T STOP LAUGHING",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -2453,7 +2479,9 @@
     "ModernChillyBoarFeelsBadMan-JMPZdfAJlX_1sWjT",
     "LittleMildPorpoiseCoolStoryBro-9iXRgT1pDnX8QCJb",
     "ReliableJoyousDugongArsonNoSexy-LHLJDYAjXjtZffEr",
-    "BeautifulNimbleLaptopResidentSleeper-fgMzjXx1kgvhRgbA"
+    "BeautifulNimbleLaptopResidentSleeper-fgMzjXx1kgvhRgbA",
+    "ObliviousAthleticDragonKappaWealth-pbWQitKAtN4nncuE",
+    "NastyGentleCakeDxAbomb-Y4gDKvqpj9v0-wOW"
   ],
   "rejected": []
 }
