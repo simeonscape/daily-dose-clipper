@@ -243,6 +243,9 @@
     ],
     "2953496345": [
       13126.81
+    ],
+    "2954344238": [
+      8277.0
     ]
   },
   "posted": [
@@ -2424,6 +2427,28 @@
       "hook": "\ud83d\udd34BREAKING KRILLION WORLD RECORD\ud83d\udd34",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "TypicalGamer",
+      "moment": "2954344238",
+      "t": 8277.0,
+      "score": 856,
+      "viral": 0.4372,
+      "source": "clips",
+      "video_id": "0WbnuQueFaE",
+      "title": "Wait for TypicalGamer's reaction \ud83d\ude31",
+      "clip_title": "Tiger",
+      "clip_ids": [
+        "PleasantPlacidLasagnaStinkyCheese-jviUmK8ty-KWjsGe"
+      ],
+      "day": "2026-12-10",
+      "at": "2026-12-10T19:00:02+00:00",
+      "slot": "2026-12-10T19:00:00+00:00",
+      "quota_day": "2026-12-10",
+      "layout": "pip",
+      "hook": "CHAT WAS SPEECHLESS",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -2555,7 +2580,8 @@
     "NastyGentleCakeDxAbomb-Y4gDKvqpj9v0-wOW",
     "BillowingHeadstrongPigBrokeBack-jywq7JbSJEID5SFq",
     "TsundereBoringSharkLitFam-zAuT17cAO8tbnjGh",
-    "AntediluvianProductiveHorseradishTheRinger-TniXk_EMPUTbc7fA"
+    "AntediluvianProductiveHorseradishTheRinger-TniXk_EMPUTbc7fA",
+    "PleasantPlacidLasagnaStinkyCheese-jviUmK8ty-KWjsGe"
   ],
   "rejected": []
 }
