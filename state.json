@@ -239,6 +239,9 @@
     ],
     "2953110888": [
       15157.13
+    ],
+    "2953496345": [
+      13126.81
     ]
   },
   "posted": [
@@ -2376,6 +2379,28 @@
       "hook": "CHAT WENT CRAZY",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "CaseOh",
+      "moment": "2953496345",
+      "t": 13126.81,
+      "score": 7316,
+      "viral": 0.4404,
+      "source": "clips",
+      "video_id": "9LuTqkDSGJ4",
+      "title": "\ud83c\udf85\ud83c\udf84W Christmas Caseoh Vocals\ud83c\udfa4\ud83d\ude02",
+      "clip_title": "\ud83c\udf85\ud83c\udf84W Christmas Caseoh Vocals\ud83c\udfa4\ud83d\ude02",
+      "clip_ids": [
+        "TsundereBoringSharkLitFam-zAuT17cAO8tbnjGh"
+      ],
+      "day": "2026-12-10",
+      "at": "2026-12-10T00:21:36+00:00",
+      "slot": "2026-12-10T00:00:00+00:00",
+      "quota_day": "2026-12-09",
+      "layout": "game",
+      "hook": "\ud83c\udf85\ud83c\udf84W CHRISTMAS CASEOH VOCALS\ud83c\udfa4\ud83d\ude02",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -2505,7 +2530,8 @@
     "BeautifulNimbleLaptopResidentSleeper-fgMzjXx1kgvhRgbA",
     "ObliviousAthleticDragonKappaWealth-pbWQitKAtN4nncuE",
     "NastyGentleCakeDxAbomb-Y4gDKvqpj9v0-wOW",
-    "BillowingHeadstrongPigBrokeBack-jywq7JbSJEID5SFq"
+    "BillowingHeadstrongPigBrokeBack-jywq7JbSJEID5SFq",
+    "TsundereBoringSharkLitFam-zAuT17cAO8tbnjGh"
   ],
   "rejected": []
 }
