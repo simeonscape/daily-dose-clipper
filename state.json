@@ -232,7 +232,8 @@
       1127.0
     ],
     "2952001871": [
-      961.96
+      961.96,
+      3864.0
     ],
     "2953417616": [
       44.7
@@ -2401,6 +2402,28 @@
       "hook": "\ud83c\udf85\ud83c\udf84W CHRISTMAS CASEOH VOCALS\ud83c\udfa4\ud83d\ude02",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "ohnepixel",
+      "moment": "2952001871",
+      "t": 3864.0,
+      "score": 1332,
+      "viral": 0.3173,
+      "source": "clips",
+      "video_id": "4sjoZRs0s1I",
+      "title": "\ud83d\udd34BREAKING KRILLION WORLD RECORD\ud83d\udd34 (ohnepixel)",
+      "clip_title": "\ud83d\udd34BREAKING KRILLION WORLD RECORD\ud83d\udd34",
+      "clip_ids": [
+        "AntediluvianProductiveHorseradishTheRinger-TniXk_EMPUTbc7fA"
+      ],
+      "day": "2026-12-10",
+      "at": "2026-12-10T17:00:02+00:00",
+      "slot": "2026-12-10T17:00:00+00:00",
+      "quota_day": "2026-12-10",
+      "layout": "split",
+      "hook": "\ud83d\udd34BREAKING KRILLION WORLD RECORD\ud83d\udd34",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -2531,7 +2554,8 @@
     "ObliviousAthleticDragonKappaWealth-pbWQitKAtN4nncuE",
     "NastyGentleCakeDxAbomb-Y4gDKvqpj9v0-wOW",
     "BillowingHeadstrongPigBrokeBack-jywq7JbSJEID5SFq",
-    "TsundereBoringSharkLitFam-zAuT17cAO8tbnjGh"
+    "TsundereBoringSharkLitFam-zAuT17cAO8tbnjGh",
+    "AntediluvianProductiveHorseradishTheRinger-TniXk_EMPUTbc7fA"
   ],
   "rejected": []
 }
