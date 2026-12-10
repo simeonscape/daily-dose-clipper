@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T15:41:04+00:00",
+  "updated": "2026-12-10T17:28:30+00:00",
   "timezone": "America/New_York",
   "today": "2026-12-10",
   "post_times": [
@@ -17,12 +17,41 @@
     "url": "https://www.youtube.com/channel/UCi-m2DxOpVMscZFNbVjfibg",
     "subscribers": 16,
     "subscribers_hidden": false,
-    "views": 53861,
-    "views_youtube_total": 50632,
-    "videos": 106
+    "views": 53938,
+    "views_youtube_total": 53705,
+    "videos": 107
   },
-  "today_videos": [],
+  "today_videos": [
+    {
+      "id": "4sjoZRs0s1I",
+      "title": "🔴BREAKING KRILLION WORLD RECORD🔴 (ohnepixel)",
+      "published": "2026-12-10T17:00:24Z",
+      "thumbnail": "https://i.ytimg.com/vi/4sjoZRs0s1I/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/4sjoZRs0s1I",
+      "privacy": "public",
+      "duration": "PT30S",
+      "views": 32,
+      "likes": 1,
+      "comments": 1,
+      "streamer": "ohnepixel",
+      "day": "2026-12-10"
+    }
+  ],
   "recent": [
+    {
+      "id": "4sjoZRs0s1I",
+      "title": "🔴BREAKING KRILLION WORLD RECORD🔴 (ohnepixel)",
+      "published": "2026-12-10T17:00:24Z",
+      "thumbnail": "https://i.ytimg.com/vi/4sjoZRs0s1I/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/4sjoZRs0s1I",
+      "privacy": "public",
+      "duration": "PT30S",
+      "views": 32,
+      "likes": 1,
+      "comments": 1,
+      "streamer": "ohnepixel",
+      "day": "2026-12-10"
+    },
     {
       "id": "9LuTqkDSGJ4",
       "title": "🎅🎄W Christmas Caseoh Vocals🎤😂",
@@ -31,7 +60,7 @@
       "url": "https://youtube.com/shorts/9LuTqkDSGJ4",
       "privacy": "public",
       "duration": "PT36S",
-      "views": 234,
+      "views": 239,
       "likes": 1,
       "comments": 1,
       "streamer": "CaseOh",
@@ -59,7 +88,7 @@
       "url": "https://youtube.com/shorts/-DrrQanMpQM",
       "privacy": "public",
       "duration": "PT59S",
-      "views": 167,
+      "views": 165,
       "likes": 0,
       "comments": 1,
       "streamer": "Jynxzi",
@@ -87,7 +116,7 @@
       "url": "https://youtube.com/shorts/eilEE2lhAK8",
       "privacy": "public",
       "duration": "PT33S",
-      "views": 1454,
+      "views": 1456,
       "likes": 9,
       "comments": 3,
       "streamer": "ohnepixel",
@@ -101,7 +130,7 @@
       "url": "https://youtube.com/shorts/Gxj0-Cv8wGI",
       "privacy": "public",
       "duration": "PT28S",
-      "views": 1028,
+      "views": 1029,
       "likes": 8,
       "comments": 1,
       "streamer": "CaseOh",
@@ -129,7 +158,7 @@
       "url": "https://youtube.com/shorts/hh550z71liw",
       "privacy": "public",
       "duration": "PT27S",
-      "views": 2292,
+      "views": 2303,
       "likes": 21,
       "comments": 1,
       "streamer": "Jynxzi",
@@ -185,7 +214,7 @@
       "url": "https://youtube.com/shorts/F-Wae_e_c8Q",
       "privacy": "public",
       "duration": "PT24S",
-      "views": 6232,
+      "views": 6241,
       "likes": 29,
       "comments": 3,
       "streamer": "Kai Cenat",
@@ -199,8 +228,8 @@
       "url": "https://youtube.com/shorts/DyLWIlkvfrc",
       "privacy": "public",
       "duration": "PT37S",
-      "views": 5348,
-      "likes": 98,
+      "views": 5365,
+      "likes": 97,
       "comments": 2,
       "streamer": "Jynxzi",
       "day": "2026-12-07"
@@ -269,7 +298,7 @@
       "url": "https://youtube.com/shorts/apXjriCg8EM",
       "privacy": "public",
       "duration": "PT40S",
-      "views": 1909,
+      "views": 1911,
       "likes": 47,
       "comments": 1,
       "streamer": "Jynxzi",
@@ -287,20 +316,6 @@
       "likes": 5,
       "comments": 1,
       "streamer": "TypicalGamer",
-      "day": "2026-12-05"
-    },
-    {
-      "id": "rHqOaxnnRT0",
-      "title": "ohnepixel's chat couldn't believe it",
-      "published": "2026-12-05T23:00:25Z",
-      "thumbnail": "https://i.ytimg.com/vi/rHqOaxnnRT0/mqdefault.jpg",
-      "url": "https://youtube.com/shorts/rHqOaxnnRT0",
-      "privacy": "public",
-      "duration": "PT10S",
-      "views": 1057,
-      "likes": 3,
-      "comments": 1,
-      "streamer": "ohnepixel",
       "day": "2026-12-05"
     }
   ]
