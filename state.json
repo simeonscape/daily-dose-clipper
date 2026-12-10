@@ -246,6 +246,9 @@
     ],
     "2954344238": [
       8277.0
+    ],
+    "2954414925": [
+      13133.48
     ]
   },
   "posted": [
@@ -2449,6 +2452,28 @@
       "hook": "CHAT WAS SPEECHLESS",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "CaseOh",
+      "moment": "2954414925",
+      "t": 13133.48,
+      "score": 5006,
+      "viral": 0.4137,
+      "source": "clips",
+      "video_id": "oKQX2EOc_aM",
+      "title": "Dont Go To Bed Ill make a cup of coffee for yo head (CaseOh) \ud83d\udc80",
+      "clip_title": "Dont Go To Bed Ill make a cup of coffee for yo head",
+      "clip_ids": [
+        "BusyCooperativePrariedogTheTarFu-ceuhBXyd6byX_v3X"
+      ],
+      "day": "2026-12-10",
+      "at": "2026-12-10T22:00:03+00:00",
+      "slot": "2026-12-10T22:00:00+00:00",
+      "quota_day": "2026-12-10",
+      "layout": "pip",
+      "hook": "WORST TIMING EVER",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -2581,7 +2606,8 @@
     "BillowingHeadstrongPigBrokeBack-jywq7JbSJEID5SFq",
     "TsundereBoringSharkLitFam-zAuT17cAO8tbnjGh",
     "AntediluvianProductiveHorseradishTheRinger-TniXk_EMPUTbc7fA",
-    "PleasantPlacidLasagnaStinkyCheese-jviUmK8ty-KWjsGe"
+    "PleasantPlacidLasagnaStinkyCheese-jviUmK8ty-KWjsGe",
+    "BusyCooperativePrariedogTheTarFu-ceuhBXyd6byX_v3X"
   ],
   "rejected": []
 }
