@@ -253,6 +253,9 @@
     ],
     "2954217358": [
       7486.53
+    ],
+    "2949545136": [
+      64746.0
     ]
   },
   "posted": [
@@ -2522,6 +2525,28 @@
       "hook": "PEAK X-MEN DIALOGUE \ud83d\udd25",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "TypicalGamer",
+      "moment": "2949545136",
+      "t": 64746.0,
+      "score": 11576,
+      "viral": 0.3771,
+      "source": "clips",
+      "video_id": "ZuFqHVQb63A",
+      "title": "Caught in 4k (TypicalGamer) \ud83d\ude33",
+      "clip_title": "Caught in 4k",
+      "clip_ids": [
+        "MoistAdorableTapirCeilingCat-penH5T82mYTWnZ-M"
+      ],
+      "day": "2026-12-11",
+      "at": "2026-12-11T17:00:02+00:00",
+      "slot": "2026-12-11T17:00:00+00:00",
+      "quota_day": "2026-12-11",
+      "layout": "split",
+      "hook": "CAUGHT IN 4K",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -2657,7 +2682,8 @@
     "PleasantPlacidLasagnaStinkyCheese-jviUmK8ty-KWjsGe",
     "BusyCooperativePrariedogTheTarFu-ceuhBXyd6byX_v3X",
     "GoodSullenHorseradishBigBrother-1J2KQ2_uQXlOCCFS",
-    "RelievedGeniusWombatPhilosoraptor-5991quoIPMfv2jJm"
+    "RelievedGeniusWombatPhilosoraptor-5991quoIPMfv2jJm",
+    "MoistAdorableTapirCeilingCat-penH5T82mYTWnZ-M"
   ],
   "rejected": []
 }
