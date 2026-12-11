@@ -259,6 +259,9 @@
     ],
     "2954578303": [
       217.0
+    ],
+    "2955323009": [
+      11950.0
     ]
   },
   "posted": [
@@ -2572,6 +2575,28 @@
       "hook": "LAMP-HUSS-HUS-AURA",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "CaseOh",
+      "moment": "2955323009",
+      "t": 11950.0,
+      "score": 4265,
+      "viral": 0.3823,
+      "source": "clips",
+      "video_id": "-WbPhRKbA24",
+      "title": "IM DEAD \ud83e\udd23\ud83e\udd23\ud83d\ude02\ud83d\ude02 (CaseOh)",
+      "clip_title": "IM DEAD \ud83e\udd23\ud83e\udd23\ud83d\ude02\ud83d\ude02",
+      "clip_ids": [
+        "LazyNimbleAsparagusCharlietheUnicorn-XcR-raXQvauT1ulQ"
+      ],
+      "day": "2026-12-11",
+      "at": "2026-12-11T22:00:02+00:00",
+      "slot": "2026-12-11T22:00:00+00:00",
+      "quota_day": "2026-12-11",
+      "layout": "split",
+      "hook": "IM DEAD \ud83e\udd23\ud83e\udd23\ud83d\ude02\ud83d\ude02",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -2709,7 +2734,8 @@
     "GoodSullenHorseradishBigBrother-1J2KQ2_uQXlOCCFS",
     "RelievedGeniusWombatPhilosoraptor-5991quoIPMfv2jJm",
     "MoistAdorableTapirCeilingCat-penH5T82mYTWnZ-M",
-    "AmazingPolishedBeefFailFish-m4RR-9dBphAHYHwd"
+    "AmazingPolishedBeefFailFish-m4RR-9dBphAHYHwd",
+    "LazyNimbleAsparagusCharlietheUnicorn-XcR-raXQvauT1ulQ"
   ],
   "rejected": []
 }
