@@ -250,6 +250,9 @@
     ],
     "2954414925": [
       13133.48
+    ],
+    "2954217358": [
+      7486.53
     ]
   },
   "posted": [
@@ -2497,6 +2500,28 @@
       "hook": "CHAT LOST IT AT THIS",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "Kai Cenat",
+      "moment": "2954217358",
+      "t": 7486.53,
+      "score": 3460,
+      "viral": 0.3763,
+      "source": "clips",
+      "video_id": "bVQvUcJZcXc",
+      "title": "Peak X-Men Dialogue \ud83d\udd25 (Kai Cenat)",
+      "clip_title": "Peak X-Men Dialogue \ud83d\udd25",
+      "clip_ids": [
+        "RelievedGeniusWombatPhilosoraptor-5991quoIPMfv2jJm"
+      ],
+      "day": "2026-12-11",
+      "at": "2026-12-11T02:00:02+00:00",
+      "slot": "2026-12-11T02:00:00+00:00",
+      "quota_day": "2026-12-10",
+      "layout": "split",
+      "hook": "PEAK X-MEN DIALOGUE \ud83d\udd25",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -2631,7 +2656,8 @@
     "AntediluvianProductiveHorseradishTheRinger-TniXk_EMPUTbc7fA",
     "PleasantPlacidLasagnaStinkyCheese-jviUmK8ty-KWjsGe",
     "BusyCooperativePrariedogTheTarFu-ceuhBXyd6byX_v3X",
-    "GoodSullenHorseradishBigBrother-1J2KQ2_uQXlOCCFS"
+    "GoodSullenHorseradishBigBrother-1J2KQ2_uQXlOCCFS",
+    "RelievedGeniusWombatPhilosoraptor-5991quoIPMfv2jJm"
   ],
   "rejected": []
 }
