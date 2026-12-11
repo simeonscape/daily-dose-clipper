@@ -256,6 +256,9 @@
     ],
     "2949545136": [
       64746.0
+    ],
+    "2954578303": [
+      217.0
     ]
   },
   "posted": [
@@ -2547,6 +2550,28 @@
       "hook": "CAUGHT IN 4K",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "ohnepixel",
+      "moment": "2954578303",
+      "t": 217.0,
+      "score": 3015,
+      "viral": 0.397,
+      "source": "clips",
+      "video_id": "bedYkuTxYnk",
+      "title": "Lamp-huss-hus-aura (ohnepixel) \ud83d\ude33",
+      "clip_title": "lamp-huss-hus-aura",
+      "clip_ids": [
+        "AmazingPolishedBeefFailFish-m4RR-9dBphAHYHwd"
+      ],
+      "day": "2026-12-11",
+      "at": "2026-12-11T19:00:02+00:00",
+      "slot": "2026-12-11T19:00:00+00:00",
+      "quota_day": "2026-12-11",
+      "layout": "split",
+      "hook": "LAMP-HUSS-HUS-AURA",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -2683,7 +2708,8 @@
     "BusyCooperativePrariedogTheTarFu-ceuhBXyd6byX_v3X",
     "GoodSullenHorseradishBigBrother-1J2KQ2_uQXlOCCFS",
     "RelievedGeniusWombatPhilosoraptor-5991quoIPMfv2jJm",
-    "MoistAdorableTapirCeilingCat-penH5T82mYTWnZ-M"
+    "MoistAdorableTapirCeilingCat-penH5T82mYTWnZ-M",
+    "AmazingPolishedBeefFailFish-m4RR-9dBphAHYHwd"
   ],
   "rejected": []
 }
