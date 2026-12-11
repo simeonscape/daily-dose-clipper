@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T22:00:48+00:00",
+  "updated": "2026-12-11T23:34:41+00:00",
   "timezone": "America/New_York",
   "today": "2026-12-11",
   "post_times": [
@@ -15,11 +15,11 @@
     "handle": "@daiiydoseofstreamers",
     "thumbnail": "https://yt3.ggpht.com/Uu6O8X3IEwHtJjxxFUBu73TnciuhwBZyfExiINoKdZ390SkOebQybjR8oGgx3DWCYJLi56u-_2w=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/channel/UCi-m2DxOpVMscZFNbVjfibg",
-    "subscribers": 16,
+    "subscribers": 17,
     "subscribers_hidden": false,
-    "views": 60345,
+    "views": 61086,
     "views_youtube_total": 59440,
-    "videos": 113
+    "videos": 114
   },
   "today_videos": [
     {
@@ -30,8 +30,8 @@
       "url": "https://youtube.com/shorts/-WbPhRKbA24",
       "privacy": "public",
       "duration": "PT29S",
-      "views": 0,
-      "likes": 0,
+      "views": 694,
+      "likes": 8,
       "comments": 1,
       "streamer": "CaseOh",
       "day": "2026-12-11"
@@ -74,8 +74,8 @@
       "url": "https://youtube.com/shorts/-WbPhRKbA24",
       "privacy": "public",
       "duration": "PT29S",
-      "views": 0,
-      "likes": 0,
+      "views": 694,
+      "likes": 8,
       "comments": 1,
       "streamer": "CaseOh",
       "day": "2026-12-11"
@@ -144,7 +144,7 @@
       "url": "https://youtube.com/shorts/oKQX2EOc_aM",
       "privacy": "public",
       "duration": "PT27S",
-      "views": 1436,
+      "views": 1438,
       "likes": 21,
       "comments": 1,
       "streamer": "CaseOh",
@@ -172,8 +172,8 @@
       "url": "https://youtube.com/shorts/4sjoZRs0s1I",
       "privacy": "public",
       "duration": "PT30S",
-      "views": 1774,
-      "likes": 10,
+      "views": 1817,
+      "likes": 9,
       "comments": 1,
       "streamer": "ohnepixel",
       "day": "2026-12-10"
@@ -270,7 +270,7 @@
       "url": "https://youtube.com/shorts/R-i4HSyvOe4",
       "privacy": "public",
       "duration": "PT26S",
-      "views": 2934,
+      "views": 2936,
       "likes": 29,
       "comments": 3,
       "streamer": "Kai Cenat",
@@ -284,7 +284,7 @@
       "url": "https://youtube.com/shorts/hh550z71liw",
       "privacy": "public",
       "duration": "PT27S",
-      "views": 2567,
+      "views": 2568,
       "likes": 22,
       "comments": 1,
       "streamer": "Jynxzi",
