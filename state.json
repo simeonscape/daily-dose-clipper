@@ -239,7 +239,8 @@
       44.7
     ],
     "2953110888": [
-      15157.13
+      15157.13,
+      19985.0
     ],
     "2953496345": [
       13126.81
@@ -2474,6 +2475,28 @@
       "hook": "WORST TIMING EVER",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "Jynxzi",
+      "moment": "2953110888",
+      "t": 19985.0,
+      "score": 3677,
+      "viral": 0.428,
+      "source": "clips",
+      "video_id": "fKZvpAdwggc",
+      "title": "Jynxzi said WHAT? \ud83d\ude02",
+      "clip_title": "pfft",
+      "clip_ids": [
+        "GoodSullenHorseradishBigBrother-1J2KQ2_uQXlOCCFS"
+      ],
+      "day": "2026-12-11",
+      "at": "2026-12-11T00:00:02+00:00",
+      "slot": "2026-12-11T00:00:00+00:00",
+      "quota_day": "2026-12-10",
+      "layout": "split",
+      "hook": "CHAT LOST IT AT THIS",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -2607,7 +2630,8 @@
     "TsundereBoringSharkLitFam-zAuT17cAO8tbnjGh",
     "AntediluvianProductiveHorseradishTheRinger-TniXk_EMPUTbc7fA",
     "PleasantPlacidLasagnaStinkyCheese-jviUmK8ty-KWjsGe",
-    "BusyCooperativePrariedogTheTarFu-ceuhBXyd6byX_v3X"
+    "BusyCooperativePrariedogTheTarFu-ceuhBXyd6byX_v3X",
+    "GoodSullenHorseradishBigBrother-1J2KQ2_uQXlOCCFS"
   ],
   "rejected": []
 }
