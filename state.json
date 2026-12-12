@@ -269,6 +269,9 @@
     ],
     "2954743322": [
       27103.0
+    ],
+    "2955484406": [
+      2592.99
     ]
   },
   "posted": [
@@ -2672,6 +2675,30 @@
       "summary": "",
       "judged_by": "",
       "written_by": "claude"
+    },
+    {
+      "streamer": "ohnepixel",
+      "moment": "2955484406",
+      "t": 2592.99,
+      "score": 798,
+      "viral": 0.3451,
+      "source": "clips",
+      "video_id": "1WV7prgLyXg",
+      "title": "Viewer paid $400 to sleep? ohnepixel stream clip",
+      "clip_title": "paid 400$ to sleep",
+      "clip_ids": [
+        "FunnyOnerousPancakeAsianGlow-eJi9Pf1qEdxUVJJ9"
+      ],
+      "day": "2026-12-12",
+      "at": "2026-12-12T18:00:02+00:00",
+      "slot": "2026-12-12T18:00:00+00:00",
+      "quota_day": "2026-12-12",
+      "layout": "split",
+      "hook": "VIEWER PAID $400 TO SLEEP",
+      "viral_score": null,
+      "summary": "",
+      "judged_by": "",
+      "written_by": "claude"
     }
   ],
   "used_clips": [
@@ -2813,7 +2840,8 @@
     "LazyNimbleAsparagusCharlietheUnicorn-XcR-raXQvauT1ulQ",
     "TameKitschyStinkbugArsonNoSexy-mz7zRg44IKnry0TE",
     "CarelessCogentSpaghettiArsonNoSexy-xUvE6asb92NnAyn_",
-    "PerfectBusyWaterBIRB-QmBx65EuJiQ9cLIE"
+    "PerfectBusyWaterBIRB-QmBx65EuJiQ9cLIE",
+    "FunnyOnerousPancakeAsianGlow-eJi9Pf1qEdxUVJJ9"
   ],
   "rejected": []
 }

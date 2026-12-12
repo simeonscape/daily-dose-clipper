@@ -16,7 +16,7 @@
   "2026-12-09": 14,
   "2026-12-10": 16,
   "2026-12-11": 16,
-  "2026-12-12": 7
+  "2026-12-12": 9
  },
  "cache": {
   "7e3d454baa45af0e073e": {
@@ -165,6 +165,24 @@
     "about": "TypicalGamer gets the Asap Rocky gold skin he was hoping for and celebrates loudly on stream.",
     "first_comment": "Would you have hit that pull or walked away? Tell me your luckiest pull ever."
    }
+  },
+  "bdb1f0f4ef27383ddaa9": {
+   "day": "2026-12-12",
+   "task": "pick",
+   "result": {
+    "pick": 3,
+    "why": "Self-explanatory premise, strong chat jump, and a relatable hook for new viewers"
+   }
+  },
+  "2d31b2c7dcf1a2b466af": {
+   "day": "2026-12-12",
+   "task": "titles",
+   "result": {
+    "title": "Viewer paid $400 to sleep? ohnepixel stream clip",
+    "hook": "VIEWER PAID $400 TO SLEEP",
+    "about": "Viewer-titled clip from ohnepixel's stream: a $400 payment tied to sleeping, with a pistol-round shutout mentioned in the audio, which is hard to follow.",
+    "first_comment": "What's the most you'd pay to make a streamer do something ridiculous on stream?"
+   }
   }
  },
  "templates": {
@@ -287,5 +305,5 @@
   "text": "- Second 1 has sound or action: a scream, shocked line, or visible chaos. Cut all greetings and warm-up; start on the line or just before it.\n- Target 20-40 s, ideally 24-30 s. Never go over 45 s: 45-60 s Shorts average 55 views.\n- One clear payoff with the streamer's face visible reacting. Prefer full-cam or split layouts with the face large; avoid tiny face-cam pip or gameplay-only.\n- Real-life surprises win: a fail, someone barging in, a big announcement, a hotel/door incident, a meltdown, a prank.\n- A stranger must get it with zero context. Skip inside jokes, chat drama, skin/case/trading talk, and game-knowledge moments.\n- Quotable, bold lines and big emotion (rage, shock, crying laughing) score high. Mumbled or vague moments like 'Wwww', 'best output' or 'double dih' score low.\n- Prefer Jynxzi and Kai Cenat moments; for TypicalGamer, ohnepixel and CaseOh require a clearly stronger moment than usual.\n- End 2-3 s after the reaction peaks. No trailing silence or chat reading.\n- Loud chat alone is a 4. Sexual, hateful, violent-for-shock or copyrighted-music moments score low.\n- Prefer clips whose payoff is understandable from the title alone, e.g. 'Kid tries to get in Jynxzi's hotel room'.",
   "learned": "Short (under 30 s), context-free clips with a big face reaction from Jynxzi or Kai Cenat get many times more views than long or niche clips, and 45-60 s clips and TypicalGamer clips almost always flo…"
  },
- "auth_ok": "2026-12-12T15:16:44+00:00"
+ "auth_ok": "2026-12-12T17:20:07+00:00"
 }
