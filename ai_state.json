@@ -16,8 +16,276 @@
   "2026-12-09": 14,
   "2026-12-10": 16,
   "2026-12-11": 16,
-  "2026-12-12": 3
+  "2026-12-12": 7
  },
- "cache": {},
- "templates": {}
+ "cache": {
+  "7e3d454baa45af0e073e": {
+   "day": "2026-12-12",
+   "task": "templates",
+   "result": {
+    "funny": {
+     "titles": [
+      "{s} tried to keep a straight face and failed 🤣",
+      "The exact moment {s} lost all dignity",
+      "{s}'s reaction to that is pure chaos 😭",
+      "Nobody told {s} the game was a comedy",
+      "{s} read chat out loud and regretted it",
+      "Bro's voice cracked and so did we 😂"
+     ],
+     "hooks": [
+      "WAIT FOR HIS FACE",
+      "HE SAID IT WITH HIS CHEST",
+      "CHAT SAW IT COMING, HE DIDN'T",
+      "THE SOUND HE MADE TOO",
+      "NO ONE WAS READY FOR THIS",
+      "HIS FACE SAYS EVERYTHING"
+     ],
+     "comments": [
+      "Who here has done this exact thing?",
+      "Would you have kept a straight face?",
+      "What's the funniest chat message you've seen?"
+     ]
+    },
+    "hype": {
+     "titles": [
+      "{s} came back and absolutely cooked 🔥",
+      "This clutch from {s} is unreal",
+      "{s} just proved the doubters wrong 🔥",
+      "Ten seconds of {s} locked in",
+      "{s} hit that and the chat exploded",
+      "The comeback {s} had to see 🔥"
+     ],
+     "hooks": [
+      "HE WAS NOT SUPPOSED TO HIT THAT",
+      "THE DOUBTERS GOT SILENCED",
+      "WATCH HIM LOCK IN",
+      "ONE SHOT CHANGED EVERYTHING",
+      "THIS IS WHY HE'S GOOD",
+      "THE ROOM WENT SILENT"
+     ],
+     "comments": [
+      "Clutch or lucky, what do you think?",
+      "Who else called this play before it happened?",
+      "Best moment of the stream for you?"
+     ]
+    },
+    "shock": {
+     "titles": [
+      "{s} stopped mid-sentence when this happened 😳",
+      "Chat's reaction to this is everything",
+      "{s} saw the twist and froze 😳",
+      "The jump scare {s} never saw coming",
+      "{s} went quiet for the first time ever",
+      "Nobody warned {s} about this 😱"
+     ],
+     "hooks": [
+      "HE FROZE ON CAMERA",
+      "THAT CAME OUT OF NOWHERE",
+      "THE TWIST NO ONE PREDICTED",
+      "HIS BRAIN JUST BLUE-SCREENED",
+      "WAIT FOR THE LAST SECOND",
+      "CHAT WENT SILENT FOR ONCE"
+     ],
+     "comments": [
+      "Would you have jumped too?",
+      "Did you see the twist coming?",
+      "Scariest moment you've seen on stream?"
+     ]
+    },
+    "fail": {
+     "titles": [
+      "{s} thought it would work. It did not 💀",
+      "The plan looked great until it wasn't",
+      "{s} confidently messed this up",
+      "A masterclass in how not to do it",
+      "{s} fumbles the exact moment that mattered",
+      "Chat told him not to. He did it anyway"
+     ],
+     "hooks": [
+      "HE SAID WATCH THIS",
+      "CONFIDENCE WAS HIGH, SKILL WAS NOT",
+      "THE PLAN LASTED FIVE SECONDS",
+      "NOBODY SAVED HIM THIS TIME",
+      "HE WALKED RIGHT INTO IT",
+      "THE CLIP THAT ENDED HIS PLANS"
+     ],
+     "comments": [
+      "Have you ever failed this badly live?",
+      "Who called this disaster in chat?",
+      "What would you have done differently?"
+     ]
+    },
+    "rage": {
+     "titles": [
+      "{s} snapped and the whole chat felt it 😡",
+      "{s} hit his limit and it showed 😡",
+      "The exact second {s} lost his temper",
+      "Chat's trolling finally broke {s} 😡",
+      "{s} yelled at the screen. Chat yelled back",
+      "This lobby made {s} throw the controller"
+     ],
+     "hooks": [
+      "NOT THE CONTROLLER AGAIN",
+      "THE LOBBY PUSHED HIM OVER",
+      "HE TOOK A DEEP BREATH, THEN",
+      "THE VOICE CHANGED MID-SENTENCE",
+      "CALM LASTED ABOUT THREE SECONDS",
+      "THAT TEAM DESERVED THAT REACTION"
+     ],
+     "comments": [
+      "Ragequit or push through, what would you do?",
+      "Who has thrown a controller at their screen?",
+      "Was he justified or too far?"
+     ]
+    }
+   }
+  },
+  "0d7594d676a5c4b7d37f": {
+   "day": "2026-12-12",
+   "task": "rubric",
+   "result": {
+    "rubric": "- Second 1 has sound or action: a scream, shocked line, or visible chaos. Cut all greetings and warm-up; start on the line or just before it.\n- Target 20-40 s, ideally 24-30 s. Never go over 45 s: 45-60 s Shorts average 55 views.\n- One clear payoff with the streamer's face visible reacting. Prefer full-cam or split layouts with the face large; avoid tiny face-cam pip or gameplay-only.\n- Real-life surprises win: a fail, someone barging in, a big announcement, a hotel/door incident, a meltdown, a prank.\n- A stranger must get it with zero context. Skip inside jokes, chat drama, skin/case/trading talk, and game-knowledge moments.\n- Quotable, bold lines and big emotion (rage, shock, crying laughing) score high. Mumbled or vague moments like 'Wwww', 'best output' or 'double dih' score low.\n- Prefer Jynxzi and Kai Cenat moments; for TypicalGamer, ohnepixel and CaseOh require a clearly stronger moment than usual.\n- End 2-3 s after the reaction peaks. No trailing silence or chat reading.\n- Loud chat alone is a 4. Sexual, hateful, violent-for-shock or copyrighted-music moments score low.\n- Prefer clips whose payoff is understandable from the title alone, e.g. 'Kid tries to get in Jynxzi's hotel room'.",
+    "learned": "Short (under 30 s), context-free clips with a big face reaction from Jynxzi or Kai Cenat get many times more views than long or niche clips, and 45-60 s clips and TypicalGamer clips almost always flop."
+   }
+  },
+  "efa7064104602e910d65": {
+   "day": "2026-12-12",
+   "task": "pick",
+   "result": {
+    "pick": 1,
+    "why": "Clear celebrity hook (Asap Rocky), most views and CLIP IT requests."
+   }
+  },
+  "c6be53e83815a8f89e66": {
+   "day": "2026-12-12",
+   "task": "titles",
+   "result": {
+    "title": "TypicalGamer finally pulls the Asap Rocky gold skin he wanted",
+    "hook": "FOR ONCE THE ODDS WENT HIS WAY",
+    "about": "TypicalGamer gets the Asap Rocky gold skin he was hoping for and celebrates loudly on stream.",
+    "first_comment": "Would you have hit that pull or walked away? Tell me your luckiest pull ever."
+   }
+  }
+ },
+ "templates": {
+  "made": "2026-12-12",
+  "moods": {
+   "funny": {
+    "titles": [
+     "{s} tried to keep a straight face and failed 🤣",
+     "The exact moment {s} lost all dignity",
+     "{s}'s reaction to that is pure chaos 😭",
+     "Nobody told {s} the game was a comedy",
+     "{s} read chat out loud and regretted it"
+    ],
+    "hooks": [
+     "WAIT FOR HIS FACE",
+     "HE SAID IT WITH HIS CHEST",
+     "CHAT SAW IT COMING, HE DIDN'T",
+     "THE SOUND HE MADE TOO",
+     "NO ONE WAS READY FOR THIS",
+     "HIS FACE SAYS EVERYTHING"
+    ],
+    "comments": [
+     "Who here has done this exact thing?",
+     "Would you have kept a straight face?",
+     "What's the funniest chat message you've seen?"
+    ]
+   },
+   "hype": {
+    "titles": [
+     "{s} came back and absolutely cooked 🔥",
+     "This clutch from {s} is unreal",
+     "{s} just proved the doubters wrong 🔥",
+     "Ten seconds of {s} locked in",
+     "{s} hit that and the chat exploded",
+     "The comeback {s} had to see 🔥"
+    ],
+    "hooks": [
+     "HE WAS NOT SUPPOSED TO HIT THAT",
+     "THE DOUBTERS GOT SILENCED",
+     "WATCH HIM LOCK IN",
+     "ONE SHOT CHANGED EVERYTHING",
+     "THIS IS WHY HE'S GOOD",
+     "THE ROOM WENT SILENT"
+    ],
+    "comments": [
+     "Clutch or lucky, what do you think?",
+     "Who else called this play before it happened?",
+     "Best moment of the stream for you?"
+    ]
+   },
+   "shock": {
+    "titles": [
+     "{s} stopped mid-sentence when this happened 😳",
+     "{s} saw the twist and froze 😳",
+     "The jump scare {s} never saw coming",
+     "{s} went quiet for the first time ever",
+     "Nobody warned {s} about this 😱"
+    ],
+    "hooks": [
+     "HE FROZE ON CAMERA",
+     "THAT CAME OUT OF NOWHERE",
+     "THE TWIST NO ONE PREDICTED",
+     "HIS BRAIN JUST BLUE-SCREENED",
+     "WAIT FOR THE LAST SECOND",
+     "CHAT WENT SILENT FOR ONCE"
+    ],
+    "comments": [
+     "Would you have jumped too?",
+     "Did you see the twist coming?",
+     "Scariest moment you've seen on stream?"
+    ]
+   },
+   "fail": {
+    "titles": [
+     "{s} thought it would work. It did not 💀",
+     "{s} confidently messed this up",
+     "{s} fumbles the exact moment that mattered"
+    ],
+    "hooks": [
+     "HE SAID WATCH THIS",
+     "CONFIDENCE WAS HIGH, SKILL WAS NOT",
+     "THE PLAN LASTED FIVE SECONDS",
+     "NOBODY SAVED HIM THIS TIME",
+     "HE WALKED RIGHT INTO IT",
+     "THE CLIP THAT ENDED HIS PLANS"
+    ],
+    "comments": [
+     "Have you ever failed this badly live?",
+     "Who called this disaster in chat?",
+     "What would you have done differently?"
+    ]
+   },
+   "rage": {
+    "titles": [
+     "{s} snapped and the whole chat felt it 😡",
+     "{s} hit his limit and it showed 😡",
+     "The exact second {s} lost his temper",
+     "Chat's trolling finally broke {s} 😡",
+     "{s} yelled at the screen. Chat yelled back",
+     "This lobby made {s} throw the controller"
+    ],
+    "hooks": [
+     "NOT THE CONTROLLER AGAIN",
+     "THE LOBBY PUSHED HIM OVER",
+     "HE TOOK A DEEP BREATH, THEN",
+     "THE VOICE CHANGED MID-SENTENCE",
+     "CALM LASTED ABOUT THREE SECONDS",
+     "THAT TEAM DESERVED THAT REACTION"
+    ],
+    "comments": [
+     "Ragequit or push through, what would you do?",
+     "Who has thrown a controller at their screen?",
+     "Was he justified or too far?"
+    ]
+   }
+  }
+ },
+ "rubric": {
+  "made": "2026-12-12",
+  "text": "- Second 1 has sound or action: a scream, shocked line, or visible chaos. Cut all greetings and warm-up; start on the line or just before it.\n- Target 20-40 s, ideally 24-30 s. Never go over 45 s: 45-60 s Shorts average 55 views.\n- One clear payoff with the streamer's face visible reacting. Prefer full-cam or split layouts with the face large; avoid tiny face-cam pip or gameplay-only.\n- Real-life surprises win: a fail, someone barging in, a big announcement, a hotel/door incident, a meltdown, a prank.\n- A stranger must get it with zero context. Skip inside jokes, chat drama, skin/case/trading talk, and game-knowledge moments.\n- Quotable, bold lines and big emotion (rage, shock, crying laughing) score high. Mumbled or vague moments like 'Wwww', 'best output' or 'double dih' score low.\n- Prefer Jynxzi and Kai Cenat moments; for TypicalGamer, ohnepixel and CaseOh require a clearly stronger moment than usual.\n- End 2-3 s after the reaction peaks. No trailing silence or chat reading.\n- Loud chat alone is a 4. Sexual, hateful, violent-for-shock or copyrighted-music moments score low.\n- Prefer clips whose payoff is understandable from the title alone, e.g. 'Kid tries to get in Jynxzi's hotel room'.",
+  "learned": "Short (under 30 s), context-free clips with a big face reaction from Jynxzi or Kai Cenat get many times more views than long or niche clips, and 45-60 s clips and TypicalGamer clips almost always flo…"
+ },
+ "auth_ok": "2026-12-12T15:16:44+00:00"
 }

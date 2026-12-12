@@ -255,7 +255,8 @@
       7486.53
     ],
     "2949545136": [
-      64746.0
+      64746.0,
+      77513.06
     ],
     "2954578303": [
       217.0
@@ -2647,6 +2648,30 @@
       "hook": "DID THAT JUST HAPPEN?",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "TypicalGamer",
+      "moment": "2949545136",
+      "t": 77513.06,
+      "score": 7020,
+      "viral": 0.3748,
+      "source": "clips",
+      "video_id": "R5fCDbNxA1I",
+      "title": "TypicalGamer finally pulls the Asap Rocky gold skin he wanted",
+      "clip_title": "TG got Asap Rocky",
+      "clip_ids": [
+        "PerfectBusyWaterBIRB-QmBx65EuJiQ9cLIE"
+      ],
+      "day": "2026-12-12",
+      "at": "2026-12-12T15:19:00+00:00",
+      "slot": "2026-12-12T15:00:00+00:00",
+      "quota_day": "2026-12-12",
+      "layout": "split",
+      "hook": "FOR ONCE THE ODDS WENT HIS WAY",
+      "viral_score": null,
+      "summary": "",
+      "judged_by": "",
+      "written_by": "claude"
     }
   ],
   "used_clips": [
@@ -2787,7 +2812,8 @@
     "AmazingPolishedBeefFailFish-m4RR-9dBphAHYHwd",
     "LazyNimbleAsparagusCharlietheUnicorn-XcR-raXQvauT1ulQ",
     "TameKitschyStinkbugArsonNoSexy-mz7zRg44IKnry0TE",
-    "CarelessCogentSpaghettiArsonNoSexy-xUvE6asb92NnAyn_"
+    "CarelessCogentSpaghettiArsonNoSexy-xUvE6asb92NnAyn_",
+    "PerfectBusyWaterBIRB-QmBx65EuJiQ9cLIE"
   ],
   "rejected": []
 }
