@@ -43,11 +43,18 @@ FACTORS = ("hook", "reaction", "clarity", "emotion", "share")
 
 
 def viral_score(ans):
-    """The average of the 5 factors (1-10), or the old single viral_score."""
+    """The 5 factors (1-10) averaged, each weighted by how well it has predicted
+    points on our Shorts (learn.factor_weights; equal at first), or the old
+    single viral_score."""
     f = ans.get("factors") if isinstance(ans.get("factors"), dict) else {}
-    vals = [float(f[k]) for k in FACTORS if isinstance(f.get(k), (int, float))]
+    vals = {k: float(f[k]) for k in FACTORS if isinstance(f.get(k), (int, float))}
     if len(vals) >= 3:
-        return round(sum(vals) / len(vals), 1)
+        try:
+            w = learn.factor_weights()
+        except Exception:
+            w = {}
+        tw = sum(w.get(k, 1.0) for k in vals)
+        return round(sum(v * w.get(k, 1.0) for k, v in vals.items()) / tw, 1)
     return float(ans["viral_score"]) if ans.get("viral_score") is not None else None
 
 
@@ -281,10 +288,7 @@ def ask_claude(video, words, chat_rel, clip_ranges, guess, min_len, max_len, cfg
             "each stamped with its time in yellow. Use them to see what actually happens on screen and on the "
             "streamer's face.\n") if sheets else ""
     try:
-        ev = learn.evidence()
-        sb = learn.scoreboard()
-        if sb:
-            ev = (ev + "\n" if ev else "") + sb
+        ev = "\n".join(x for x in (learn.evidence(), learn.scoreboard(), learn.calibration()) if x)
     except Exception as e:
         print(f"  (couldn't read our view numbers: {e})")
         ev = ""
