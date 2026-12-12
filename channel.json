@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T17:32:32+00:00",
+  "updated": "2026-12-12T19:00:18+00:00",
   "timezone": "America/New_York",
   "today": "2026-12-12",
   "post_times": [
@@ -17,11 +17,25 @@
     "url": "https://www.youtube.com/channel/UCi-m2DxOpVMscZFNbVjfibg",
     "subscribers": 18,
     "subscribers_hidden": false,
-    "views": 65430,
+    "views": 65994,
     "views_youtube_total": 64282,
-    "videos": 117
+    "videos": 118
   },
   "today_videos": [
+    {
+      "id": "1WV7prgLyXg",
+      "title": "Viewer paid $400 to sleep? ohnepixel stream clip",
+      "published": "2026-12-12T18:00:25Z",
+      "thumbnail": "https://i.ytimg.com/vi/1WV7prgLyXg/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/1WV7prgLyXg",
+      "privacy": "public",
+      "duration": "PT26S",
+      "views": 193,
+      "likes": 0,
+      "comments": 1,
+      "streamer": "ohnepixel",
+      "day": "2026-12-12"
+    },
     {
       "id": "R5fCDbNxA1I",
       "title": "TypicalGamer finally pulls the Asap Rocky gold skin he wanted",
@@ -30,8 +44,8 @@
       "url": "https://youtube.com/shorts/R5fCDbNxA1I",
       "privacy": "public",
       "duration": "PT36S",
-      "views": 784,
-      "likes": 20,
+      "views": 996,
+      "likes": 19,
       "comments": 2,
       "streamer": "TypicalGamer",
       "day": "2026-12-12"
@@ -39,6 +53,20 @@
   ],
   "recent": [
     {
+      "id": "1WV7prgLyXg",
+      "title": "Viewer paid $400 to sleep? ohnepixel stream clip",
+      "published": "2026-12-12T18:00:25Z",
+      "thumbnail": "https://i.ytimg.com/vi/1WV7prgLyXg/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/1WV7prgLyXg",
+      "privacy": "public",
+      "duration": "PT26S",
+      "views": 193,
+      "likes": 0,
+      "comments": 1,
+      "streamer": "ohnepixel",
+      "day": "2026-12-12"
+    },
+    {
       "id": "R5fCDbNxA1I",
       "title": "TypicalGamer finally pulls the Asap Rocky gold skin he wanted",
       "published": "2026-12-12T15:19:26Z",
@@ -46,8 +74,8 @@
       "url": "https://youtube.com/shorts/R5fCDbNxA1I",
       "privacy": "public",
       "duration": "PT36S",
-      "views": 784,
-      "likes": 20,
+      "views": 996,
+      "likes": 19,
       "comments": 2,
       "streamer": "TypicalGamer",
       "day": "2026-12-12"
@@ -60,7 +88,7 @@
       "url": "https://youtube.com/shorts/2hLk9NVJK6w",
       "privacy": "public",
       "duration": "PT30S",
-      "views": 1012,
+      "views": 1013,
       "likes": 12,
       "comments": 1,
       "streamer": "Kai Cenat",
@@ -74,8 +102,8 @@
       "url": "https://youtube.com/shorts/SlyD1pb_Nvc",
       "privacy": "public",
       "duration": "PT26S",
-      "views": 1458,
-      "likes": 26,
+      "views": 1546,
+      "likes": 28,
       "comments": 4,
       "streamer": "Jynxzi",
       "day": "2026-12-11"
@@ -88,8 +116,8 @@
       "url": "https://youtube.com/shorts/-WbPhRKbA24",
       "privacy": "public",
       "duration": "PT29S",
-      "views": 1287,
-      "likes": 14,
+      "views": 1340,
+      "likes": 15,
       "comments": 1,
       "streamer": "CaseOh",
       "day": "2026-12-11"
@@ -158,8 +186,8 @@
       "url": "https://youtube.com/shorts/oKQX2EOc_aM",
       "privacy": "public",
       "duration": "PT27S",
-      "views": 1587,
-      "likes": 23,
+      "views": 1593,
+      "likes": 24,
       "comments": 1,
       "streamer": "CaseOh",
       "day": "2026-12-10"
@@ -186,7 +214,7 @@
       "url": "https://youtube.com/shorts/4sjoZRs0s1I",
       "privacy": "public",
       "duration": "PT30S",
-      "views": 1893,
+      "views": 1901,
       "likes": 10,
       "comments": 1,
       "streamer": "ohnepixel",
@@ -200,7 +228,7 @@
       "url": "https://youtube.com/shorts/9LuTqkDSGJ4",
       "privacy": "public",
       "duration": "PT36S",
-      "views": 347,
+      "views": 346,
       "likes": 1,
       "comments": 1,
       "streamer": "CaseOh",
@@ -242,7 +270,7 @@
       "url": "https://youtube.com/shorts/gtrctisiDKI",
       "privacy": "public",
       "duration": "PT11S",
-      "views": 914,
+      "views": 913,
       "likes": 6,
       "comments": 2,
       "streamer": "TypicalGamer",
@@ -256,7 +284,7 @@
       "url": "https://youtube.com/shorts/eilEE2lhAK8",
       "privacy": "public",
       "duration": "PT33S",
-      "views": 1544,
+      "views": 1548,
       "likes": 10,
       "comments": 3,
       "streamer": "ohnepixel",
@@ -302,20 +330,6 @@
       "likes": 22,
       "comments": 1,
       "streamer": "Jynxzi",
-      "day": "2026-12-08"
-    },
-    {
-      "id": "XppIyld9xpU",
-      "title": "\"Okay, that's Andrea\" 😳 (TypicalGamer)",
-      "published": "2026-12-08T17:00:30Z",
-      "thumbnail": "https://i.ytimg.com/vi/XppIyld9xpU/mqdefault.jpg",
-      "url": "https://youtube.com/shorts/XppIyld9xpU",
-      "privacy": "public",
-      "duration": "PT30S",
-      "views": 347,
-      "likes": 0,
-      "comments": 1,
-      "streamer": "TypicalGamer",
       "day": "2026-12-08"
     }
   ]
