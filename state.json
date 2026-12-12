@@ -262,6 +262,9 @@
     ],
     "2955323009": [
       11950.0
+    ],
+    "2954916091": [
+      3415.0
     ]
   },
   "posted": [
@@ -2597,6 +2600,28 @@
       "hook": "IM DEAD \ud83e\udd23\ud83e\udd23\ud83d\ude02\ud83d\ude02",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "Jynxzi",
+      "moment": "2954916091",
+      "t": 3415.0,
+      "score": 1702,
+      "viral": 0.3495,
+      "source": "clips",
+      "video_id": "SlyD1pb_Nvc",
+      "title": "React to mbappe goal (Jynxzi) \ud83d\ude33",
+      "clip_title": "React to mbappe goal",
+      "clip_ids": [
+        "TameKitschyStinkbugArsonNoSexy-mz7zRg44IKnry0TE"
+      ],
+      "day": "2026-12-12",
+      "at": "2026-12-12T00:00:02+00:00",
+      "slot": "2026-12-12T00:00:00+00:00",
+      "quota_day": "2026-12-11",
+      "layout": "split",
+      "hook": "REACT TO MBAPPE GOAL",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -2735,7 +2760,8 @@
     "RelievedGeniusWombatPhilosoraptor-5991quoIPMfv2jJm",
     "MoistAdorableTapirCeilingCat-penH5T82mYTWnZ-M",
     "AmazingPolishedBeefFailFish-m4RR-9dBphAHYHwd",
-    "LazyNimbleAsparagusCharlietheUnicorn-XcR-raXQvauT1ulQ"
+    "LazyNimbleAsparagusCharlietheUnicorn-XcR-raXQvauT1ulQ",
+    "TameKitschyStinkbugArsonNoSexy-mz7zRg44IKnry0TE"
   ],
   "rejected": []
 }
