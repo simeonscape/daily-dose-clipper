@@ -265,6 +265,9 @@
     ],
     "2954916091": [
       3415.0
+    ],
+    "2954743322": [
+      27103.0
     ]
   },
   "posted": [
@@ -2622,6 +2625,28 @@
       "hook": "REACT TO MBAPPE GOAL",
       "viral_score": null,
       "written_by": "built-in"
+    },
+    {
+      "streamer": "Kai Cenat",
+      "moment": "2954743322",
+      "t": 27103.0,
+      "score": 7247,
+      "viral": 0.422,
+      "source": "clips",
+      "video_id": "2hLk9NVJK6w",
+      "title": "Nobody saw this coming (Kai Cenat)",
+      "clip_title": "THUMB 2",
+      "clip_ids": [
+        "CarelessCogentSpaghettiArsonNoSexy-xUvE6asb92NnAyn_"
+      ],
+      "day": "2026-12-12",
+      "at": "2026-12-12T02:00:04+00:00",
+      "slot": "2026-12-12T02:00:00+00:00",
+      "quota_day": "2026-12-11",
+      "layout": "split",
+      "hook": "DID THAT JUST HAPPEN?",
+      "viral_score": null,
+      "written_by": "built-in"
     }
   ],
   "used_clips": [
@@ -2761,7 +2786,8 @@
     "MoistAdorableTapirCeilingCat-penH5T82mYTWnZ-M",
     "AmazingPolishedBeefFailFish-m4RR-9dBphAHYHwd",
     "LazyNimbleAsparagusCharlietheUnicorn-XcR-raXQvauT1ulQ",
-    "TameKitschyStinkbugArsonNoSexy-mz7zRg44IKnry0TE"
+    "TameKitschyStinkbugArsonNoSexy-mz7zRg44IKnry0TE",
+    "CarelessCogentSpaghettiArsonNoSexy-xUvE6asb92NnAyn_"
   ],
   "rejected": []
 }
