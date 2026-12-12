@@ -39,17 +39,41 @@ import learn
 import virality
 
 
-class TooWeak(Exception):
-    """Claude rated the moment below quality.min_score: don't post it."""
+FACTORS = ("hook", "reaction", "clarity", "emotion", "share")
 
-    def __init__(self, score, summary="", why=""):
-        self.score, self.summary, self.why = score, summary, why
+
+def viral_score(ans):
+    """The 5 factors (1-10) averaged, each weighted by how well it has predicted
+    points on our Shorts (learn.factor_weights; equal at first), or the old
+    single viral_score."""
+    f = ans.get("factors") if isinstance(ans.get("factors"), dict) else {}
+    vals = {k: float(f[k]) for k in FACTORS if isinstance(f.get(k), (int, float))}
+    if len(vals) >= 3:
+        try:
+            w = learn.factor_weights()
+        except Exception:
+            w = {}
+        tw = sum(w.get(k, 1.0) for k in vals)
+        return round(sum(v * w.get(k, 1.0) for k, v in vals.items()) / tw, 1)
+    return float(ans["viral_score"]) if ans.get("viral_score") is not None else None
+
+
+class TooWeak(Exception):
+    """Claude rated the moment below quality.min_score: don't post it (unless
+    it's the first spike and no other spike did better, see run.py).
+    `result` is the judge's full answer, so the cut can still be used;
+    run.py attaches `prepared` (video, chat lines, notes) when it has it."""
+
+    def __init__(self, score, summary="", why="", result=None):
+        self.score, self.summary, self.why, self.result = score, summary, why, result
+        self.prepared = None
         super().__init__(f"viral score {score:g}/10 is below the minimum"
                          + (f" ({why})" if why else ""))
 
 
 def quality(cfg):
-    q = {"enabled": True, "min_score": 6, "tries_per_streamer": 2, "tries_per_run": 3}
+    q = {"enabled": True, "min_score": 6, "tries_per_streamer": 2, "tries_per_run": 3,
+         "spikes": 3, "third_if_at_least": 0.7, "fallback_to_first": True}
     q.update((cfg or {}).get("quality") or {})
     return q
 
@@ -82,17 +106,22 @@ real reaction, clearest payoff a stranger gets) and the cut that tells it best: 
 must already grab (start just before the action, never on dead air or greetings), keep only the setup
 a new viewer needs, include the payoff, end 2-3 seconds after the reaction peaks. Chat reacts a few
 seconds after things happen. Length {min_len:.0f} to {max_len:.0f} seconds; shorter is better when the story fits.
-2. Rate that cut honestly as a YouTube Short for people who don't know the streamer, "viral_score" 1-10:
-9-10 = anyone would share it (huge reaction, shocking/hilarious payoff); 7-8 = strong, clearly funny or
-wild; 5-6 = okay but needs context or the payoff is small; 1-4 = nothing really happens (talking,
-greetings, waiting, ads, chat busy for no visible reason). Be strict: most stretches are 4-6.
+2. Rate that cut honestly as a YouTube Short for people who don't know the streamer, on 5 factors,
+each 1-10 (be strict: most stretches are 4-6 on most factors):
+ "hook" = do the first 2 seconds stop a stranger from swiping?
+ "reaction" = how big and real is the streamer's visible/audible reaction?
+ "clarity" = does a stranger get it with zero context (no inside jokes, chat drama, game knowledge)?
+ "emotion" = how funny, shocking, wild or rage-filled is the payoff?
+ "share" = would people send it to a friend or quote it in the comments?
+Chat busy for no visible reason, talking, greetings, waiting or ads = low on every factor.
 3. Write for that cut: "title" (max 70 characters, includes {streamer}, curiosity-driven but true,
 must not repeat or closely copy a recent title), "hook" (on-screen text for the first 2 seconds,
 max 7 words, all caps, no emoji, no spoilers), "about" (one short line about the moment),
 "first_comment" (a short question that gets replies).
 
 Reply: {{"start": s, "end": s, "peak": s, "what_happened": "one sentence", "confidence": 0 to 1,
-"viral_score": 1 to 10, "why_score": "max 12 words", "title": "...", "hook": "...", "about": "...", "first_comment": "..."{layout_key}}}"""
+"factors": {{"hook": 1-10, "reaction": 1-10, "clarity": 1-10, "emotion": 1-10, "share": 1-10}},
+"why_score": "max 12 words", "title": "...", "hook": "...", "about": "...", "first_comment": "..."{layout_key}}}"""
 
 LAYOUTS = {
     "split": "facecam on top, the whole screen below (reaction and game both matter)",
@@ -259,7 +288,7 @@ def ask_claude(video, words, chat_rel, clip_ranges, guess, min_len, max_len, cfg
             "each stamped with its time in yellow. Use them to see what actually happens on screen and on the "
             "streamer's face.\n") if sheets else ""
     try:
-        ev = learn.evidence()
+        ev = "\n".join(x for x in (learn.evidence(), learn.scoreboard(), learn.calibration()) if x)
     except Exception as e:
         print(f"  (couldn't read our view numbers: {e})")
         ev = ""
@@ -277,8 +306,9 @@ def ask_claude(video, words, chat_rel, clip_ranges, guess, min_len, max_len, cfg
         start, end = float(ans["start"]), float(ans["end"])
         if not (0 <= start < end <= dur + 1):
             raise ValueError(f"times out of range: {start}-{end}")
-        if ans.get("viral_score") is not None and not 0 <= float(ans["viral_score"]) <= 10:
-            raise ValueError(f"viral_score out of range: {ans['viral_score']}")
+        sc = viral_score(ans)
+        if sc is None or not 0 <= sc <= 10:
+            raise ValueError(f"no usable 5-factor rating: {ans.get('factors')}")
 
     ans = ai.ask("edit", prompt, cfg, check=check, images=sheets)
     if not ans:
@@ -286,11 +316,14 @@ def ask_claude(video, words, chat_rel, clip_ranges, guess, min_len, max_len, cfg
     start, end = float(ans["start"]), float(ans["end"])
     peak = float(ans.get("peak", (start + end) / 2))
     s, e, p = _fit(start, end, peak, dur, min_len, max_len)
-    score = float(ans["viral_score"]) if ans.get("viral_score") is not None else None
+    score = viral_score(ans)
+    f = ans.get("factors") if isinstance(ans.get("factors"), dict) else {}
+    factors = {k: f[k] for k in FACTORS if isinstance(f.get(k), (int, float))}
     out = {"start": s, "end": e, "peak": p, "summary": ai.short(ans.get("what_happened", ""), 300),
-           "score": score, "why_score": ai.short(ans.get("why_score", ""), 120),
-           "how": f"Claude (viral {score if score is not None else '?'}/10, "
-                  f"confidence {ans.get('confidence', '?')})"}
+           "score": score, "factors": factors, "why_score": ai.short(ans.get("why_score", ""), 120),
+           "how": f"Claude (viral {score if score is not None else '?'}/10"
+                  + (" = " + ", ".join(f"{k} {v:g}" for k, v in factors.items()) if factors else "")
+                  + f", confidence {ans.get('confidence', '?')})"}
     meta = {k: ai.short(ans.get(k), 120) for k in ("title", "hook", "about", "first_comment") if ans.get(k)}
     if meta:
         out["meta"] = meta
@@ -321,7 +354,7 @@ def judge(video, guess, cfg, chat_rel=None, clip_ranges=(), streamer="", workdir
         if ans:
             q = quality(cfg)
             if q["enabled"] and ans.get("score") is not None and ans["score"] < float(q["min_score"]):
-                raise TooWeak(ans["score"], ans.get("summary", ""), ans.get("why_score", ""))
+                raise TooWeak(ans["score"], ans.get("summary", ""), ans.get("why_score", ""), result=ans)
             return ans
     step = 0.5
     curve, _ = virality.excitement(video, chat_rel, 0.0, cfg.get("chat_delay_s", 6), step)

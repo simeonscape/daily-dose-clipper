@@ -73,8 +73,8 @@ ai:
   models:
     edit: sonnet            # the call that watches the moment and cuts it: sonnet judges far better
     rubric: sonnet          # once a week
-  max_calls_per_day: 16     # hard limit (UTC day); after that, built-in logic only (no quality check)
-  pick: true
+  max_calls_per_day: 26     # hard limit (UTC day): up to 3 watches x 5 Shorts + live + weekly calls
+  pick: false               # not needed now that Claude watches up to 3 spikes itself
   pick_top: 3               # how many top moments Claude compares
   pick_when_within: 0.25    # only ask when they're within 25% of the top score
   edit: true                # cut + title + hook + layout in one call per Short
@@ -112,17 +112,22 @@ smart:
   max_len: 60
   setup_s: 18           # built-in judge: about this much lead-up before the peak
 
-# Quality check: in the same call that cuts the Short (no extra call), Claude
-# rates it 1-10 as a viral Short for people who don't know the streamer.
-# Below min_score the moment is skipped and remembered (never judged again),
-# and the next moment is tried. Fewer, stronger Shorts: if nothing passes,
-# that posting time is left empty. Only works with Claude set up (`ai:`);
-# without it, or once today's calls are used up, Shorts are made as before.
+# Quality check and the spike chain: Claude watches the biggest spike and
+# rates its cut on 5 factors, 1-10 each: hook (do the first 2 seconds stop the
+# swipe), reaction (how big and real), clarity (a stranger gets it), emotion
+# (how funny/shocking/wild) and share (would people send it). The average is
+# the viral score. At min_score or above it's posted. Below it, Claude watches
+# the 2nd biggest spike, then the 3rd, but only if the 3rd is at least
+# third_if_at_least (70%) as big as the 2nd ("big" = the moment's viral score
+# from clip views, chat spike and laughter). If none is viral, the first spike
+# is posted anyway (fallback_to_first: false leaves that posting time empty).
+# Every watch is one Claude call, so a Short costs 1 to 3 calls.
 quality:
   enabled: true
-  min_score: 6              # out of 10; 7 = only strong moments, 5 = most moments
-  tries_per_streamer: 2     # weak moments tried per streamer before moving on
-  tries_per_run: 3          # weak moments per run before giving up on that posting time
+  min_score: 6              # out of 10 (the 5-factor average); 7 = only strong moments
+  spikes: 3                 # how many spikes Claude may watch per Short
+  third_if_at_least: 0.7    # the 3rd is watched only if it's at least 70% of the 2nd
+  fallback_to_first: true   # none viral: post the first spike anyway
 
 # 18+ content (GTA strip clubs, nude characters...): found with NudeNet, a
 # small free model that runs on GitHub, and only those spots are blurred while

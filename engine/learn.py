@@ -86,10 +86,11 @@ def shorts(history=None, state=None, tz="America/New_York"):
         pub = _ts(v.get("published"))
         if not pub:
             continue
-        views, mature = None, False
+        views, mature, comments = None, False, 0
         for at, per in snaps:
             if vid in per:
                 views = per[vid][0]
+                comments = per[vid][2] if len(per[vid]) > 2 else 0
                 if at >= pub + timedelta(days=MIN_AGE_DAYS):
                     mature = True
                     break
@@ -97,12 +98,14 @@ def shorts(history=None, state=None, tz="America/New_York"):
             continue
         p = posted.get(vid, {})
         out.append({"id": vid, "views": int(views), "mature": mature,
+                    "stars": max(0, int(comments) - 1),
                     "streamer": p.get("streamer") or v.get("streamer") or "?",
                     "title": p.get("title") or v.get("title", ""), "hook": p.get("hook", ""),
                     "clip_title": p.get("clip_title", ""), "layout": p.get("layout") or "?",
                     "secs": _secs(v.get("duration")), "hour": pub.astimezone(zone).hour,
                     "writer": p.get("written_by") or "?", "summary": p.get("summary", ""),
-                    "viral_score": p.get("viral_score"), "day": v.get("day", "")})
+                    "viral_score": p.get("viral_score"), "factors": p.get("factors") or {},
+                    "fallback": bool(p.get("fallback")), "day": v.get("day", "")})
     return out
 
 
@@ -167,7 +170,8 @@ def evidence(days=28, top=8, bottom=5):
             lines.append(t)
 
     def show(r):
-        bits = [f"{r['views']:,} views ({r['rel']:.1f}x typical)", r["streamer"], f"\"{ai.short(r['title'], 80)}\""]
+        bits = [f"{r['views']:,} views ({r['rel']:.1f}x typical)"
+                + (f", {r['stars']} stars" if r.get("stars") else ""), r["streamer"], f"\"{ai.short(r['title'], 80)}\""]
         if r["hook"]:
             bits.append(f"hook \"{ai.short(r['hook'], 40)}\"")
         if r["clip_title"] and r["clip_title"] not in r["title"]:
@@ -190,6 +194,169 @@ def evidence(days=28, top=8, bottom=5):
     return "\n".join(lines)
 
 
+# ---- the scoreboard: points, stars, trophies -----------------------------------
+# Sonny's game: every view is +1 point, every comment after the first on a video
+# is +1 star, every subscriber is +1 trophy. rivals.py scores 5 real channels
+# that post the same kind of Shorts the same way, about 10% to 500% ahead of us.
+
+def _rival_file():
+    return _load("rivals.json")
+
+
+def scoreboard():
+    """Plain text: our points/stars/trophies, this week's gains, and the rivals
+    to overtake. "" when there are no rival numbers yet."""
+    r = _rival_file()
+    snaps = r.get("snapshots") or {}
+    wk = week_points()
+    week_line = ""
+    if wk:
+        this, last = wk
+        week_line = (f"Points this week: +{this:,}" + (f" (last week +{last:,}: " + (
+            "you're ahead, keep it up" if this >= last else f"{last - this:,} to go to beat it") + ")" if last else ""))
+    if not snaps or not r.get("me"):
+        return week_line
+    days = sorted(snaps)
+    now, then = snaps[days[-1]], snaps[days[max(0, len(days) - 8)]]
+    me = r["me"]
+
+    def line(cid, name):
+        a, b = now.get(cid) or {}, then.get(cid) or {}
+        gain = lambda k: (a.get(k, 0) - b.get(k, 0)) if b and days[-1] != days[max(0, len(days) - 8)] else None
+        g = [gain(k) for k in ("points", "stars", "trophies")]
+        week = f" (this week +{g[0]:,} / +{g[1]:,} / +{g[2]:,})" if g[0] is not None else ""
+        return f"{name}: {a.get('points', 0):,} points, {a.get('stars', 0):,} stars, {a.get('trophies', 0):,} trophies{week}"
+
+    lines = ["Scoreboard (points = views, stars = comments after the first on a video, trophies = subscribers):",
+             "- " + line(me, "US (Daily Dose of Streamers)")] + ([week_line] if week_line else [])
+    mine = (now.get(me) or {}).get("points", 0)
+    nxt = None
+    for p in sorted(r.get("picked", []), key=lambda p: (now.get(p["id"]) or {}).get("points", 0)):
+        lines.append("- " + line(p["id"], f"{p['title']} (rival, picked {p.get('target', '')} ahead)"))
+        pts = (now.get(p["id"]) or {}).get("points", 0)
+        if nxt is None and pts > mine:
+            nxt = (p["title"], pts - mine)
+    if nxt:
+        lines.append(f"Next to overtake: {nxt[0]}, {nxt[1]:,} points ahead. Every cut you choose should help close that gap.")
+    tops = []
+    for p in r.get("picked", []):
+        for v, t in ((now.get(p["id"]) or {}).get("top") or [])[:3]:
+            tops.append((v, f"{p['title']}: \"{ai.short(t, 80)}\" {v:,} views"))
+    if tops:
+        lines.append("Rivals' best Shorts of the last 2 weeks:")
+        lines += ["- " + t for _, t in sorted(tops, reverse=True)[:8]]
+    return "\n".join(lines)
+
+
+# ---- motivation: points change what the engine and Claude decide -------------
+# 1. Reward: each Short earns points (views) + STAR_VALUE per star (comments
+#    after the first). Measured at 3 days old.
+# 2. The engine's viral score weights Claude's 5 factors by how well each one
+#    has predicted points on our Shorts (factor_weights), so the factor that
+#    earns points counts most when deciding post / next spike.
+# 3. Claude sees its own report card: how its past ratings compared with the
+#    points those Shorts earned (calibration), and this week's points against
+#    last week's (scoreboard), so it learns where it over- and under-rates.
+
+STAR_VALUE = 10      # one star (a real comment) is worth 10 views
+
+
+def reward(r):
+    return r["views"] + STAR_VALUE * r.get("stars", 0)
+
+
+def _rank(xs):
+    order = sorted(range(len(xs)), key=lambda i: xs[i])
+    ranks = [0.0] * len(xs)
+    for pos, i in enumerate(order):
+        ranks[i] = float(pos)
+    return ranks
+
+
+def _corr(a, b):
+    """Spearman rank correlation, 0 when it can't be computed."""
+    if len(a) < 3:
+        return 0.0
+    ra, rb = _rank(a), _rank(b)
+    ma, mb = sum(ra) / len(ra), sum(rb) / len(rb)
+    cov = sum((x - ma) * (y - mb) for x, y in zip(ra, rb))
+    va = sum((x - ma) ** 2 for x in ra) ** 0.5
+    vb = sum((y - mb) ** 2 for y in rb) ** 0.5
+    return cov / (va * vb) if va and vb else 0.0
+
+
+def _judged(min_n=0):
+    rows = [r for r in shorts() if r["mature"] and r.get("factors")]
+    if rows:
+        add_relative(rows)
+    return rows if len(rows) >= min_n else []
+
+
+FACTORS = ("hook", "reaction", "clarity", "emotion", "share")
+_weights = None
+
+
+def factor_weights(min_n=8):
+    """{factor: weight}, mean 1. A factor whose ratings went with more points
+    (relative to the week) weighs more, one that didn't weighs less, between
+    0.5 and 2. Equal weights until `min_n` Claude-judged Shorts are 3 days old."""
+    global _weights
+    if _weights is not None:
+        return _weights
+    rows = _judged(min_n)
+    w = {k: 1.0 for k in FACTORS}
+    if rows:
+        target = [r["rel"] * (1 + STAR_VALUE * r.get("stars", 0) / max(1, r["views"])) for r in rows]
+        for k in FACTORS:
+            xs = [float(r["factors"].get(k, 5)) for r in rows]
+            w[k] = min(2.0, max(0.5, 1.0 + 1.5 * _corr(xs, target)))
+        m = sum(w.values()) / len(w)
+        w = {k: round(v / m, 2) for k, v in w.items()}
+    _weights = w
+    return w
+
+
+def calibration(n=3):
+    """Claude's report card: its past ratings next to the points they earned."""
+    rows = _judged()
+    if len(rows) < 4:
+        return ""
+    for r in rows:
+        r["reward"] = reward(r)
+    # where its rating and the result disagree most (both as ranks)
+    sr, rr = _rank([float(r.get("viral_score") or 0) for r in rows]), _rank([r["rel"] for r in rows])
+    for r, a, b in zip(rows, sr, rr):
+        r["miss"] = (a - b) / max(1, len(rows) - 1)
+    over = sorted(rows, key=lambda r: -r["miss"])[:n]
+    under = sorted(rows, key=lambda r: r["miss"])[:n]
+
+    def show(r):
+        return (f"- you rated {r.get('viral_score')}/10 ({', '.join(f'{k} {v}' for k, v in r['factors'].items())}) "
+                f"-> it earned {r['reward']:,} points ({r['rel']:.1f}x typical): "
+                f"\"{ai.short(r['title'], 70)}\"" + (f", {ai.short(r['summary'], 90)}" if r.get("summary") else ""))
+
+    w = factor_weights()
+    lines = [f"Your report card ({len(rows)} Shorts you judged; points = views + {STAR_VALUE} per star):",
+             "Rated too high (earned less than you expected):"] + [show(r) for r in over if r["miss"] > 0.15]
+    lines += ["Rated too low (earned more than you expected):"] + [show(r) for r in under if r["miss"] < -0.15]
+    if any(v != 1.0 for v in w.values()):
+        lines.append("What has earned points so far (the engine now weighs your factors like this): "
+                     + ", ".join(f"{k} x{v}" for k, v in sorted(w.items(), key=lambda kv: -kv[1])))
+    return "\n".join(lines)
+
+
+def week_points():
+    """(points this week, points last week) from the channel's daily totals."""
+    days = (_load("history.json").get("days") or {})
+    if len(days) < 2:
+        return None
+    ks = sorted(days)
+    tot = lambda d: sum(v[0] for v in (days[d].get("per_video") or {}).values())
+    this = tot(ks[-1]) - tot(ks[max(0, len(ks) - 8)])
+    last = tot(ks[max(0, len(ks) - 8)]) - tot(ks[max(0, len(ks) - 15)]) if len(ks) >= 9 else None
+    return this, last
+
+
 # ---- the rubric -------------------------------------------------------------
 
 RUBRIC_PROMPT = """You coach a YouTube Shorts channel, "{channel}", that posts clips of Twitch streamers
@@ -198,14 +365,15 @@ RUBRIC_PROMPT = """You coach a YouTube Shorts channel, "{channel}", that posts c
 <evidence>
 {evidence}
 </evidence>
-
+{scoreboard}
 The current rubric the clip judge uses:
 <rubric>
 {rubric}
 </rubric>
 
-Rewrite the rubric so the judge picks and cuts moments that get more views ON THIS CHANNEL. Use the
-evidence (what the best Shorts have in common, what the worst lack) plus what you know works on Shorts.
+Rewrite the rubric so the judge picks and cuts moments that earn more points (views), stars (comments)
+and trophies (subscribers) ON THIS CHANNEL and overtake the rivals. Use the evidence (what the best Shorts
+have in common, what the worst lack), what the rivals' best Shorts show, and what you know works on Shorts.
 Concrete, checkable points about the MOMENT and the CUT (not posting times or thumbnails), max 10
 bullets, max 170 words. Keep points the evidence supports; drop or fix ones it contradicts.
 
@@ -231,7 +399,9 @@ def refresh_rubric(cfg, channel=""):
     ev = evidence()
     if not ev or not ai.available(cfg, "rubric"):
         return False
-    prompt = RUBRIC_PROMPT.format(channel=channel or cfg.get("channel_name", ""), evidence=ev, rubric=rubric(cfg))
+    sb = "\n".join(x for x in (scoreboard(), calibration()) if x)
+    prompt = RUBRIC_PROMPT.format(channel=channel or cfg.get("channel_name", ""), evidence=ev, rubric=rubric(cfg),
+                                  scoreboard=("<scoreboard>\n" + sb + "\n</scoreboard>\n") if sb else "")
 
     def check(ans):
         if not isinstance(ans.get("rubric"), str) or len(ans["rubric"]) < 80:
@@ -251,4 +421,7 @@ def refresh_rubric(cfg, channel=""):
 
 if __name__ == "__main__":
     print(evidence() or "(not enough Shorts with 3-day numbers yet)")
+    print("\n" + (scoreboard() or "(no rival numbers yet: rivals.py fills rivals.json)"))
+    print("\n" + (calibration() or "(no report card yet: needs 4 Shorts Claude rated, 3 days old)"))
+    print("\nFactor weights: " + str(factor_weights()))
     print("\nRubric in use:\n" + rubric())

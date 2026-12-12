@@ -32,11 +32,18 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: python stats.py
+      - name: Score the rivals (once a day; picks them the first time)
+        continue-on-error: true
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python rivals.py
       - name: Save channel.json
         run: |
           git config user.name "clipper-bot"
           git config user.email "clipper-bot@users.noreply.github.com"
-          git add channel.json history.json
+          git add channel.json history.json rivals.json 2>/dev/null || git add channel.json history.json
           if ! git diff --cached --quiet; then
             git commit -m "Update channel stats"
             for i in 1 2 3; do
