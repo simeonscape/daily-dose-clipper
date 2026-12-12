@@ -273,6 +273,9 @@
     ],
     "2955484406": [
       2592.99
+    ],
+    "2956741889": [
+      5274.0
     ]
   },
   "posted": [
@@ -2733,6 +2736,38 @@
       "summary": "CaseOh reads a chat message calling Resident Evil's Chris 'mid' and jokingly threatens to show up at the chatter's house at 3 a.m. in a van.",
       "judged_by": "Claude (viral 5.4/10 = hook 6, reaction 6, clarity 5, emotion 5, share 5, confidence 0.6)",
       "written_by": "claude"
+    },
+    {
+      "streamer": "Kai Cenat",
+      "moment": "2956741889",
+      "t": 5274.0,
+      "score": 18626,
+      "viral": 0.4871,
+      "source": "clips",
+      "video_id": "2mA_bOz3i20",
+      "title": "Kai Cenat meets the head of Marvel in full costume",
+      "clip_title": "Kevin Feige, the President of Marvel Studios pulls up to Kai Cenat's stream",
+      "clip_ids": [
+        "TameUglyAdminSMOrc-6d8aTkAYJuwuWWOn"
+      ],
+      "day": "2026-12-12",
+      "at": "2026-12-12T23:17:23+00:00",
+      "slot": "2026-12-12T23:00:00+00:00",
+      "quota_day": "2026-12-12",
+      "layout": "game",
+      "hook": "MARVEL'S BOSS WALKS IN",
+      "viral_score": 5.6,
+      "factors": {
+        "hook": 6,
+        "reaction": 6,
+        "clarity": 6,
+        "emotion": 5,
+        "share": 5
+      },
+      "fallback": true,
+      "summary": "Marvel Studios president Kevin Feige walks onto Kai Cenat's set, Kai in a Doom costume runs over excitedly, they sit down and Kai tells him he can't believe he's real.",
+      "judged_by": "Claude (viral 5.6/10 = hook 6, reaction 6, clarity 6, emotion 5, share 5, confidence 0.5)",
+      "written_by": "claude"
     }
   ],
   "used_clips": [
@@ -2877,7 +2912,8 @@
     "PerfectBusyWaterBIRB-QmBx65EuJiQ9cLIE",
     "FunnyOnerousPancakeAsianGlow-eJi9Pf1qEdxUVJJ9",
     "NiceNaiveStarDxAbomb-wplXF3TsClR60hBz",
-    "TameTalentedSpiderOSsloth-VCTUC_llWS8pZZLT"
+    "TameTalentedSpiderOSsloth-VCTUC_llWS8pZZLT",
+    "TameUglyAdminSMOrc-6d8aTkAYJuwuWWOn"
   ],
   "rejected": [
     {
@@ -2896,6 +2932,24 @@
       "score": 4.8,
       "why": "Funny rant reaction but small face-cam and little on-screen action",
       "clip_title": "gotta yield",
+      "day": "2026-12-12"
+    },
+    {
+      "streamer": "Kai Cenat",
+      "moment": "2956741889",
+      "t": 9891.0,
+      "score": 5.8,
+      "why": "Celebrity guest plus Kai's panic is clear, but the payoff is mild.",
+      "clip_title": "Robert Downey Jr accidentally ends Kai's stream \ud83d\ude02",
+      "day": "2026-12-12"
+    },
+    {
+      "streamer": "Kai Cenat",
+      "moment": "2954743322",
+      "t": 26977.0,
+      "score": 3.6,
+      "why": "Mild prop demo, no big reaction, talk is vague",
+      "clip_title": "THUMB",
       "day": "2026-12-12"
     }
   ]

@@ -16,7 +16,7 @@
   "2026-12-09": 14,
   "2026-12-10": 16,
   "2026-12-11": 16,
-  "2026-12-12": 12
+  "2026-12-12": 15
  },
  "cache": {
   "7e3d454baa45af0e073e": {
@@ -252,6 +252,78 @@
     "about": "CaseOh reacts to a road-rage rant that came with a foul language warning.",
     "first_comment": "Was she right to be that mad, or did she go too far?"
    }
+  },
+  "71fd9da02d7aa012ee78": {
+   "day": "2026-12-12",
+   "task": "edit",
+   "result": {
+    "start": 2,
+    "end": 29,
+    "peak": 22,
+    "what_happened": "Marvel Studios president Kevin Feige walks onto Kai Cenat's set, Kai in a Doom costume runs over excitedly, they sit down and Kai tells him he can't believe he's real.",
+    "confidence": 0.5,
+    "factors": {
+     "hook": 6,
+     "reaction": 6,
+     "clarity": 6,
+     "emotion": 5,
+     "share": 5
+    },
+    "why_score": "Real celebrity surprise, but calm talk and no loud peak",
+    "title": "Kai Cenat meets the head of Marvel in full costume",
+    "hook": "MARVEL'S BOSS WALKS IN",
+    "about": "Kevin Feige surprises Kai Cenat on stream and Kai freaks out that he is real.",
+    "first_comment": "What would you say if the head of Marvel showed up at your house?",
+    "layout": "cam"
+   }
+  },
+  "afd2027a8ed45074b3fd": {
+   "day": "2026-12-12",
+   "task": "edit",
+   "result": {
+    "start": 8,
+    "end": 30,
+    "peak": 25,
+    "what_happened": "Robert Downey Jr sits next to Kai Cenat at his setup, clicks something on the computer, and Kai panics, telling him to stop clicking because he might wreck his stream.",
+    "confidence": 0.6,
+    "factors": {
+     "hook": 5,
+     "reaction": 6,
+     "clarity": 6,
+     "emotion": 6,
+     "share": 6
+    },
+    "why_score": "Celebrity guest plus Kai's panic is clear, but the payoff is mild.",
+    "title": "Robert Downey Jr clicks something on Kai Cenat's setup 😳",
+    "hook": "DON'T CLICK ANYTHING",
+    "about": "Robert Downey Jr touches Kai's stream setup and Kai freaks out begging him to stop.",
+    "first_comment": "Would you let RDJ touch your PC mid-stream?",
+    "layout": "cam"
+   }
+  },
+  "d80d04e626b6c20518d6": {
+   "day": "2026-12-12",
+   "task": "edit",
+   "result": {
+    "start": 0,
+    "end": 28,
+    "peak": 25,
+    "what_happened": "Kai Cenat tries out a red Iron Man-style repulsor glove with a friend, spins a thumbnail pose and ends by thanking him, saying 'I appreciate you, bro'.",
+    "confidence": 0.3,
+    "factors": {
+     "hook": 4,
+     "reaction": 4,
+     "clarity": 4,
+     "emotion": 3,
+     "share": 3
+    },
+    "why_score": "Mild prop demo, no big reaction, talk is vague",
+    "title": "Kai Cenat tests out a Marvel gauntlet in his studio",
+    "hook": "KAI GOT A REAL GAUNTLET",
+    "about": "Kai Cenat shows off a red Marvel-style arm gauntlet with a friend and they pose for a thumbnail.",
+    "first_comment": "Would you wear this gauntlet on stream?",
+    "layout": "cam"
+   }
   }
  },
  "templates": {
@@ -374,5 +446,5 @@
   "text": "- Second 1 has sound or action: a scream, shocked line, or visible chaos. Cut all greetings and warm-up; start on the line or just before it.\n- Target 20-40 s, ideally 24-30 s. Never go over 45 s: 45-60 s Shorts average 55 views.\n- One clear payoff with the streamer's face visible reacting. Prefer full-cam or split layouts with the face large; avoid tiny face-cam pip or gameplay-only.\n- Real-life surprises win: a fail, someone barging in, a big announcement, a hotel/door incident, a meltdown, a prank.\n- A stranger must get it with zero context. Skip inside jokes, chat drama, skin/case/trading talk, and game-knowledge moments.\n- Quotable, bold lines and big emotion (rage, shock, crying laughing) score high. Mumbled or vague moments like 'Wwww', 'best output' or 'double dih' score low.\n- Prefer Jynxzi and Kai Cenat moments; for TypicalGamer, ohnepixel and CaseOh require a clearly stronger moment than usual.\n- End 2-3 s after the reaction peaks. No trailing silence or chat reading.\n- Loud chat alone is a 4. Sexual, hateful, violent-for-shock or copyrighted-music moments score low.\n- Prefer clips whose payoff is understandable from the title alone, e.g. 'Kid tries to get in Jynxzi's hotel room'.",
   "learned": "Short (under 30 s), context-free clips with a big face reaction from Jynxzi or Kai Cenat get many times more views than long or niche clips, and 45-60 s clips and TypicalGamer clips almost always flo…"
  },
- "auth_ok": "2026-12-12T21:22:52+00:00"
+ "auth_ok": "2026-12-12T23:15:13+00:00"
 }
