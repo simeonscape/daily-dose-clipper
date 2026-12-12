@@ -50,19 +50,29 @@ virality:
 
 # Claude (optional). Only used when the CLAUDE_CODE_OAUTH_TOKEN secret is set
 # (from `claude setup-token`). It uses your Claude plan, the same limits as
-# your own chats, so it's kept to the minimum. Without the token, or if a call
-# fails, the built-in logic does everything and the run carries on.
-# Claude is only asked about:
+# your own chats, so it's kept small. Without the token, or if a call fails,
+# the built-in logic does everything and the run carries on. If the token is
+# rejected, Claude is skipped for the rest of that run (no wasted calls) and
+# the run log says CLAUDE IS NOT CONNECTED. The "Check Claude" workflow
+# (Actions tab) tests the token in about a minute.
+# Claude is asked about:
+#   edit      - ONE call per Short: watches frames of the ~2 minutes around the
+#               spike, reads the transcript and chat, picks the exact cut, rates
+#               it (see `quality:`), writes the title, hook and first comment
+#               and chooses the layout
 #   pick      - which of the top 2-3 moments is really viral (only when the
 #               built-in scores are within `pick_when_within` of each other)
-#   edit      - ONE call per Short: the cut, title, hook, first comment and layout
+#   rubric    - once a week: rewrites what "viral" means for this channel from
+#               our own Shorts' views (engine/learn.py); every edit call uses it
 #   templates - once a week: fresh title/hook patterns for the built-in writer
-# Calls are one turn, no tools, no images, a small model; answers are cached
-# in ai_state.json. Usually 1 to 2 calls per Short, about 6 to 10 a day
-# (a moment rated too weak costs one more call for the next try, see `quality:`).
+# Answers are cached in ai_state.json. Usually 1 to 2 calls per Short, about
+# 6 to 12 a day.
 ai:
   enabled: true
-  model: haiku              # haiku uses the least of your plan; sonnet judges better but uses more
+  model: haiku              # for the small calls (pick, titles, templates)
+  models:
+    edit: sonnet            # the call that watches the moment and cuts it: sonnet judges far better
+    rubric: sonnet          # once a week
   max_calls_per_day: 16     # hard limit (UTC day); after that, built-in logic only (no quality check)
   pick: true
   pick_top: 3               # how many top moments Claude compares
@@ -72,22 +82,32 @@ ai:
   titles: true              # a small title call only if the edit call didn't happen
   templates: true
   templates_every_days: 7
+  rubric: true
+  rubric_every_days: 7
 
 # The smart clipper: a Twitch clip or chat spike only says roughly where the
 # moment is; the real highlight can be 30+ seconds earlier or later. So the
 # engine downloads a wider stretch around it and judges what actually
 # happened (transcript, chat, loudness, frames, viewers' clips), then cuts
 # from the setup through the payoff to the end of the reaction. With Claude
-# set up (`ai:` above), Claude judges from the transcript and chat timeline
-# (no frames); otherwise a built-in judge does.
+# set up (`ai:` above), Claude judges it: it sees frames from the whole
+# download, reads what was said and what chat did, and applies the channel's
+# viral rubric. Otherwise a built-in judge does.
 smart:
   enabled: true
   ai: true              # let Claude judge when it's set up (see `ai:`)
   # The download is centred on the HIGHEST chat spike near the moment (chat
-  # within spike_search_s of where the Twitch clip points), about 2 minutes:
+  # within spike_search_s of where the Twitch clip points): 1 minute before
+  # the spike and 1 minute after it, so the judge sees the whole story.
   spike_search_s: 45
-  context_before: 70    # seconds downloaded before the spike
-  context_after: 50     # and after it
+  context_before: 60    # seconds downloaded before the spike
+  context_after: 60     # and after it
+  # Frames Claude looks at: one every few seconds of the download, stamped with
+  # the time, 12 to a picture (about 1,500 tokens a picture). 0 sheets = words only.
+  frames:
+    enabled: true
+    every_s: 4
+    max_sheets: 3
   min_len: 20           # Short length range, in seconds
   max_len: 60
   setup_s: 18           # built-in judge: about this much lead-up before the peak
@@ -152,9 +172,11 @@ layout:
 # The watcher's log shows each stream's normal and peak chat speed every
 # 10 minutes, so you can tune the threshold.
 # `post: false` makes the videos (download them from the Clip now run) without uploading.
+# `post: claude` posts only moments Claude watched and rated at least quality.min_score;
+# while Claude isn't connected it behaves like false.
 live:
   enabled: true          # false turns the watcher off
-  post: false
+  post: claude           # posts only moments Claude watched and rated well (false = never, true = always)
   chat_per_1000: 100     # messages a minute per 1,000 viewers that counts as viral
   min_chat_z: 3          # and chat must be this far above the stream's own normal
   rate_window_s: 20      # chat speed is measured over this many seconds

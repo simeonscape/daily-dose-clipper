@@ -1,0 +1,27 @@
+name: Check Claude
+
+# Run this (Actions tab > Check Claude > Run workflow) after you put a new
+# CLAUDE_CODE_OAUTH_TOKEN in the repo's secrets. It asks Claude one tiny
+# question with a picture, the same way the clipper does, and says plainly
+# whether Claude is connected. Uses one small call from your Claude plan.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q pyyaml pillow
+      - run: npm install -g @anthropic-ai/claude-code
+      - name: Check the token
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: python scripts/check_claude.py
