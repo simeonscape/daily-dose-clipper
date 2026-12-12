@@ -99,8 +99,7 @@ def get_segment(m, cfg, tag, streamer="", info=None):
                 raise
             # e.g. subscriber-only VODs: the clip itself is still public
             print(f"  can't download the VOD ({e}); using clip {m.clip_id} itself")
-            twitch.download_clip(m.clip_id, seg)
-            return seg, [], {}
+            return judge_clip(m, seg, cfg, streamer, info)
         chat = None
         try:
             chat_path = os.path.join(WORK, f"chatwin_{tag}.json")
@@ -114,8 +113,25 @@ def get_segment(m, cfg, tag, streamer="", info=None):
         msgs = [b for t, b in (chat or []) if start + a <= t <= start + a + before + after + 8] or m.messages
         return cut, msgs, notes
     print(f"  the stream's VOD is gone, using clip {m.clip_id} itself")
+    return judge_clip(m, seg, cfg, streamer, info)
+
+
+def judge_clip(m, seg, cfg, streamer, info):
+    """No VOD to download (subscriber-only or deleted): use the viewer's Twitch
+    clip, but still let the judge (Claude, with frames) watch it, trim it and
+    rate it, so weak clips are still skipped. Returns (video, chat lines, notes)."""
     twitch.download_clip(m.clip_id, seg)
-    return seg, [], {}
+    if not ai.available(cfg, "edit"):
+        return seg, [], {}          # without Claude the viewer's clip is used as it is, as before
+    try:
+        cut, _a, notes = pipeline.best_window(seg, 15.0, cfg, chat=None, seg_start=0.0, clip_ranges=(),
+                                              streamer=streamer, workdir=WORK, info=info)
+        return cut, m.messages or [], notes
+    except judge.TooWeak:
+        raise
+    except Exception as e:
+        print(f"  (couldn't judge the clip: {e}; using it as it is)")
+        return seg, [], {}
 
 
 def run_one(s, m, cfg, state, dry_run=False, slot=None, require_claude=False):
