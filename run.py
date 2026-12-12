@@ -118,7 +118,7 @@ def get_segment(m, cfg, tag, streamer="", info=None):
     return seg, [], {}
 
 
-def run_one(s, m, cfg, state, dry_run=False, slot=None):
+def run_one(s, m, cfg, state, dry_run=False, slot=None, require_claude=False):
     print(f"\n== {s['name']}: {m.describe()}")
     tag = f"{s['login']}_{m.key.replace(':', '_')}_{int(m.t)}"
     recent = ai.recent_titles(state, s["name"]) + ai.recent_titles(state, n=6)
@@ -133,6 +133,9 @@ def run_one(s, m, cfg, state, dry_run=False, slot=None):
         meta["what_happened"] = notes["summary"]
     if notes.get("score") is not None:
         meta["viral_score"] = notes["score"]
+    if require_claude and notes.get("score") is None and not dry_run:
+        print("  Not uploading: Claude didn't watch and rate this moment (live.post is 'claude').")
+        dry_run = True
 
     video_id = None
     if not dry_run:
@@ -147,6 +150,8 @@ def run_one(s, m, cfg, state, dry_run=False, slot=None):
         st.mark_posted(state, s["name"], m, video_id, meta, slot=slot, quota_day=quota_day(),
                        extra={"layout": meta.get("layout"), "hook": meta.get("hook"),
                               "viral_score": meta.get("viral_score"),
+                              "summary": ai.short(notes.get("summary", ""), 200),
+                              "judged_by": notes.get("how", ""),
                               "written_by": meta.get("written_by", "built-in")})
     return out
 
@@ -158,7 +163,12 @@ def clip_live(args, cfg, state):
     if not s:
         sys.exit(f"No enabled streamer with login {args.live} in config.yaml")
     lcfg = cfg.get("live") or {}
-    post = not args.dry_run and lcfg.get("post", False)
+    mode = str(lcfg.get("post", False)).lower()
+    need_claude = mode == "claude"
+    post = not args.dry_run and mode in ("true", "claude")
+    if need_claude and post and not ai.available(cfg, "edit"):
+        print("live.post is 'claude' but Claude isn't available right now: making the video without posting.")
+        post = False
     if post and s["name"] in done_today(state, cfg):
         print(f"{s['name']} already has a Short today. Nothing to do.")
         return
@@ -181,7 +191,7 @@ def clip_live(args, cfg, state):
                created_at=datetime.now(timezone.utc).isoformat(timespec="seconds"))
     print(f"Live moment from the watcher: {s['name']}, {args.rate or '?'} chats/min per 1,000 viewers")
     try:
-        run_one(s, m, cfg, state, dry_run=not post)
+        run_one(s, m, cfg, state, dry_run=not post, require_claude=need_claude)
     except safety.Unsafe as e:
         print(f"Not posting this moment: {e}. The watcher will signal the next one.")
         return
@@ -259,6 +269,11 @@ def main():
         metadata.refresh_templates(cfg, state)    # at most once a week, see ai.templates_every_days
     except Exception as e:
         print(f"(couldn't refresh the title templates: {e})")
+    try:
+        import learn
+        learn.refresh_rubric(cfg, cfg.get("channel_name", ""))   # at most once a week, see ai.rubric_every_days
+    except Exception as e:
+        print(f"(couldn't refresh the viral rubric: {e})")
     # streamers posted longest ago go first, so everyone gets turns
     # Streamers who are live right now go last: the live watcher may still
     # catch a viral moment of theirs today, which beats a scheduled pick.

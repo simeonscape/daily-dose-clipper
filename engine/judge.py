@@ -13,8 +13,11 @@ payoff). So the engine downloads a wider stretch (`smart.context_before` /
 
 Two judges:
   1. Claude (when CLAUDE_CODE_OAUTH_TOKEN is set, see engine/ai.py). ONE
-     small text-only call per Short (no frames, no tools) gets the cut AND the
-     title, hook, first comment and layout, so nothing else needs asking.
+     call per Short gets the cut AND the title, hook, first comment and
+     layout, so nothing else needs asking. Claude gets the transcript, the
+     chat timeline, contact sheets of frames from the whole download (it
+     sees what happened, engine/frames.py), and the channel's own viral
+     rubric plus which of our Shorts did best and worst (engine/learn.py).
   2. Built-in (always there, used if Claude isn't set up or fails): finds
      the most exciting point (loudness + chat, pulled toward the viewers'
      clips), starts at the beginning of a sentence before it so the setup
@@ -31,6 +34,8 @@ it doesn't rate; when Claude isn't available the Short is made as before.
 import numpy as np
 
 import ai
+import frames
+import learn
 import virality
 
 
@@ -49,8 +54,13 @@ def quality(cfg):
     return q
 
 PROMPT = """Streamer: {streamer}. Clip channel: "{channel}".
+What makes a Short viral on this channel:
+<rubric>
+{rubric}
+</rubric>
+{evidence}
 Below is a {dur:.0f}-second stretch of a livestream; all times are seconds from its start.
-{clips}{clip_title}
+{pictures}{clips}{clip_title}
 Transcript with times:
 <transcript>
 {transcript}
@@ -67,10 +77,11 @@ Some of what chat typed:
 {chat}
 </chat>
 {recent}{layout}
-1. This stretch may hold more than one moment. Find the single most viral one (biggest real
-reaction, clearest payoff) and the cut that tells it best: start where the setup begins (enough for
-a new viewer to get it, no dead air), include the payoff, end once the reaction is over. Chat reacts
-a few seconds after things happen. Length {min_len:.0f} to {max_len:.0f} seconds.
+1. This stretch may hold more than one moment. Find the single most viral one by the rubric (biggest
+real reaction, clearest payoff a stranger gets) and the cut that tells it best: the first 2 seconds
+must already grab (start just before the action, never on dead air or greetings), keep only the setup
+a new viewer needs, include the payoff, end 2-3 seconds after the reaction peaks. Chat reacts a few
+seconds after things happen. Length {min_len:.0f} to {max_len:.0f} seconds; shorter is better when the story fits.
 2. Rate that cut honestly as a YouTube Short for people who don't know the streamer, "viral_score" 1-10:
 9-10 = anyone would share it (huge reaction, shocking/hilarious payoff); 7-8 = strong, clearly funny or
 wild; 5-6 = okay but needs context or the payoff is small; 1-4 = nothing really happens (talking,
@@ -220,8 +231,9 @@ def layout_options(video, info, cfg):
     return {"modes": allowed, "cam_w": cam_w}
 
 
-def ask_claude(video, words, chat_rel, clip_ranges, guess, min_len, max_len, cfg, info):
-    """One small text-only call: the cut, the title/hook/comment and the layout."""
+def ask_claude(video, words, chat_rel, clip_ranges, guess, min_len, max_len, cfg, info, workdir="."):
+    """One call: the cut, the title/hook/comment and the layout, judged from the
+    transcript, chat, frames, and the channel's rubric."""
     if not ai.available(cfg, "edit"):
         return None
     info = info or {}
@@ -238,7 +250,22 @@ def ask_claude(video, words, chat_rel, clip_ranges, guess, min_len, max_len, cfg
     rec_txt = ("\nRecent titles on the channel (don't repeat these):\n<recent>\n" +
                "\n".join(ai.short(t, 90) for t in recent) + "\n</recent>\n") if recent else ""
     ct = info.get("clip_title") or ""
+    try:
+        sheets = frames.contact_sheets(video, cfg, workdir, tag="judge_" + str(abs(hash(video)) % 10**8))
+    except Exception as e:
+        print(f"  (couldn't make the frame sheets: {e}; Claude judges from words and chat only)")
+        sheets = []
+    pics = (f"The {len(sheets)} attached pictures are frames from this stretch in order, every few seconds, "
+            "each stamped with its time in yellow. Use them to see what actually happens on screen and on the "
+            "streamer's face.\n") if sheets else ""
+    try:
+        ev = learn.evidence()
+    except Exception as e:
+        print(f"  (couldn't read our view numbers: {e})")
+        ev = ""
     prompt = PROMPT.format(
+        rubric=learn.rubric(cfg), pictures=pics,
+        evidence=("How our own Shorts did:\n<our_shorts>\n" + ev + "\n</our_shorts>\n") if ev else "",
         streamer=streamer, channel=info.get("channel", ""), dur=dur, step=3.0,
         clips=("Viewers made Twitch clips of: " + ", ".join(f"{a:.0f}s to {b:.0f}s" for a, b in clip_ranges) + "\n"
                if clip_ranges else ""),
@@ -253,7 +280,7 @@ def ask_claude(video, words, chat_rel, clip_ranges, guess, min_len, max_len, cfg
         if ans.get("viral_score") is not None and not 0 <= float(ans["viral_score"]) <= 10:
             raise ValueError(f"viral_score out of range: {ans['viral_score']}")
 
-    ans = ai.ask("edit", prompt, cfg, check=check)
+    ans = ai.ask("edit", prompt, cfg, check=check, images=sheets)
     if not ans:
         return None
     start, end = float(ans["start"]), float(ans["end"])
@@ -289,7 +316,8 @@ def judge(video, guess, cfg, chat_rel=None, clip_ranges=(), streamer="", workdir
     words, _ = editor.transcribe(video, cfg.get("whisper_model", "small"))
     if sc.get("ai", True):
         info = dict(info or {}, streamer=(info or {}).get("streamer") or streamer)
-        ans = ask_claude(video, words, chat_rel, list(clip_ranges), guess, min_len, max_len, cfg, info)
+        ans = ask_claude(video, words, chat_rel, list(clip_ranges), guess, min_len, max_len, cfg, info,
+                         workdir=workdir)
         if ans:
             q = quality(cfg)
             if q["enabled"] and ans.get("score") is not None and ans["score"] < float(q["min_score"]):
