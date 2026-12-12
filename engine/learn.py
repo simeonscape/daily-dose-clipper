@@ -86,10 +86,11 @@ def shorts(history=None, state=None, tz="America/New_York"):
         pub = _ts(v.get("published"))
         if not pub:
             continue
-        views, mature = None, False
+        views, mature, comments = None, False, 0
         for at, per in snaps:
             if vid in per:
                 views = per[vid][0]
+                comments = per[vid][2] if len(per[vid]) > 2 else 0
                 if at >= pub + timedelta(days=MIN_AGE_DAYS):
                     mature = True
                     break
@@ -97,6 +98,7 @@ def shorts(history=None, state=None, tz="America/New_York"):
             continue
         p = posted.get(vid, {})
         out.append({"id": vid, "views": int(views), "mature": mature,
+                    "stars": max(0, int(comments) - 1),
                     "streamer": p.get("streamer") or v.get("streamer") or "?",
                     "title": p.get("title") or v.get("title", ""), "hook": p.get("hook", ""),
                     "clip_title": p.get("clip_title", ""), "layout": p.get("layout") or "?",
@@ -167,7 +169,8 @@ def evidence(days=28, top=8, bottom=5):
             lines.append(t)
 
     def show(r):
-        bits = [f"{r['views']:,} views ({r['rel']:.1f}x typical)", r["streamer"], f"\"{ai.short(r['title'], 80)}\""]
+        bits = [f"{r['views']:,} views ({r['rel']:.1f}x typical)"
+                + (f", {r['stars']} stars" if r.get("stars") else ""), r["streamer"], f"\"{ai.short(r['title'], 80)}\""]
         if r["hook"]:
             bits.append(f"hook \"{ai.short(r['hook'], 40)}\"")
         if r["clip_title"] and r["clip_title"] not in r["title"]:
@@ -190,6 +193,54 @@ def evidence(days=28, top=8, bottom=5):
     return "\n".join(lines)
 
 
+# ---- the scoreboard: points, stars, trophies -----------------------------------
+# Sonny's game: every view is +1 point, every comment after the first on a video
+# is +1 star, every subscriber is +1 trophy. rivals.py scores 5 real channels
+# that post the same kind of Shorts the same way, about 10% to 500% ahead of us.
+
+def _rival_file():
+    return _load("rivals.json")
+
+
+def scoreboard():
+    """Plain text: our points/stars/trophies, this week's gains, and the rivals
+    to overtake. "" when there are no rival numbers yet."""
+    r = _rival_file()
+    snaps = r.get("snapshots") or {}
+    if not snaps or not r.get("me"):
+        return ""
+    days = sorted(snaps)
+    now, then = snaps[days[-1]], snaps[days[max(0, len(days) - 8)]]
+    me = r["me"]
+
+    def line(cid, name):
+        a, b = now.get(cid) or {}, then.get(cid) or {}
+        gain = lambda k: (a.get(k, 0) - b.get(k, 0)) if b and days[-1] != days[max(0, len(days) - 8)] else None
+        g = [gain(k) for k in ("points", "stars", "trophies")]
+        week = f" (this week +{g[0]:,} / +{g[1]:,} / +{g[2]:,})" if g[0] is not None else ""
+        return f"{name}: {a.get('points', 0):,} points, {a.get('stars', 0):,} stars, {a.get('trophies', 0):,} trophies{week}"
+
+    lines = ["Scoreboard (points = views, stars = comments after the first on a video, trophies = subscribers):",
+             "- " + line(me, "US (Daily Dose of Streamers)")]
+    mine = (now.get(me) or {}).get("points", 0)
+    nxt = None
+    for p in sorted(r.get("picked", []), key=lambda p: (now.get(p["id"]) or {}).get("points", 0)):
+        lines.append("- " + line(p["id"], f"{p['title']} (rival, picked {p.get('target', '')} ahead)"))
+        pts = (now.get(p["id"]) or {}).get("points", 0)
+        if nxt is None and pts > mine:
+            nxt = (p["title"], pts - mine)
+    if nxt:
+        lines.append(f"Next to overtake: {nxt[0]}, {nxt[1]:,} points ahead. Every cut you choose should help close that gap.")
+    tops = []
+    for p in r.get("picked", []):
+        for v, t in ((now.get(p["id"]) or {}).get("top") or [])[:3]:
+            tops.append((v, f"{p['title']}: \"{ai.short(t, 80)}\" {v:,} views"))
+    if tops:
+        lines.append("Rivals' best Shorts of the last 2 weeks:")
+        lines += ["- " + t for _, t in sorted(tops, reverse=True)[:8]]
+    return "\n".join(lines)
+
+
 # ---- the rubric -------------------------------------------------------------
 
 RUBRIC_PROMPT = """You coach a YouTube Shorts channel, "{channel}", that posts clips of Twitch streamers
@@ -198,14 +249,15 @@ RUBRIC_PROMPT = """You coach a YouTube Shorts channel, "{channel}", that posts c
 <evidence>
 {evidence}
 </evidence>
-
+{scoreboard}
 The current rubric the clip judge uses:
 <rubric>
 {rubric}
 </rubric>
 
-Rewrite the rubric so the judge picks and cuts moments that get more views ON THIS CHANNEL. Use the
-evidence (what the best Shorts have in common, what the worst lack) plus what you know works on Shorts.
+Rewrite the rubric so the judge picks and cuts moments that earn more points (views), stars (comments)
+and trophies (subscribers) ON THIS CHANNEL and overtake the rivals. Use the evidence (what the best Shorts
+have in common, what the worst lack), what the rivals' best Shorts show, and what you know works on Shorts.
 Concrete, checkable points about the MOMENT and the CUT (not posting times or thumbnails), max 10
 bullets, max 170 words. Keep points the evidence supports; drop or fix ones it contradicts.
 
@@ -231,7 +283,9 @@ def refresh_rubric(cfg, channel=""):
     ev = evidence()
     if not ev or not ai.available(cfg, "rubric"):
         return False
-    prompt = RUBRIC_PROMPT.format(channel=channel or cfg.get("channel_name", ""), evidence=ev, rubric=rubric(cfg))
+    sb = scoreboard()
+    prompt = RUBRIC_PROMPT.format(channel=channel or cfg.get("channel_name", ""), evidence=ev, rubric=rubric(cfg),
+                                  scoreboard=("<scoreboard>\n" + sb + "\n</scoreboard>\n") if sb else "")
 
     def check(ans):
         if not isinstance(ans.get("rubric"), str) or len(ans["rubric"]) < 80:
@@ -251,4 +305,5 @@ def refresh_rubric(cfg, channel=""):
 
 if __name__ == "__main__":
     print(evidence() or "(not enough Shorts with 3-day numbers yet)")
+    print("\n" + (scoreboard() or "(no rival numbers yet: rivals.py fills rivals.json)"))
     print("\nRubric in use:\n" + rubric())

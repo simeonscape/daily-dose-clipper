@@ -42,12 +42,23 @@ def best_window(seg, m_t, cfg, chat=None, seg_start=0.0, clip_ranges=(), streame
             off = seg_start + skip            # where `norm` starts in the VOD
             rel_chat = [(t - off, b) for t, b in (chat or [])]
             rel_clips = [(a - off, b - off) for a, b in clip_ranges]
-            j = judge.judge(norm, m_t - skip, cfg, chat_rel=rel_chat, clip_ranges=rel_clips,
-                            streamer=streamer, workdir=workdir, info=info)
+            try:
+                j = judge.judge(norm, m_t - skip, cfg, chat_rel=rel_chat, clip_ranges=rel_clips,
+                                streamer=streamer, workdir=workdir, info=info)
+            except judge.TooWeak as e:
+                # cut it anyway: run.py may still post the first spike if no other does better
+                j = e.result
+                print(f"  {j['how']}: below the bar. Cut kept in case no other spike does better "
+                      f"({j['start']:.1f}-{j['end']:.1f}s)" + (f"\n  what happened: {j['summary']}" if j["summary"] else ""))
+                notes = {k: j[k] for k in ("summary", "meta", "layout", "score", "how", "factors")
+                         if j.get(k) is not None and j.get(k) != ""}
+                e.cut = (cut(norm, j["start"], j["end"], seg.replace(".mp4", "_cut.mp4")), j["start"] + skip, notes)
+                raise
             print(f"  {j['how']}: Short is {j['start']:.1f}-{j['end']:.1f}s of the download "
                   f"(peak {j['peak']:.1f}s, {j['end'] - j['start']:.0f}s long)"
                   + (f"\n  what happened: {j['summary']}" if j["summary"] else ""))
-            notes = {k: j[k] for k in ("summary", "meta", "layout", "score", "how") if j.get(k) is not None and j.get(k) != ""}
+            notes = {k: j[k] for k in ("summary", "meta", "layout", "score", "how", "factors")
+                     if j.get(k) is not None and j.get(k) != ""}
             return cut(norm, j["start"], j["end"], seg.replace(".mp4", "_cut.mp4")), j["start"] + skip, notes
         except judge.TooWeak:
             raise
