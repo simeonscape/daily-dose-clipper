@@ -16,7 +16,7 @@
   "2026-12-09": 14,
   "2026-12-10": 16,
   "2026-12-11": 16,
-  "2026-12-12": 9
+  "2026-12-12": 12
  },
  "cache": {
   "7e3d454baa45af0e073e": {
@@ -183,6 +183,75 @@
     "about": "Viewer-titled clip from ohnepixel's stream: a $400 payment tied to sleeping, with a pistol-round shutout mentioned in the audio, which is hard to follow.",
     "first_comment": "What's the most you'd pay to make a streamer do something ridiculous on stream?"
    }
+  },
+  "157a15b2b3b66b8a2cb4": {
+   "day": "2026-12-12",
+   "task": "edit",
+   "result": {
+    "start": 57,
+    "end": 88,
+    "peak": 84,
+    "what_happened": "CaseOh reads a chat message calling Resident Evil's Chris 'mid' and jokingly threatens to show up at the chatter's house at 3 a.m. in a van.",
+    "confidence": 0.6,
+    "factors": {
+     "hook": 6,
+     "reaction": 6,
+     "clarity": 5,
+     "emotion": 5,
+     "share": 5
+    },
+    "why_score": "Funny fake-threat bit, but needs Resident Evil context and is dim.",
+    "title": "CaseOh threatens to find a chatter who said Chris looks mid",
+    "hook": "YOU WILL REGRET SAYING THAT",
+    "about": "CaseOh gets defensive about his favorite game character and promises a middle-of-the-night house visit.",
+    "first_comment": "Would you survive a 3 AM visit from CaseOh over your hot take?"
+   }
+  },
+  "2591e90485a61f52a357": {
+   "day": "2026-12-12",
+   "task": "edit",
+   "result": {
+    "start": 26,
+    "end": 56,
+    "peak": 29,
+    "what_happened": "CaseOh watches the Resident Evil trailer with a hooded face-cam pip, jokes he'd die happily under Chris Redfield's boot, then argues Chris got a huge crowd cheer.",
+    "confidence": 0.3,
+    "factors": {
+     "hook": 4,
+     "reaction": 4,
+     "clarity": 3,
+     "emotion": 4,
+     "share": 3
+    },
+    "why_score": "Game-trailer reaction, tiny face-cam, needs Resident Evil knowledge, mild jokes.",
+    "title": "CaseOh wants Chris Redfield's boot on his face 💀",
+    "hook": "HIS LAST WISH BEFORE DYING",
+    "about": "CaseOh jokes that his dying wish is Chris Redfield's boot crashing down on him during the Resident Evil trailer.",
+    "first_comment": "Would you rather be stepped on by Chris or Leon?"
+   }
+  },
+  "878f6dcdc2516be81beb": {
+   "day": "2026-12-12",
+   "task": "edit",
+   "result": {
+    "start": 74,
+    "end": 97,
+    "peak": 83,
+    "what_happened": "CaseOh watches a dashcam video with a 'foul language incoming' warning, then a woman's explosive rant plays and he says 'they weren't lying, Lord have mercy' while chat spams 'LADY CALM DOWN'.",
+    "confidence": 0.4,
+    "factors": {
+     "hook": 5,
+     "reaction": 5,
+     "clarity": 5,
+     "emotion": 5,
+     "share": 4
+    },
+    "why_score": "Funny rant reaction but small face-cam and little on-screen action",
+    "title": "CaseOh reacts to a dashcam driver's full meltdown",
+    "hook": "THEY WARNED HIM FIRST",
+    "about": "CaseOh reacts to a road-rage rant that came with a foul language warning.",
+    "first_comment": "Was she right to be that mad, or did she go too far?"
+   }
   }
  },
  "templates": {
@@ -305,5 +374,5 @@
   "text": "- Second 1 has sound or action: a scream, shocked line, or visible chaos. Cut all greetings and warm-up; start on the line or just before it.\n- Target 20-40 s, ideally 24-30 s. Never go over 45 s: 45-60 s Shorts average 55 views.\n- One clear payoff with the streamer's face visible reacting. Prefer full-cam or split layouts with the face large; avoid tiny face-cam pip or gameplay-only.\n- Real-life surprises win: a fail, someone barging in, a big announcement, a hotel/door incident, a meltdown, a prank.\n- A stranger must get it with zero context. Skip inside jokes, chat drama, skin/case/trading talk, and game-knowledge moments.\n- Quotable, bold lines and big emotion (rage, shock, crying laughing) score high. Mumbled or vague moments like 'Wwww', 'best output' or 'double dih' score low.\n- Prefer Jynxzi and Kai Cenat moments; for TypicalGamer, ohnepixel and CaseOh require a clearly stronger moment than usual.\n- End 2-3 s after the reaction peaks. No trailing silence or chat reading.\n- Loud chat alone is a 4. Sexual, hateful, violent-for-shock or copyrighted-music moments score low.\n- Prefer clips whose payoff is understandable from the title alone, e.g. 'Kid tries to get in Jynxzi's hotel room'.",
   "learned": "Short (under 30 s), context-free clips with a big face reaction from Jynxzi or Kai Cenat get many times more views than long or niche clips, and 45-60 s clips and TypicalGamer clips almost always flo…"
  },
- "auth_ok": "2026-12-12T17:20:07+00:00"
+ "auth_ok": "2026-12-12T21:22:52+00:00"
 }

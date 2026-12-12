@@ -262,7 +262,8 @@
       217.0
     ],
     "2955323009": [
-      11950.0
+      11950.0,
+      5235.0
     ],
     "2954916091": [
       3415.0
@@ -2699,6 +2700,39 @@
       "summary": "",
       "judged_by": "",
       "written_by": "claude"
+    },
+    {
+      "streamer": "CaseOh",
+      "moment": "2955323009",
+      "t": 5235.0,
+      "score": 3817,
+      "viral": 0.3965,
+      "source": "clips",
+      "video_id": "Fa9RvwH32Po",
+      "title": "CaseOh threatens to find a chatter who said Chris looks mid",
+      "clip_title": "motion",
+      "clip_ids": [
+        "NiceNaiveStarDxAbomb-wplXF3TsClR60hBz",
+        "TameTalentedSpiderOSsloth-VCTUC_llWS8pZZLT"
+      ],
+      "day": "2026-12-12",
+      "at": "2026-12-12T21:25:46+00:00",
+      "slot": "2026-12-12T21:00:00+00:00",
+      "quota_day": "2026-12-12",
+      "layout": "cam",
+      "hook": "YOU WILL REGRET SAYING THAT",
+      "viral_score": 5.4,
+      "factors": {
+        "hook": 6,
+        "reaction": 6,
+        "clarity": 5,
+        "emotion": 5,
+        "share": 5
+      },
+      "fallback": true,
+      "summary": "CaseOh reads a chat message calling Resident Evil's Chris 'mid' and jokingly threatens to show up at the chatter's house at 3 a.m. in a van.",
+      "judged_by": "Claude (viral 5.4/10 = hook 6, reaction 6, clarity 5, emotion 5, share 5, confidence 0.6)",
+      "written_by": "claude"
     }
   ],
   "used_clips": [
@@ -2841,7 +2875,28 @@
     "TameKitschyStinkbugArsonNoSexy-mz7zRg44IKnry0TE",
     "CarelessCogentSpaghettiArsonNoSexy-xUvE6asb92NnAyn_",
     "PerfectBusyWaterBIRB-QmBx65EuJiQ9cLIE",
-    "FunnyOnerousPancakeAsianGlow-eJi9Pf1qEdxUVJJ9"
+    "FunnyOnerousPancakeAsianGlow-eJi9Pf1qEdxUVJJ9",
+    "NiceNaiveStarDxAbomb-wplXF3TsClR60hBz",
+    "TameTalentedSpiderOSsloth-VCTUC_llWS8pZZLT"
   ],
-  "rejected": []
+  "rejected": [
+    {
+      "streamer": "CaseOh",
+      "moment": "2955323009",
+      "t": 5178.0,
+      "score": 3.6,
+      "why": "Game-trailer reaction, tiny face-cam, needs Resident Evil knowledge, mild jokes.",
+      "clip_title": "slobbering",
+      "day": "2026-12-12"
+    },
+    {
+      "streamer": "CaseOh",
+      "moment": "2952581724",
+      "t": 2622.0,
+      "score": 4.8,
+      "why": "Funny rant reaction but small face-cam and little on-screen action",
+      "clip_title": "gotta yield",
+      "day": "2026-12-12"
+    }
+  ]
 }
