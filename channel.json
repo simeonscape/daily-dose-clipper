@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T14:59:40+00:00",
+  "updated": "2026-12-12T16:08:45+00:00",
   "timezone": "America/New_York",
   "today": "2026-12-12",
   "post_times": [
@@ -17,12 +17,41 @@
     "url": "https://www.youtube.com/channel/UCi-m2DxOpVMscZFNbVjfibg",
     "subscribers": 17,
     "subscribers_hidden": false,
-    "views": 64442,
-    "views_youtube_total": 60483,
-    "videos": 116
+    "views": 64824,
+    "views_youtube_total": 64282,
+    "videos": 117
   },
-  "today_videos": [],
+  "today_videos": [
+    {
+      "id": "R5fCDbNxA1I",
+      "title": "TypicalGamer finally pulls the Asap Rocky gold skin he wanted",
+      "published": "2026-12-12T15:19:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/R5fCDbNxA1I/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/R5fCDbNxA1I",
+      "privacy": "public",
+      "duration": "PT36S",
+      "views": 272,
+      "likes": 9,
+      "comments": 2,
+      "streamer": "TypicalGamer",
+      "day": "2026-12-12"
+    }
+  ],
   "recent": [
+    {
+      "id": "R5fCDbNxA1I",
+      "title": "TypicalGamer finally pulls the Asap Rocky gold skin he wanted",
+      "published": "2026-12-12T15:19:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/R5fCDbNxA1I/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/R5fCDbNxA1I",
+      "privacy": "public",
+      "duration": "PT36S",
+      "views": 272,
+      "likes": 9,
+      "comments": 2,
+      "streamer": "TypicalGamer",
+      "day": "2026-12-12"
+    },
     {
       "id": "2hLk9NVJK6w",
       "title": "Nobody saw this coming (Kai Cenat)",
@@ -31,7 +60,7 @@
       "url": "https://youtube.com/shorts/2hLk9NVJK6w",
       "privacy": "public",
       "duration": "PT30S",
-      "views": 1011,
+      "views": 1008,
       "likes": 11,
       "comments": 1,
       "streamer": "Kai Cenat",
@@ -45,8 +74,8 @@
       "url": "https://youtube.com/shorts/SlyD1pb_Nvc",
       "privacy": "public",
       "duration": "PT26S",
-      "views": 1306,
-      "likes": 24,
+      "views": 1364,
+      "likes": 25,
       "comments": 4,
       "streamer": "Jynxzi",
       "day": "2026-12-11"
@@ -59,7 +88,7 @@
       "url": "https://youtube.com/shorts/-WbPhRKbA24",
       "privacy": "public",
       "duration": "PT29S",
-      "views": 1269,
+      "views": 1287,
       "likes": 14,
       "comments": 1,
       "streamer": "CaseOh",
@@ -73,7 +102,7 @@
       "url": "https://youtube.com/shorts/bedYkuTxYnk",
       "privacy": "public",
       "duration": "PT30S",
-      "views": 127,
+      "views": 128,
       "likes": 0,
       "comments": 1,
       "streamer": "ohnepixel",
@@ -101,8 +130,8 @@
       "url": "https://youtube.com/shorts/bVQvUcJZcXc",
       "privacy": "public",
       "duration": "PT58S",
-      "views": 1108,
-      "likes": 17,
+      "views": 1113,
+      "likes": 16,
       "comments": 2,
       "streamer": "Kai Cenat",
       "day": "2026-12-10"
@@ -129,8 +158,8 @@
       "url": "https://youtube.com/shorts/oKQX2EOc_aM",
       "privacy": "public",
       "duration": "PT27S",
-      "views": 1578,
-      "likes": 22,
+      "views": 1587,
+      "likes": 23,
       "comments": 1,
       "streamer": "CaseOh",
       "day": "2026-12-10"
@@ -157,7 +186,7 @@
       "url": "https://youtube.com/shorts/4sjoZRs0s1I",
       "privacy": "public",
       "duration": "PT30S",
-      "views": 1879,
+      "views": 1901,
       "likes": 10,
       "comments": 1,
       "streamer": "ohnepixel",
@@ -288,20 +317,6 @@
       "comments": 1,
       "streamer": "TypicalGamer",
       "day": "2026-12-08"
-    },
-    {
-      "id": "1euLDEkmzDc",
-      "title": "Are you good? … no (ohnepixel)",
-      "published": "2026-12-08T02:00:30Z",
-      "thumbnail": "https://i.ytimg.com/vi/1euLDEkmzDc/mqdefault.jpg",
-      "url": "https://youtube.com/shorts/1euLDEkmzDc",
-      "privacy": "public",
-      "duration": "PT20S",
-      "views": 1027,
-      "likes": 12,
-      "comments": 1,
-      "streamer": "ohnepixel",
-      "day": "2026-12-07"
     }
   ]
 }
