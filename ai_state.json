@@ -17,7 +17,7 @@
   "2026-12-10": 16,
   "2026-12-11": 16,
   "2026-12-12": 15,
-  "2026-12-13": 9
+  "2026-12-13": 12
  },
  "cache": {
   "7e3d454baa45af0e073e": {
@@ -539,6 +539,77 @@
     "first_comment": "What's the worst thing you've eaten right before bed?",
     "layout": "cam"
    }
+  },
+  "333957208905fb730607": {
+   "day": "2026-12-13",
+   "task": "edit",
+   "result": {
+    "start": 43,
+    "end": 63,
+    "peak": 52,
+    "what_happened": "CaseOh admires a clean neighborhood yard on a dashcam clip, then something crashes into it and he yells that he just watched somebody die and asks where his warning was.",
+    "confidence": 0.6,
+    "factors": {
+     "hook": 5,
+     "reaction": 6,
+     "clarity": 5,
+     "emotion": 6,
+     "share": 5
+    },
+    "why_score": "Sudden crash and shocked line, but small face-cam and unclear footage",
+    "title": "CaseOh watches a quiet yard turn into a disaster",
+    "hook": "WHERE WAS MY WARNING?",
+    "about": "CaseOh calmly compliments a clean yard in dashcam footage, then is shocked by a sudden crash.",
+    "first_comment": "Would you have stopped to help or kept driving?"
+   }
+  },
+  "271714dd5ff3654b7015": {
+   "day": "2026-12-13",
+   "task": "edit",
+   "result": {
+    "start": 62,
+    "end": 94,
+    "peak": 84,
+    "what_happened": "CaseOh gets creeped out alone in a dark apartment as the lights go off on a timer, then notices the window was open and nervously heads to turn on every light.",
+    "confidence": 0.35,
+    "factors": {
+     "hook": 4,
+     "reaction": 5,
+     "clarity": 5,
+     "emotion": 4,
+     "share": 3
+    },
+    "why_score": "Mild spooky game tension, small face-cam, low loudness, no big payoff",
+    "title": "CaseOh realizes the window was never open before 😨",
+    "hook": "WAS THIS WINDOW ALWAYS OPEN?",
+    "about": "CaseOh gets spooked alone in a dark apartment when the lights shut off and a window is open.",
+    "first_comment": "Would you walk around that dark apartment alone?",
+    "layout": "split"
+   }
+  },
+  "4f9872217a32f87665b4": {
+   "day": "2026-12-13",
+   "task": "edit",
+   "result": {
+    "start": 49,
+    "end": 80,
+    "peak": 66,
+    "what_happened": "CaseOh recites a horror game's house layout from memory room by room, then proves it by walking through and matching every detail, and chat calls him a nerd.",
+    "confidence": 0.35,
+    "factors": {
+     "hook": 4,
+     "reaction": 4,
+     "clarity": 4,
+     "emotion": 3,
+     "share": 3
+    },
+    "why_score": "Dark gameplay, tiny facecam, mild nerdy memory flex, little real reaction",
+    "title": "CaseOh memorized the entire house and it's creepy accurate",
+    "hook": "HE REMEMBERS EVERY ROOM",
+    "about": "CaseOh predicts every room of the game's house from memory and proves he was right.",
+    "first_comment": "Could you remember a whole house layout after seeing it once?",
+    "layout": "split"
+   }
   }
  },
  "templates": {
@@ -661,5 +732,5 @@
   "text": "- Second 1 has sound or action: a scream, shocked line, or visible chaos. Cut all greetings and warm-up; start on the line or just before it.\n- Target 20-40 s, ideally 24-30 s. Never go over 45 s: 45-60 s Shorts average 55 views.\n- One clear payoff with the streamer's face visible reacting. Prefer full-cam or split layouts with the face large; avoid tiny face-cam pip or gameplay-only.\n- Real-life surprises win: a fail, someone barging in, a big announcement, a hotel/door incident, a meltdown, a prank.\n- A stranger must get it with zero context. Skip inside jokes, chat drama, skin/case/trading talk, and game-knowledge moments.\n- Quotable, bold lines and big emotion (rage, shock, crying laughing) score high. Mumbled or vague moments like 'Wwww', 'best output' or 'double dih' score low.\n- Prefer Jynxzi and Kai Cenat moments; for TypicalGamer, ohnepixel and CaseOh require a clearly stronger moment than usual.\n- End 2-3 s after the reaction peaks. No trailing silence or chat reading.\n- Loud chat alone is a 4. Sexual, hateful, violent-for-shock or copyrighted-music moments score low.\n- Prefer clips whose payoff is understandable from the title alone, e.g. 'Kid tries to get in Jynxzi's hotel room'.",
   "learned": "Short (under 30 s), context-free clips with a big face reaction from Jynxzi or Kai Cenat get many times more views than long or niche clips, and 45-60 s clips and TypicalGamer clips almost always flo…"
  },
- "auth_ok": "2026-12-13T21:13:23+00:00"
+ "auth_ok": "2026-12-13T22:29:23+00:00"
 }

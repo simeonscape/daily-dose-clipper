@@ -283,6 +283,9 @@
     ],
     "2957503924": [
       13801.0
+    ],
+    "2952581724": [
+      2515.37
     ]
   },
   "posted": [
@@ -2872,6 +2875,38 @@
       "summary": "ohnepixel co-streams the PGL Major and tells Australian fans they will get the next major, while the crowd below waves inflatable tubes and cheers.",
       "judged_by": "Claude (viral 3.0/10 = hook 3, reaction 3, clarity 4, emotion 3, share 2, confidence 0.2)",
       "written_by": "claude"
+    },
+    {
+      "streamer": "CaseOh",
+      "moment": "2952581724",
+      "t": 2515.37,
+      "score": 5522,
+      "viral": 0.3574,
+      "source": "clips",
+      "video_id": "HZSnthMTfT4",
+      "title": "CaseOh watches a quiet yard turn into a disaster",
+      "clip_title": "help lol",
+      "clip_ids": [
+        "TemperedSullenDiamondPartyTime-VfTWGAU1di7fEfrF"
+      ],
+      "day": "2026-12-13",
+      "at": "2026-12-13T23:00:02+00:00",
+      "slot": "2026-12-13T23:00:00+00:00",
+      "quota_day": "2026-12-13",
+      "layout": "split",
+      "hook": "WHERE WAS MY WARNING?",
+      "viral_score": 5.4,
+      "factors": {
+        "hook": 5,
+        "reaction": 6,
+        "clarity": 5,
+        "emotion": 6,
+        "share": 5
+      },
+      "fallback": true,
+      "summary": "CaseOh admires a clean neighborhood yard on a dashcam clip, then something crashes into it and he yells that he just watched somebody die and asks where his warning was.",
+      "judged_by": "Claude (viral 5.4/10 = hook 5, reaction 6, clarity 5, emotion 6, share 5, confidence 0.6)",
+      "written_by": "claude"
     }
   ],
   "used_clips": [
@@ -3021,7 +3056,8 @@
     "SuaveBlazingPandaShazBotstix-fdv-kj_RW9nJLux7",
     "ShakingOriginalWhaleTheRinger-l9yUnw4bVjs6DPgl",
     "CharmingDeliciousStingrayTebowing-lYhf9KSnc5SWDK_f",
-    "HilariousCrunchySrirachaShazBotstix-D2woxq8n5Ss1V1Oh"
+    "HilariousCrunchySrirachaShazBotstix-D2woxq8n5Ss1V1Oh",
+    "TemperedSullenDiamondPartyTime-VfTWGAU1di7fEfrF"
   ],
   "rejected": [
     {
@@ -3112,6 +3148,24 @@
       "score": 4.0,
       "why": "Casual rant, no real payoff, calm reaction, low energy",
       "clip_title": "dinner",
+      "day": "2026-12-13"
+    },
+    {
+      "streamer": "CaseOh",
+      "moment": "2954414925",
+      "t": 11821.79,
+      "score": 4.2,
+      "why": "Mild spooky game tension, small face-cam, low loudness, no big payoff",
+      "clip_title": "\ud83d\udd25\ud83c\udfb6W VOCALS\ud83c\udfb6\ud83d\udd25",
+      "day": "2026-12-13"
+    },
+    {
+      "streamer": "CaseOh",
+      "moment": "2953496345",
+      "t": 13489.0,
+      "score": 3.6,
+      "why": "Dark gameplay, tiny facecam, mild nerdy memory flex, little real reaction",
+      "clip_title": "nerd out",
       "day": "2026-12-13"
     }
   ]
