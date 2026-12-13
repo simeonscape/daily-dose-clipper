@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T17:11:17+00:00",
+  "updated": "2026-12-13T18:23:07+00:00",
   "timezone": "America/New_York",
   "today": "2026-12-13",
   "post_times": [
@@ -17,11 +17,25 @@
     "url": "https://www.youtube.com/channel/UCi-m2DxOpVMscZFNbVjfibg",
     "subscribers": 18,
     "subscribers_hidden": false,
-    "views": 70997,
+    "views": 71203,
     "views_youtube_total": 69816,
-    "videos": 121
+    "videos": 122
   },
   "today_videos": [
+    {
+      "id": "t6uJf9HoKgE",
+      "title": "TypicalGamer finally wins his first ever game on controller",
+      "published": "2026-12-13T18:18:58Z",
+      "thumbnail": "https://i.ytimg.com/vi/t6uJf9HoKgE/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/t6uJf9HoKgE",
+      "privacy": "public",
+      "duration": "PT20S",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "streamer": "TypicalGamer",
+      "day": "2026-12-13"
+    },
     {
       "id": "JRfKaGH3LjQ",
       "title": "Jynxzi's deep life lesson about Fortnite ending",
@@ -30,8 +44,8 @@
       "url": "https://youtube.com/shorts/JRfKaGH3LjQ",
       "privacy": "public",
       "duration": "PT28S",
-      "views": 736,
-      "likes": 6,
+      "views": 776,
+      "likes": 4,
       "comments": 1,
       "streamer": "Jynxzi",
       "day": "2026-12-13"
@@ -39,6 +53,20 @@
   ],
   "recent": [
     {
+      "id": "t6uJf9HoKgE",
+      "title": "TypicalGamer finally wins his first ever game on controller",
+      "published": "2026-12-13T18:18:58Z",
+      "thumbnail": "https://i.ytimg.com/vi/t6uJf9HoKgE/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/t6uJf9HoKgE",
+      "privacy": "public",
+      "duration": "PT20S",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "streamer": "TypicalGamer",
+      "day": "2026-12-13"
+    },
+    {
       "id": "JRfKaGH3LjQ",
       "title": "Jynxzi's deep life lesson about Fortnite ending",
       "published": "2026-12-13T15:00:20Z",
@@ -46,8 +74,8 @@
       "url": "https://youtube.com/shorts/JRfKaGH3LjQ",
       "privacy": "public",
       "duration": "PT28S",
-      "views": 736,
-      "likes": 6,
+      "views": 776,
+      "likes": 4,
       "comments": 1,
       "streamer": "Jynxzi",
       "day": "2026-12-13"
@@ -74,8 +102,8 @@
       "url": "https://youtube.com/shorts/Fa9RvwH32Po",
       "privacy": "public",
       "duration": "PT31S",
-      "views": 1172,
-      "likes": 28,
+      "views": 1240,
+      "likes": 29,
       "comments": 1,
       "streamer": "CaseOh",
       "day": "2026-12-12"
@@ -88,7 +116,7 @@
       "url": "https://youtube.com/shorts/1WV7prgLyXg",
       "privacy": "public",
       "duration": "PT26S",
-      "views": 432,
+      "views": 440,
       "likes": 1,
       "comments": 1,
       "streamer": "ohnepixel",
@@ -102,8 +130,8 @@
       "url": "https://youtube.com/shorts/R5fCDbNxA1I",
       "privacy": "public",
       "duration": "PT36S",
-      "views": 1698,
-      "likes": 24,
+      "views": 1729,
+      "likes": 25,
       "comments": 2,
       "streamer": "TypicalGamer",
       "day": "2026-12-12"
@@ -116,7 +144,7 @@
       "url": "https://youtube.com/shorts/2hLk9NVJK6w",
       "privacy": "public",
       "duration": "PT30S",
-      "views": 1043,
+      "views": 1041,
       "likes": 12,
       "comments": 1,
       "streamer": "Kai Cenat",
@@ -130,7 +158,7 @@
       "url": "https://youtube.com/shorts/SlyD1pb_Nvc",
       "privacy": "public",
       "duration": "PT26S",
-      "views": 2589,
+      "views": 2622,
       "likes": 44,
       "comments": 4,
       "streamer": "Jynxzi",
@@ -144,7 +172,7 @@
       "url": "https://youtube.com/shorts/-WbPhRKbA24",
       "privacy": "public",
       "duration": "PT29S",
-      "views": 1500,
+      "views": 1523,
       "likes": 19,
       "comments": 1,
       "streamer": "CaseOh",
@@ -214,7 +242,7 @@
       "url": "https://youtube.com/shorts/oKQX2EOc_aM",
       "privacy": "public",
       "duration": "PT27S",
-      "views": 1665,
+      "views": 1672,
       "likes": 25,
       "comments": 1,
       "streamer": "CaseOh",
@@ -242,7 +270,7 @@
       "url": "https://youtube.com/shorts/4sjoZRs0s1I",
       "privacy": "public",
       "duration": "PT30S",
-      "views": 1989,
+      "views": 1986,
       "likes": 11,
       "comments": 1,
       "streamer": "ohnepixel",
@@ -303,20 +331,6 @@
       "comments": 2,
       "streamer": "TypicalGamer",
       "day": "2026-12-09"
-    },
-    {
-      "id": "eilEE2lhAK8",
-      "title": "Ohne viewer (ohnepixel) 😳",
-      "published": "2026-12-09T02:29:54Z",
-      "thumbnail": "https://i.ytimg.com/vi/eilEE2lhAK8/mqdefault.jpg",
-      "url": "https://youtube.com/shorts/eilEE2lhAK8",
-      "privacy": "public",
-      "duration": "PT33S",
-      "views": 1553,
-      "likes": 10,
-      "comments": 3,
-      "streamer": "ohnepixel",
-      "day": "2026-12-08"
     }
   ]
 }
