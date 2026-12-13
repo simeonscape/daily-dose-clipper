@@ -16,7 +16,8 @@
   "2026-12-09": 14,
   "2026-12-10": 16,
   "2026-12-11": 16,
-  "2026-12-12": 15
+  "2026-12-12": 15,
+  "2026-12-13": 3
  },
  "cache": {
   "7e3d454baa45af0e073e": {
@@ -324,6 +325,77 @@
     "first_comment": "Would you wear this gauntlet on stream?",
     "layout": "cam"
    }
+  },
+  "0cf043ccaade718f60e8": {
+   "day": "2026-12-13",
+   "task": "edit",
+   "result": {
+    "start": 34,
+    "end": 62,
+    "peak": 54,
+    "what_happened": "Jynxzi muses in Fortnite that the pirate token is gone and 'there's a last time for everything', then reacts as he gets bounced by an item mid-run.",
+    "confidence": 0.3,
+    "factors": {
+     "hook": 4,
+     "reaction": 4,
+     "clarity": 4,
+     "emotion": 3,
+     "share": 3
+    },
+    "why_score": "Mild philosophical rambling in Fortnite, no big payoff, small face-cam",
+    "title": "Jynxzi's deep life lesson about Fortnite ending",
+    "hook": "LIFE LESSON FROM JYNXZI",
+    "about": "Jynxzi gets philosophical about the pirate token being removed from Fortnite, then gets bounced.",
+    "first_comment": "What's the one thing in a game you miss the most?",
+    "layout": "split"
+   }
+  },
+  "e831c1a019bfe98e3e42": {
+   "day": "2026-12-13",
+   "task": "edit",
+   "result": {
+    "start": 36,
+    "end": 66,
+    "peak": 59,
+    "what_happened": "Jynxzi hits 100,000 subscribers live, the counter ticks past 100k and he erupts in disbelief and gratitude, saying he got there in two weeks.",
+    "confidence": 0.5,
+    "factors": {
+     "hook": 5,
+     "reaction": 6,
+     "clarity": 7,
+     "emotion": 6,
+     "share": 5
+    },
+    "why_score": "Clear milestone but calm audio and slow buildup",
+    "title": "Jynxzi hits 100K subscribers live in two weeks",
+    "hook": "100K IN TWO WEEKS",
+    "about": "Jynxzi watches his sub counter pass 100,000 live on stream and reacts.",
+    "first_comment": "Were you here when Jynxzi hit 100K?",
+    "layout": "split"
+   }
+  },
+  "fa33a16be878d49e76d5": {
+   "day": "2026-12-13",
+   "task": "edit",
+   "result": {
+    "start": 60,
+    "end": 84,
+    "peak": 68,
+    "what_happened": "Jynxzi gets killed in Rainbow Six, screams in shock at 'I just sold' and then says he put a controller in his ass, then hypes up a possible clutch while chat floods in.",
+    "confidence": 0.4,
+    "factors": {
+     "hook": 5,
+     "reaction": 6,
+     "clarity": 4,
+     "emotion": 6,
+     "share": 4
+    },
+    "why_score": "Shocked reaction is real, but game context and mumbling limit it.",
+    "title": "Jynxzi's insane reaction after losing the round",
+    "hook": "HE CAN'T BELIEVE IT",
+    "about": "Jynxzi screams in disbelief after a bad round in Rainbow Six, then claims he can still clutch it.",
+    "first_comment": "Would you have survived that round or thrown like Jynxzi?"
+   }
   }
  },
  "templates": {
@@ -446,5 +518,5 @@
   "text": "- Second 1 has sound or action: a scream, shocked line, or visible chaos. Cut all greetings and warm-up; start on the line or just before it.\n- Target 20-40 s, ideally 24-30 s. Never go over 45 s: 45-60 s Shorts average 55 views.\n- One clear payoff with the streamer's face visible reacting. Prefer full-cam or split layouts with the face large; avoid tiny face-cam pip or gameplay-only.\n- Real-life surprises win: a fail, someone barging in, a big announcement, a hotel/door incident, a meltdown, a prank.\n- A stranger must get it with zero context. Skip inside jokes, chat drama, skin/case/trading talk, and game-knowledge moments.\n- Quotable, bold lines and big emotion (rage, shock, crying laughing) score high. Mumbled or vague moments like 'Wwww', 'best output' or 'double dih' score low.\n- Prefer Jynxzi and Kai Cenat moments; for TypicalGamer, ohnepixel and CaseOh require a clearly stronger moment than usual.\n- End 2-3 s after the reaction peaks. No trailing silence or chat reading.\n- Loud chat alone is a 4. Sexual, hateful, violent-for-shock or copyrighted-music moments score low.\n- Prefer clips whose payoff is understandable from the title alone, e.g. 'Kid tries to get in Jynxzi's hotel room'.",
   "learned": "Short (under 30 s), context-free clips with a big face reaction from Jynxzi or Kai Cenat get many times more views than long or niche clips, and 45-60 s clips and TypicalGamer clips almost always flo…"
  },
- "auth_ok": "2026-12-12T23:15:13+00:00"
+ "auth_ok": "2026-12-13T14:40:16+00:00"
 }

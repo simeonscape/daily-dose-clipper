@@ -276,6 +276,9 @@
     ],
     "2956741889": [
       5274.0
+    ],
+    "2955962691": [
+      10552.0
     ]
   },
   "posted": [
@@ -2768,6 +2771,39 @@
       "summary": "Marvel Studios president Kevin Feige walks onto Kai Cenat's set, Kai in a Doom costume runs over excitedly, they sit down and Kai tells him he can't believe he's real.",
       "judged_by": "Claude (viral 5.6/10 = hook 6, reaction 6, clarity 6, emotion 5, share 5, confidence 0.5)",
       "written_by": "claude"
+    },
+    {
+      "streamer": "Jynxzi",
+      "moment": "2955962691",
+      "t": 10552.0,
+      "score": 4272,
+      "viral": 0.3792,
+      "source": "clips",
+      "video_id": "JRfKaGH3LjQ",
+      "title": "Jynxzi's deep life lesson about Fortnite ending",
+      "clip_title": "ahh almost almost",
+      "clip_ids": [
+        "SuaveBlazingPandaShazBotstix-fdv-kj_RW9nJLux7",
+        "ShakingOriginalWhaleTheRinger-l9yUnw4bVjs6DPgl"
+      ],
+      "day": "2026-12-13",
+      "at": "2026-12-13T15:00:02+00:00",
+      "slot": "2026-12-13T15:00:00+00:00",
+      "quota_day": "2026-12-13",
+      "layout": "split",
+      "hook": "LIFE LESSON FROM JYNXZI",
+      "viral_score": 3.6,
+      "factors": {
+        "hook": 4,
+        "reaction": 4,
+        "clarity": 4,
+        "emotion": 3,
+        "share": 3
+      },
+      "fallback": true,
+      "summary": "Jynxzi muses in Fortnite that the pirate token is gone and 'there's a last time for everything', then reacts as he gets bounced by an item mid-run.",
+      "judged_by": "Claude (viral 3.6/10 = hook 4, reaction 4, clarity 4, emotion 3, share 3, confidence 0.3)",
+      "written_by": "claude"
     }
   ],
   "used_clips": [
@@ -2913,7 +2949,9 @@
     "FunnyOnerousPancakeAsianGlow-eJi9Pf1qEdxUVJJ9",
     "NiceNaiveStarDxAbomb-wplXF3TsClR60hBz",
     "TameTalentedSpiderOSsloth-VCTUC_llWS8pZZLT",
-    "TameUglyAdminSMOrc-6d8aTkAYJuwuWWOn"
+    "TameUglyAdminSMOrc-6d8aTkAYJuwuWWOn",
+    "SuaveBlazingPandaShazBotstix-fdv-kj_RW9nJLux7",
+    "ShakingOriginalWhaleTheRinger-l9yUnw4bVjs6DPgl"
   ],
   "rejected": [
     {
@@ -2951,6 +2989,24 @@
       "why": "Mild prop demo, no big reaction, talk is vague",
       "clip_title": "THUMB",
       "day": "2026-12-12"
+    },
+    {
+      "streamer": "Jynxzi",
+      "moment": "2956889035",
+      "t": 1163.0,
+      "score": 5.8,
+      "why": "Clear milestone but calm audio and slow buildup",
+      "clip_title": "jynxzi hits 100000 subs",
+      "day": "2026-12-13"
+    },
+    {
+      "streamer": "Jynxzi",
+      "moment": "2956889035",
+      "t": 13777.37,
+      "score": 5.0,
+      "why": "Shocked reaction is real, but game context and mumbling limit it.",
+      "clip_title": "Okayy Jynxzi",
+      "day": "2026-12-13"
     }
   ]
 }
