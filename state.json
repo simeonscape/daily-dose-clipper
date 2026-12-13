@@ -280,6 +280,9 @@
     ],
     "2955962691": [
       10552.0
+    ],
+    "2957503924": [
+      13801.0
     ]
   },
   "posted": [
@@ -2837,6 +2840,38 @@
       "summary": "TypicalGamer wins a Fortnite Infinite Royale #1 Victory Royale and shouts 'I'm him' as a first-ever win on controller.",
       "judged_by": "Claude (viral 4.4/10 = hook 5, reaction 5, clarity 4, emotion 5, share 3, confidence 0.35)",
       "written_by": "claude"
+    },
+    {
+      "streamer": "ohnepixel",
+      "moment": "2957503924",
+      "t": 13801.0,
+      "score": 2062,
+      "viral": 0.4495,
+      "source": "clips",
+      "video_id": "ZcdZIMX-leE",
+      "title": "ohnepixel promises Australian fans a major at PGL",
+      "clip_title": "ohnePixel shoutout at major",
+      "clip_ids": [
+        "HilariousCrunchySrirachaShazBotstix-D2woxq8n5Ss1V1Oh"
+      ],
+      "day": "2026-12-13",
+      "at": "2026-12-13T21:14:49+00:00",
+      "slot": "2026-12-13T21:00:00+00:00",
+      "quota_day": "2026-12-13",
+      "layout": "game",
+      "hook": "AUSTRALIA IS GETTING A MAJOR",
+      "viral_score": 3.0,
+      "factors": {
+        "hook": 3,
+        "reaction": 3,
+        "clarity": 4,
+        "emotion": 3,
+        "share": 2
+      },
+      "fallback": true,
+      "summary": "ohnepixel co-streams the PGL Major and tells Australian fans they will get the next major, while the crowd below waves inflatable tubes and cheers.",
+      "judged_by": "Claude (viral 3.0/10 = hook 3, reaction 3, clarity 4, emotion 3, share 2, confidence 0.2)",
+      "written_by": "claude"
     }
   ],
   "used_clips": [
@@ -2985,7 +3020,8 @@
     "TameUglyAdminSMOrc-6d8aTkAYJuwuWWOn",
     "SuaveBlazingPandaShazBotstix-fdv-kj_RW9nJLux7",
     "ShakingOriginalWhaleTheRinger-l9yUnw4bVjs6DPgl",
-    "CharmingDeliciousStingrayTebowing-lYhf9KSnc5SWDK_f"
+    "CharmingDeliciousStingrayTebowing-lYhf9KSnc5SWDK_f",
+    "HilariousCrunchySrirachaShazBotstix-D2woxq8n5Ss1V1Oh"
   ],
   "rejected": [
     {
@@ -3058,6 +3094,24 @@
       "score": 1.4,
       "why": "Mumbled gameplay talk, tiny facecam, no payoff or reaction.",
       "clip_title": "what",
+      "day": "2026-12-13"
+    },
+    {
+      "streamer": "ohnepixel",
+      "moment": "2955484406",
+      "t": 2061.76,
+      "score": 2.0,
+      "why": "Mumbled game talk, tiny facecam, no clear payoff",
+      "clip_title": "moba",
+      "day": "2026-12-13"
+    },
+    {
+      "streamer": "ohnepixel",
+      "moment": "2956458034",
+      "t": 314.44,
+      "score": 4.0,
+      "why": "Casual rant, no real payoff, calm reaction, low energy",
+      "clip_title": "dinner",
       "day": "2026-12-13"
     }
   ]
