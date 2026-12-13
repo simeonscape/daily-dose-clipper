@@ -236,7 +236,8 @@
       3864.0
     ],
     "2953417616": [
-      44.7
+      44.7,
+      966.0
     ],
     "2953110888": [
       15157.13,
@@ -2804,6 +2805,38 @@
       "summary": "Jynxzi muses in Fortnite that the pirate token is gone and 'there's a last time for everything', then reacts as he gets bounced by an item mid-run.",
       "judged_by": "Claude (viral 3.6/10 = hook 4, reaction 4, clarity 4, emotion 3, share 3, confidence 0.3)",
       "written_by": "claude"
+    },
+    {
+      "streamer": "TypicalGamer",
+      "moment": "2953417616",
+      "t": 966.0,
+      "score": 3426,
+      "viral": 0.384,
+      "source": "clips",
+      "video_id": "t6uJf9HoKgE",
+      "title": "TypicalGamer finally wins his first ever game on controller",
+      "clip_title": "CRAZYY BROO",
+      "clip_ids": [
+        "CharmingDeliciousStingrayTebowing-lYhf9KSnc5SWDK_f"
+      ],
+      "day": "2026-12-13",
+      "at": "2026-12-13T18:18:37+00:00",
+      "slot": "2026-12-13T18:00:00+00:00",
+      "quota_day": "2026-12-13",
+      "layout": "pip",
+      "hook": "I'M HIM",
+      "viral_score": 4.4,
+      "factors": {
+        "hook": 5,
+        "reaction": 5,
+        "clarity": 4,
+        "emotion": 5,
+        "share": 3
+      },
+      "fallback": true,
+      "summary": "TypicalGamer wins a Fortnite Infinite Royale #1 Victory Royale and shouts 'I'm him' as a first-ever win on controller.",
+      "judged_by": "Claude (viral 4.4/10 = hook 5, reaction 5, clarity 4, emotion 5, share 3, confidence 0.35)",
+      "written_by": "claude"
     }
   ],
   "used_clips": [
@@ -2951,7 +2984,8 @@
     "TameTalentedSpiderOSsloth-VCTUC_llWS8pZZLT",
     "TameUglyAdminSMOrc-6d8aTkAYJuwuWWOn",
     "SuaveBlazingPandaShazBotstix-fdv-kj_RW9nJLux7",
-    "ShakingOriginalWhaleTheRinger-l9yUnw4bVjs6DPgl"
+    "ShakingOriginalWhaleTheRinger-l9yUnw4bVjs6DPgl",
+    "CharmingDeliciousStingrayTebowing-lYhf9KSnc5SWDK_f"
   ],
   "rejected": [
     {
@@ -3006,6 +3040,24 @@
       "score": 5.0,
       "why": "Shocked reaction is real, but game context and mumbling limit it.",
       "clip_title": "Okayy Jynxzi",
+      "day": "2026-12-13"
+    },
+    {
+      "streamer": "TypicalGamer",
+      "moment": "2953417616",
+      "t": 250.0,
+      "score": 4.0,
+      "why": "Calm explanation, no big reaction, mild self-deprecating joke at end",
+      "clip_title": "\ud83d\udd34 I BROKE MY WRIST... playing on controller! \ud83d\udd34 !piratetoken",
+      "day": "2026-12-13"
+    },
+    {
+      "streamer": "TypicalGamer",
+      "moment": "2957050556",
+      "t": 1564.23,
+      "score": 1.4,
+      "why": "Mumbled gameplay talk, tiny facecam, no payoff or reaction.",
+      "clip_title": "what",
       "day": "2026-12-13"
     }
   ]
