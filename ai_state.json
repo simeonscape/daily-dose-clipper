@@ -17,7 +17,8 @@
   "2026-12-10": 16,
   "2026-12-11": 16,
   "2026-12-12": 15,
-  "2026-12-13": 12
+  "2026-12-13": 12,
+  "2026-12-14": 3
  },
  "cache": {
   "7e3d454baa45af0e073e": {
@@ -610,6 +611,78 @@
     "first_comment": "Could you remember a whole house layout after seeing it once?",
     "layout": "split"
    }
+  },
+  "9daee8474ef575f0f615": {
+   "day": "2026-12-14",
+   "task": "edit",
+   "result": {
+    "start": 25,
+    "end": 58,
+    "peak": 49,
+    "what_happened": "Kai Cenat, in a costume, interrupts the Avengers cast interview, jokes about not wanting to be rude, then plays with a mask and asks the actors a question as they react.",
+    "confidence": 0.5,
+    "factors": {
+     "hook": 5,
+     "reaction": 6,
+     "clarity": 6,
+     "emotion": 5,
+     "share": 5
+    },
+    "why_score": "Fun celebrity setting but muddled, mumbled dialogue and no clear punchline",
+    "title": "Kai Cenat crashes the Avengers cast interview in costume",
+    "hook": "KAI WON'T STOP INTERRUPTING THE AVENGERS",
+    "about": "Kai Cenat tries to get the Avengers cast's attention during a press interview, joking in a mask.",
+    "first_comment": "Which Avenger had the best reaction to Kai?",
+    "layout": "cam"
+   }
+  },
+  "db1868fdc4d0cf40dbef": {
+   "day": "2026-12-14",
+   "task": "edit",
+   "result": {
+    "start": 0,
+    "end": 30,
+    "peak": 28,
+    "what_happened": "Kai in Mandalorian armor shows Anthony Mackie printed memes of himself, Mackie stands up laughing and jokes about the cheekbones being his grandma's bone structure while the cast laughs.",
+    "confidence": 0.55,
+    "factors": {
+     "hook": 5,
+     "reaction": 6,
+     "clarity": 6,
+     "emotion": 6,
+     "share": 6
+    },
+    "why_score": "Funny celebrity meme banter, but no loud peak or chat spike",
+    "title": "Anthony Mackie sees his own memes in front of Kai Cenat",
+    "hook": "LOOK HOW MUCH STUFF WE HAVE OF YOU",
+    "about": "Kai shows Anthony Mackie printed memes of himself and Mackie jokes about the bone structure.",
+    "first_comment": "Which Anthony Mackie meme is the best one?",
+    "layout": "cam"
+   }
+  },
+  "1595f338cff9bd3cf10c": {
+   "day": "2026-12-14",
+   "task": "edit",
+   "result": {
+    "start": 0,
+    "end": 28,
+    "peak": 4,
+    "what_happened": "Kai watches the Iron Man Jericho missile demo scene on stream with a tiny facecam, with only a single line of movie dialogue and no real reaction from him.",
+    "confidence": 0.2,
+    "factors": {
+     "hook": 3,
+     "reaction": 2,
+     "clarity": 4,
+     "emotion": 2,
+     "share": 2
+    },
+    "why_score": "Copyrighted movie scene, tiny face-cam, no reaction, no chat",
+    "title": "Kai Cenat watches the Iron Man missile demo",
+    "hook": "THE BAD GUYS WON'T COME OUT",
+    "about": "Kai watches the Iron Man Jericho missile demo scene with almost no visible reaction.",
+    "first_comment": "Is Iron Man the best Marvel movie ever?",
+    "layout": "pip"
+   }
   }
  },
  "templates": {
@@ -732,5 +805,5 @@
   "text": "- Second 1 has sound or action: a scream, shocked line, or visible chaos. Cut all greetings and warm-up; start on the line or just before it.\n- Target 20-40 s, ideally 24-30 s. Never go over 45 s: 45-60 s Shorts average 55 views.\n- One clear payoff with the streamer's face visible reacting. Prefer full-cam or split layouts with the face large; avoid tiny face-cam pip or gameplay-only.\n- Real-life surprises win: a fail, someone barging in, a big announcement, a hotel/door incident, a meltdown, a prank.\n- A stranger must get it with zero context. Skip inside jokes, chat drama, skin/case/trading talk, and game-knowledge moments.\n- Quotable, bold lines and big emotion (rage, shock, crying laughing) score high. Mumbled or vague moments like 'Wwww', 'best output' or 'double dih' score low.\n- Prefer Jynxzi and Kai Cenat moments; for TypicalGamer, ohnepixel and CaseOh require a clearly stronger moment than usual.\n- End 2-3 s after the reaction peaks. No trailing silence or chat reading.\n- Loud chat alone is a 4. Sexual, hateful, violent-for-shock or copyrighted-music moments score low.\n- Prefer clips whose payoff is understandable from the title alone, e.g. 'Kid tries to get in Jynxzi's hotel room'.",
   "learned": "Short (under 30 s), context-free clips with a big face reaction from Jynxzi or Kai Cenat get many times more views than long or niche clips, and 45-60 s clips and TypicalGamer clips almost always flo…"
  },
- "auth_ok": "2026-12-13T22:29:23+00:00"
+ "auth_ok": "2026-12-14T02:00:13+00:00"
 }
