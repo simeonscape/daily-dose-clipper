@@ -18,7 +18,7 @@
   "2026-12-11": 16,
   "2026-12-12": 15,
   "2026-12-13": 12,
-  "2026-12-14": 9
+  "2026-12-14": 12
  },
  "cache": {
   "7e3d454baa45af0e073e": {
@@ -827,6 +827,97 @@
     "first_comment": "Could you win a game using a controller after years on keyboard?",
     "layout": "pip"
    }
+  },
+  "5292e678425373388c2d": {
+   "day": "2026-12-14",
+   "task": "edit",
+   "result": {
+    "start": 0,
+    "end": 30,
+    "peak": 47,
+    "what_happened": "ohnepixel watches a NAVI edit of aleksib on his timeline with a calm, quiet reaction and ends by asking to do the meme again.",
+    "confidence": 0.2,
+    "factors": {
+     "hook": 3,
+     "reaction": 3,
+     "clarity": 3,
+     "emotion": 3,
+     "share": 2
+    },
+    "why_score": "Quiet watching of esports edit, no big reaction, needs game context",
+    "title": "ohnepixel wakes up to this NAVI aleksib edit",
+    "hook": "WHAT I WOKE UP TO",
+    "about": "ohnepixel watches a NAVI aleksib edit that was on his timeline and reacts quietly.",
+    "first_comment": "Is this NAVI edit actually hype or overrated?",
+    "key_words": [
+     "woke",
+     "timeline"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "split"
+   }
+  },
+  "a84445ae6888fa275147": {
+   "day": "2026-12-14",
+   "task": "edit",
+   "result": {
+    "start": 0,
+    "end": 7,
+    "peak": 3,
+    "what_happened": "ohnepixel watches a CS2 quarterfinal round with his hand on his chin and murmurs 'Oh' as the action plays out, with no clear payoff.",
+    "confidence": 0.2,
+    "factors": {
+     "hook": 3,
+     "reaction": 3,
+     "clarity": 2,
+     "emotion": 3,
+     "share": 2
+    },
+    "why_score": "Game-only esports moment, mumbled 'Oh', needs CS knowledge, tiny facecam",
+    "title": "ohnepixel watches a tense CS quarterfinal round unfold",
+    "hook": "HE CAN'T LOOK AWAY",
+    "about": "ohnepixel reacts quietly to a tense CS2 quarterfinal round.",
+    "first_comment": "Who were you rooting for in this round?",
+    "key_words": [
+     "Oh"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "pip"
+   }
+  },
+  "59bcd1c4b6332a662748": {
+   "day": "2026-12-14",
+   "task": "edit",
+   "result": {
+    "start": 0,
+    "end": 24,
+    "peak": 14,
+    "what_happened": "ohnepixel rambles about wanting rarer drops or something exciting to open in CS after a dull stretch, with no real payoff.",
+    "confidence": 0.3,
+    "factors": {
+     "hook": 3,
+     "reaction": 3,
+     "clarity": 3,
+     "emotion": 2,
+     "share": 2
+    },
+    "why_score": "Calm rambling about drops and skins, no payoff, inside-game talk",
+    "title": "ohnepixel begs for just one good drop in CS",
+    "hook": "HE JUST WANTS SOMETHING",
+    "about": "ohnepixel complains he wants something exciting to happen in CS after a long dry stretch.",
+    "first_comment": "What's the one thing you keep hoping for in your games?",
+    "key_words": [
+     "I just want something"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "split"
+   }
   }
  },
  "templates": {
@@ -949,5 +1040,5 @@
   "text": "- Second 1 has sound or action: a scream, shocked line, or visible chaos. Cut all greetings and warm-up; start on the line or just before it.\n- Target 20-40 s, ideally 24-30 s. Never go over 45 s: 45-60 s Shorts average 55 views.\n- One clear payoff with the streamer's face visible reacting. Prefer full-cam or split layouts with the face large; avoid tiny face-cam pip or gameplay-only.\n- Real-life surprises win: a fail, someone barging in, a big announcement, a hotel/door incident, a meltdown, a prank.\n- A stranger must get it with zero context. Skip inside jokes, chat drama, skin/case/trading talk, and game-knowledge moments.\n- Quotable, bold lines and big emotion (rage, shock, crying laughing) score high. Mumbled or vague moments like 'Wwww', 'best output' or 'double dih' score low.\n- Prefer Jynxzi and Kai Cenat moments; for TypicalGamer, ohnepixel and CaseOh require a clearly stronger moment than usual.\n- End 2-3 s after the reaction peaks. No trailing silence or chat reading.\n- Loud chat alone is a 4. Sexual, hateful, violent-for-shock or copyrighted-music moments score low.\n- Prefer clips whose payoff is understandable from the title alone, e.g. 'Kid tries to get in Jynxzi's hotel room'.",
   "learned": "Short (under 30 s), context-free clips with a big face reaction from Jynxzi or Kai Cenat get many times more views than long or niche clips, and 45-60 s clips and TypicalGamer clips almost always flo…"
  },
- "auth_ok": "2026-12-14T18:33:59+00:00"
+ "auth_ok": "2026-12-14T20:37:20+00:00"
 }

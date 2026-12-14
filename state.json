@@ -283,7 +283,8 @@
       10552.0
     ],
     "2957503924": [
-      13801.0
+      13801.0,
+      774.44
     ],
     "2952581724": [
       2515.37
@@ -3010,6 +3011,39 @@
       "summary": "TypicalGamer notices a viewer gifted 100 subs, thanks them excitedly, then realizes chat already mentioned it and asks everyone to spam W.",
       "judged_by": "Claude (viral 3.2/10 = hook 3, reaction 4, clarity 4, emotion 3, share 2, confidence 0.2)",
       "written_by": "claude"
+    },
+    {
+      "streamer": "ohnepixel",
+      "moment": "2957503924",
+      "t": 774.44,
+      "score": 786,
+      "viral": 0.3338,
+      "source": "clips",
+      "video_id": "YBISNt6ZVC8",
+      "title": "ohnepixel wakes up to this NAVI aleksib edit",
+      "clip_title": "navi aleksib edit",
+      "clip_ids": [
+        "ZanyVictoriousEchidnaGivePLZ-evKulR1qBTklbMtV"
+      ],
+      "day": "2026-12-14",
+      "at": "2026-12-14T20:40:27+00:00",
+      "slot": "2026-12-14T20:00:00+00:00",
+      "quota_day": "2026-12-14",
+      "layout": "split",
+      "hook": "WHAT I WOKE UP TO",
+      "viral_score": 2.8,
+      "factors": {
+        "hook": 3,
+        "reaction": 3,
+        "clarity": 3,
+        "emotion": 3,
+        "share": 2
+      },
+      "fallback": true,
+      "summary": "ohnepixel watches a NAVI edit of aleksib on his timeline with a calm, quiet reaction and ends by asking to do the meme again.",
+      "judged_by": "Claude (viral 2.8/10 = hook 3, reaction 3, clarity 3, emotion 3, share 2, confidence 0.2)",
+      "written_by": "claude",
+      "liked": true
     }
   ],
   "used_clips": [
@@ -3163,7 +3197,8 @@
     "TemperedSullenDiamondPartyTime-VfTWGAU1di7fEfrF",
     "BashfulSneakyCrowBrainSlug-UaE0-lsuwRXEa0vH",
     "ObservantBumblingWolverineSwiftRage-onobuhLo8TegA3SG",
-    "PrettiestCulturedStrawberryBCouch-RaEeX9VNv-djvQUp"
+    "PrettiestCulturedStrawberryBCouch-RaEeX9VNv-djvQUp",
+    "ZanyVictoriousEchidnaGivePLZ-evKulR1qBTklbMtV"
   ],
   "rejected": [
     {
@@ -3326,6 +3361,24 @@
       "score": 3.6,
       "why": "Low-energy, tiny facecam, game-knowledge context, payoff is a quiet kill.",
       "clip_title": "CRAZY FIRST KILL WITH CONTROLER",
+      "day": "2026-12-14"
+    },
+    {
+      "streamer": "ohnepixel",
+      "moment": "2955484406",
+      "t": 19649.25,
+      "score": 2.6,
+      "why": "Game-only esports moment, mumbled 'Oh', needs CS knowledge, tiny facecam",
+      "clip_title": "donk \"b1yat\"",
+      "day": "2026-12-14"
+    },
+    {
+      "streamer": "ohnepixel",
+      "moment": "2957503924",
+      "t": 617.0,
+      "score": 2.6,
+      "why": "Calm rambling about drops and skins, no payoff, inside-game talk",
+      "clip_title": "\ud83d\udd34NAVI VS FURIA (GRAND FINAL) PGL MAJOR SINGAPORE 2026\ud83d\udd34",
       "day": "2026-12-14"
     }
   ]
