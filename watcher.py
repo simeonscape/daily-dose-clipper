@@ -19,7 +19,9 @@ What it does, all the time:
     (streamer, which VOD, the second it happened), which cuts the moment
     from the stream's live VOD, edits it and posts it.
   - One Short per streamer per day: a streamer who already has one (live or
-    scheduled) is checked off and gets no more signals that day.
+    scheduled) is checked off and gets no more signals that day, unless
+    `live.fast_lane` is on: then strong moments still go out within the hour
+    (Claude must rate them `live.fast_min_score`+, up to `live.fast_max_per_day`).
   - Every minute (while someone is live) it logs each stream's chat speed
     now, normal and peak per 1,000 viewers, so the threshold can be tuned
     from real numbers. These log lines are only a summary: chat is checked
@@ -41,7 +43,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "engine"))
 import live, twitch  # noqa: E402
 import state as st  # noqa: E402
-from slots import done_today, enabled_streamers, local_day  # noqa: E402
+from slots import done_today, enabled_streamers, fast_today, local_day  # noqa: E402
 
 DEFAULTS = {"enabled": True, "chat_per_1000": 100, "min_chat_z": 3.0, "rate_window_s": 20,
             "min_reaction_share": 0.3, "min_reactions": 8, "skip_start_min": 5,
@@ -111,6 +113,13 @@ def fresh_state():
         except Exception as e:
             print(f"(couldn't read state from GitHub: {e})")
     return st.load()
+
+
+def fast_ok(lcfg, state, cfg):
+    """live.fast_lane: keep signaling streamers who already have a Short today
+    (Clip now posts the moment only if Claude rates it live.fast_min_score+),
+    until today's live.fast_max_per_day extra Shorts are used."""
+    return bool(lcfg.get("fast_lane")) and fast_today(state, cfg) < int(lcfg.get("fast_max_per_day", 2))
 
 
 def signal(s, stream, vod, t, rate, z, viewers, dry_run):
@@ -276,7 +285,7 @@ def main():
                     print(f"[{name}] chat at {hit['rate']:.0f}/min per 1,000 (the previous run handles it)")
                     continue
                 last = signaled.get(name)
-                if name in done:
+                if name in done and not fast_ok(lcfg, state, cfg):
                     print(f"[{name}] chat at {hit['rate']:.0f}/min per 1,000, but {name} already has a Short today")
                     continue
                 if last and last[0] == day and now - last[1] < 60 * lcfg["retry_after_min"]:

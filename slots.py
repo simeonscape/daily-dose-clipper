@@ -54,6 +54,20 @@ def done_today(state, cfg, when=None):
     return out
 
 
+def fast_today(state, cfg, when=None):
+    """Extra live Shorts posted today (live.fast_lane) for streamers who
+    already had one: capped by live.fast_max_per_day."""
+    today = local_day(cfg, when)
+    n = 0
+    for p in state["posted"]:
+        if p.get("video_id") and p.get("fast") and not p.get("deleted") and p.get("at"):
+            try:
+                n += local_day(cfg, datetime.fromisoformat(p["at"])) == today
+            except ValueError:
+                pass
+    return n
+
+
 def enabled_streamers(cfg):
     return [s for s in cfg["streamers"] if s.get("platform", "twitch") == "twitch" and s.get("enabled", True)]
 

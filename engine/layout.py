@@ -269,3 +269,45 @@ def crop_box(res, aspect, face_y=0.42):
     bx, by, bw, bh = (int(round(v)) for v in box)
     bw -= bw % 2; bh -= bh % 2
     return bx, by, bw, bh
+
+
+def find_guest(video, res, n=16):
+    """The other person in a two-person moment (a call, collab, raid, a guest in
+    the room): a face that stays in about the same place for most of the clip,
+    outside the streamer's own camera. Returns (x, y, w, h) in source pixels, or None."""
+    if res.get("mode") == "game" or not (res.get("cam") or res.get("face")):
+        return None
+    frames = _frames(video, n)
+    H, W = frames[0].shape[:2]
+    host = res.get("face")
+    cam = res.get("cam") if res.get("mode") == "split" else None
+    per_frame = []
+    for faces in _faces(frames, (W, H)):
+        keep = []
+        for f in faces:
+            cx, cy = f[0] + f[2] / 2, f[1] + f[3] / 2
+            if cam and cam[0] <= cx <= cam[0] + cam[2] and cam[1] <= cy <= cam[1] + cam[3]:
+                continue        # the streamer's own camera
+            if host and abs(cx - (host[0] + host[2] / 2)) < 0.8 * host[2] and \
+                    abs(cy - (host[1] + host[3] / 2)) < 0.8 * host[2]:
+                continue        # the streamer's own face
+            if f[2] >= 0.025 * W:
+                keep.append(f)
+        per_frame.append(keep)
+    return _stable_face(per_frame)
+
+
+def face_crop(size, face, aspect, scale=4.0, face_y=0.42):
+    """A crop around a face with the given width/height ratio, about `scale`
+    face-widths wide, the face a bit above the middle, kept on screen."""
+    W, H = size
+    fx, fy, fw, fh = face
+    w = min(W, max(fw * scale, 160.0))
+    h = w / aspect
+    if h > H:
+        h, w = H, H * aspect
+    x = min(max(0.0, fx + fw / 2 - w / 2), W - w)
+    y = min(max(0.0, fy + fh / 2 - h * face_y), H - h)
+    bx, by, bw, bh = (int(round(v)) for v in (x, y, w, h))
+    bw -= bw % 2; bh -= bh % 2
+    return bx, by, bw, bh
