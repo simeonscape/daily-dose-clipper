@@ -294,6 +294,9 @@
     ],
     "2957013566": [
       721.0
+    ],
+    "2958269581": [
+      12996.06
     ]
   },
   "posted": [
@@ -3044,6 +3047,39 @@
       "judged_by": "Claude (viral 2.8/10 = hook 3, reaction 3, clarity 3, emotion 3, share 2, confidence 0.2)",
       "written_by": "claude",
       "liked": true
+    },
+    {
+      "streamer": "CaseOh",
+      "moment": "2958269581",
+      "t": 12996.06,
+      "score": 5190,
+      "viral": 0.4238,
+      "source": "clips",
+      "video_id": "Nj-S1fICRfk",
+      "title": "CaseOh swears nothing can catch him, then it does",
+      "clip_title": "The Timing Is Crazy\ud83d\ude2d\ud83d\ude2d",
+      "clip_ids": [
+        "FamousTemperedShrewDatBoi-skjSmo7xrjtaGnXl"
+      ],
+      "day": "2026-12-14",
+      "at": "2026-12-14T22:21:37+00:00",
+      "slot": "2026-12-14T22:00:00+00:00",
+      "quota_day": "2026-12-14",
+      "layout": "split",
+      "hook": "HE SAID IT CAN'T CATCH HIM",
+      "viral_score": 6.0,
+      "factors": {
+        "hook": 6,
+        "reaction": 6,
+        "clarity": 7,
+        "emotion": 6,
+        "share": 5
+      },
+      "fallback": false,
+      "summary": "CaseOh says there's no way the monster can catch him, then gets hit by a sudden jumpscare and reacts with 'that got me for real' and 'Bruh, chill, man'.",
+      "judged_by": "Claude (viral 6.0/10 = hook 6, reaction 6, clarity 7, emotion 6, share 5, confidence 0.6)",
+      "written_by": "claude",
+      "liked": true
     }
   ],
   "used_clips": [
@@ -3198,7 +3234,8 @@
     "BashfulSneakyCrowBrainSlug-UaE0-lsuwRXEa0vH",
     "ObservantBumblingWolverineSwiftRage-onobuhLo8TegA3SG",
     "PrettiestCulturedStrawberryBCouch-RaEeX9VNv-djvQUp",
-    "ZanyVictoriousEchidnaGivePLZ-evKulR1qBTklbMtV"
+    "ZanyVictoriousEchidnaGivePLZ-evKulR1qBTklbMtV",
+    "FamousTemperedShrewDatBoi-skjSmo7xrjtaGnXl"
   ],
   "rejected": [
     {
@@ -3379,6 +3416,15 @@
       "score": 2.6,
       "why": "Calm rambling about drops and skins, no payoff, inside-game talk",
       "clip_title": "\ud83d\udd34NAVI VS FURIA (GRAND FINAL) PGL MAJOR SINGAPORE 2026\ud83d\udd34",
+      "day": "2026-12-14"
+    },
+    {
+      "streamer": "CaseOh",
+      "moment": "2958269581",
+      "t": 10491.57,
+      "score": 3.8,
+      "why": "Mumbled joke, tiny facecam, gameplay-heavy, weak payoff for strangers.",
+      "clip_title": "LMAOOO AYOO\ud83d\ude02\ud83d\ude02\ud83e\udd23\ud83e\udd23",
       "day": "2026-12-14"
     }
   ]
