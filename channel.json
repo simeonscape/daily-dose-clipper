@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-14T17:33:07+00:00",
+  "updated": "2026-12-14T19:20:31+00:00",
   "timezone": "America/New_York",
   "today": "2026-12-14",
   "post_times": [
-    "12:00",
-    "14:00",
+    "15:00",
+    "16:00",
     "17:00",
-    "19:00",
-    "21:00"
+    "18:00",
+    "19:00"
   ],
   "channel": {
     "id": "UCi-m2DxOpVMscZFNbVjfibg",
@@ -15,13 +15,27 @@
     "handle": "@daiiydoseofstreamers",
     "thumbnail": "https://yt3.ggpht.com/Uu6O8X3IEwHtJjxxFUBu73TnciuhwBZyfExiINoKdZ390SkOebQybjR8oGgx3DWCYJLi56u-_2w=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/channel/UCi-m2DxOpVMscZFNbVjfibg",
-    "subscribers": 21,
+    "subscribers": 22,
     "subscribers_hidden": false,
-    "views": 76654,
+    "views": 77545,
     "views_youtube_total": 76224,
-    "videos": 126
+    "videos": 127
   },
   "today_videos": [
+    {
+      "id": "_e4HlqIokTU",
+      "title": "TypicalGamer realizes he missed a huge 100 gifted subs",
+      "published": "2026-12-14T19:00:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/_e4HlqIokTU/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/_e4HlqIokTU",
+      "privacy": "public",
+      "duration": "PT26S",
+      "views": 39,
+      "likes": 1,
+      "comments": 1,
+      "streamer": "TypicalGamer",
+      "day": "2026-12-14"
+    },
     {
       "id": "tBdWbw3FRNg",
       "title": "Jynxzi can't believe how this chess game just ended",
@@ -30,8 +44,8 @@
       "url": "https://youtube.com/shorts/tBdWbw3FRNg",
       "privacy": "public",
       "duration": "PT27S",
-      "views": 45,
-      "likes": 0,
+      "views": 799,
+      "likes": 16,
       "comments": 1,
       "streamer": "Jynxzi",
       "day": "2026-12-14"
@@ -39,6 +53,20 @@
   ],
   "recent": [
     {
+      "id": "_e4HlqIokTU",
+      "title": "TypicalGamer realizes he missed a huge 100 gifted subs",
+      "published": "2026-12-14T19:00:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/_e4HlqIokTU/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/_e4HlqIokTU",
+      "privacy": "public",
+      "duration": "PT26S",
+      "views": 39,
+      "likes": 1,
+      "comments": 1,
+      "streamer": "TypicalGamer",
+      "day": "2026-12-14"
+    },
+    {
       "id": "tBdWbw3FRNg",
       "title": "Jynxzi can't believe how this chess game just ended",
       "published": "2026-12-14T17:00:26Z",
@@ -46,8 +74,8 @@
       "url": "https://youtube.com/shorts/tBdWbw3FRNg",
       "privacy": "public",
       "duration": "PT27S",
-      "views": 45,
-      "likes": 0,
+      "views": 799,
+      "likes": 16,
       "comments": 1,
       "streamer": "Jynxzi",
       "day": "2026-12-14"
@@ -60,8 +88,8 @@
       "url": "https://youtube.com/shorts/JcKHnn7LsiQ",
       "privacy": "public",
       "duration": "PT33S",
-      "views": 663,
-      "likes": 9,
+      "views": 702,
+      "likes": 12,
       "comments": 1,
       "streamer": "Kai Cenat",
       "day": "2026-12-13"
@@ -74,8 +102,8 @@
       "url": "https://youtube.com/shorts/HZSnthMTfT4",
       "privacy": "public",
       "duration": "PT20S",
-      "views": 1042,
-      "likes": 15,
+      "views": 1063,
+      "likes": 16,
       "comments": 1,
       "streamer": "CaseOh",
       "day": "2026-12-13"
@@ -102,8 +130,8 @@
       "url": "https://youtube.com/shorts/t6uJf9HoKgE",
       "privacy": "public",
       "duration": "PT20S",
-      "views": 1144,
-      "likes": 9,
+      "views": 1152,
+      "likes": 10,
       "comments": 1,
       "streamer": "TypicalGamer",
       "day": "2026-12-13"
@@ -117,7 +145,7 @@
       "privacy": "public",
       "duration": "PT28S",
       "views": 984,
-      "likes": 4,
+      "likes": 5,
       "comments": 1,
       "streamer": "Jynxzi",
       "day": "2026-12-13"
@@ -131,7 +159,7 @@
       "privacy": "public",
       "duration": "PT27S",
       "views": 711,
-      "likes": 9,
+      "likes": 10,
       "comments": 1,
       "streamer": "Kai Cenat",
       "day": "2026-12-12"
@@ -172,8 +200,8 @@
       "url": "https://youtube.com/shorts/R5fCDbNxA1I",
       "privacy": "public",
       "duration": "PT36S",
-      "views": 1845,
-      "likes": 24,
+      "views": 1857,
+      "likes": 26,
       "comments": 2,
       "streamer": "TypicalGamer",
       "day": "2026-12-12"
@@ -186,7 +214,7 @@
       "url": "https://youtube.com/shorts/2hLk9NVJK6w",
       "privacy": "public",
       "duration": "PT30S",
-      "views": 1063,
+      "views": 1065,
       "likes": 12,
       "comments": 1,
       "streamer": "Kai Cenat",
@@ -302,20 +330,6 @@
       "likes": 6,
       "comments": 1,
       "streamer": "TypicalGamer",
-      "day": "2026-12-10"
-    },
-    {
-      "id": "4sjoZRs0s1I",
-      "title": "🔴BREAKING KRILLION WORLD RECORD🔴 (ohnepixel)",
-      "published": "2026-12-10T17:00:24Z",
-      "thumbnail": "https://i.ytimg.com/vi/4sjoZRs0s1I/mqdefault.jpg",
-      "url": "https://youtube.com/shorts/4sjoZRs0s1I",
-      "privacy": "public",
-      "duration": "PT30S",
-      "views": 2080,
-      "likes": 12,
-      "comments": 1,
-      "streamer": "ohnepixel",
       "day": "2026-12-10"
     }
   ]
