@@ -18,7 +18,7 @@
   "2026-12-11": 16,
   "2026-12-12": 15,
   "2026-12-13": 12,
-  "2026-12-14": 3
+  "2026-12-14": 6
  },
  "cache": {
   "7e3d454baa45af0e073e": {
@@ -683,6 +683,78 @@
     "first_comment": "Is Iron Man the best Marvel movie ever?",
     "layout": "pip"
    }
+  },
+  "b67aab048cceb5413922": {
+   "day": "2026-12-14",
+   "task": "edit",
+   "result": {
+    "start": 39,
+    "end": 68,
+    "peak": 62,
+    "what_happened": "Jynxzi plays chess against a fast-moving opponent who pre-moves everything, and he admits he has maybe a 10% chance to win while puzzling over a hanging knight and being outpaced.",
+    "confidence": 0.3,
+    "factors": {
+     "hook": 4,
+     "reaction": 4,
+     "clarity": 4,
+     "emotion": 4,
+     "share": 3
+    },
+    "why_score": "Chess game with calm talk, small face, no big payoff",
+    "title": "Jynxzi realizes he's getting outplayed in chess",
+    "hook": "HE KNEW HE WAS IN TROUBLE",
+    "about": "Jynxzi struggles in a chess match against an opponent who pre-moves every turn.",
+    "first_comment": "Could you beat someone who pre-moves every move?",
+    "layout": "split"
+   }
+  },
+  "9cb7e3815455b4ef96cd": {
+   "day": "2026-12-14",
+   "task": "edit",
+   "result": {
+    "start": 21,
+    "end": 47,
+    "peak": 36,
+    "what_happened": "Jynxzi plays a krillion trivia game, gets the state question, mocks North Dakota as too niche, asks if anyone has ever met someone from there, then gets the one-in-a-krillion North Dakota answer and reacts with shock.",
+    "confidence": 0.45,
+    "factors": {
+     "hook": 5,
+     "reaction": 6,
+     "clarity": 6,
+     "emotion": 5,
+     "share": 4
+    },
+    "why_score": "Clear trivia bit with funny North Dakota roast, modest reaction",
+    "title": "Jynxzi roasts North Dakota then types it in anyway",
+    "hook": "WHO HAS MET SOMEONE FROM NORTH DAKOTA",
+    "about": "Jynxzi jokes that nobody has met a person from North Dakota, then uses it as his answer in the krillion game.",
+    "first_comment": "Have you ever met someone from North Dakota?",
+    "layout": "split"
+   }
+  },
+  "11f23467eb62d2d6f250": {
+   "day": "2026-12-14",
+   "task": "edit",
+   "result": {
+    "start": 33,
+    "end": 60,
+    "peak": 46,
+    "what_happened": "Jynxzi's chess opponent hangs his queen in a won position, the game ends in a draw, and Jynxzi explodes in screaming disbelief while the others crack up.",
+    "confidence": 0.55,
+    "factors": {
+     "hook": 6,
+     "reaction": 7,
+     "clarity": 5,
+     "emotion": 7,
+     "share": 5
+    },
+    "why_score": "Big meltdown, but chess context and the draw are unclear.",
+    "title": "Jynxzi can't believe how this chess game just ended",
+    "hook": "HE HAD IT WON",
+    "about": "Jynxzi loses it as a winning chess position ends in a draw.",
+    "first_comment": "Would you have taken the draw or kept pushing for the win?",
+    "layout": "split"
+   }
   }
  },
  "templates": {
@@ -805,5 +877,5 @@
   "text": "- Second 1 has sound or action: a scream, shocked line, or visible chaos. Cut all greetings and warm-up; start on the line or just before it.\n- Target 20-40 s, ideally 24-30 s. Never go over 45 s: 45-60 s Shorts average 55 views.\n- One clear payoff with the streamer's face visible reacting. Prefer full-cam or split layouts with the face large; avoid tiny face-cam pip or gameplay-only.\n- Real-life surprises win: a fail, someone barging in, a big announcement, a hotel/door incident, a meltdown, a prank.\n- A stranger must get it with zero context. Skip inside jokes, chat drama, skin/case/trading talk, and game-knowledge moments.\n- Quotable, bold lines and big emotion (rage, shock, crying laughing) score high. Mumbled or vague moments like 'Wwww', 'best output' or 'double dih' score low.\n- Prefer Jynxzi and Kai Cenat moments; for TypicalGamer, ohnepixel and CaseOh require a clearly stronger moment than usual.\n- End 2-3 s after the reaction peaks. No trailing silence or chat reading.\n- Loud chat alone is a 4. Sexual, hateful, violent-for-shock or copyrighted-music moments score low.\n- Prefer clips whose payoff is understandable from the title alone, e.g. 'Kid tries to get in Jynxzi's hotel room'.",
   "learned": "Short (under 30 s), context-free clips with a big face reaction from Jynxzi or Kai Cenat get many times more views than long or niche clips, and 45-60 s clips and TypicalGamer clips almost always flo…"
  },
- "auth_ok": "2026-12-14T02:00:13+00:00"
+ "auth_ok": "2026-12-14T16:52:05+00:00"
 }

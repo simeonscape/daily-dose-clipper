@@ -287,6 +287,9 @@
     ],
     "2952581724": [
       2515.37
+    ],
+    "2957922346": [
+      4577.35
     ]
   },
   "posted": [
@@ -2940,6 +2943,38 @@
       "summary": "Kai Cenat, in a costume, interrupts the Avengers cast interview, jokes about not wanting to be rude, then plays with a mask and asks the actors a question as they react.",
       "judged_by": "Claude (viral 5.4/10 = hook 5, reaction 6, clarity 6, emotion 5, share 5, confidence 0.5)",
       "written_by": "claude"
+    },
+    {
+      "streamer": "Jynxzi",
+      "moment": "2957922346",
+      "t": 4577.35,
+      "score": 670,
+      "viral": 0.3151,
+      "source": "clips",
+      "video_id": "tBdWbw3FRNg",
+      "title": "Jynxzi can't believe how this chess game just ended",
+      "clip_title": "win",
+      "clip_ids": [
+        "ObservantBumblingWolverineSwiftRage-onobuhLo8TegA3SG"
+      ],
+      "day": "2026-12-14",
+      "at": "2026-12-14T17:00:02+00:00",
+      "slot": "2026-12-14T17:00:00+00:00",
+      "quota_day": "2026-12-14",
+      "layout": "split",
+      "hook": "HE HAD IT WON",
+      "viral_score": 6.0,
+      "factors": {
+        "hook": 6,
+        "reaction": 7,
+        "clarity": 5,
+        "emotion": 7,
+        "share": 5
+      },
+      "fallback": false,
+      "summary": "Jynxzi's chess opponent hangs his queen in a won position, the game ends in a draw, and Jynxzi explodes in screaming disbelief while the others crack up.",
+      "judged_by": "Claude (viral 6.0/10 = hook 6, reaction 7, clarity 5, emotion 7, share 5, confidence 0.55)",
+      "written_by": "claude"
     }
   ],
   "used_clips": [
@@ -3091,7 +3126,8 @@
     "CharmingDeliciousStingrayTebowing-lYhf9KSnc5SWDK_f",
     "HilariousCrunchySrirachaShazBotstix-D2woxq8n5Ss1V1Oh",
     "TemperedSullenDiamondPartyTime-VfTWGAU1di7fEfrF",
-    "BashfulSneakyCrowBrainSlug-UaE0-lsuwRXEa0vH"
+    "BashfulSneakyCrowBrainSlug-UaE0-lsuwRXEa0vH",
+    "ObservantBumblingWolverineSwiftRage-onobuhLo8TegA3SG"
   ],
   "rejected": [
     {
@@ -3218,6 +3254,24 @@
       "score": 2.6,
       "why": "Copyrighted movie scene, tiny face-cam, no reaction, no chat",
       "clip_title": "Auraaaaa\ud83d\udd25",
+      "day": "2026-12-14"
+    },
+    {
+      "streamer": "Jynxzi",
+      "moment": "2953110888",
+      "t": 3518.0,
+      "score": 5.2,
+      "why": "Clear trivia bit with funny North Dakota roast, modest reaction",
+      "clip_title": "jynxi krillion",
+      "day": "2026-12-14"
+    },
+    {
+      "streamer": "Jynxzi",
+      "moment": "2957922346",
+      "t": 7227.59,
+      "score": 3.8,
+      "why": "Chess game with calm talk, small face, no big payoff",
+      "clip_title": "adhd.2",
       "day": "2026-12-14"
     }
   ]
