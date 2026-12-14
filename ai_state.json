@@ -18,7 +18,7 @@
   "2026-12-11": 16,
   "2026-12-12": 15,
   "2026-12-13": 12,
-  "2026-12-14": 6
+  "2026-12-14": 9
  },
  "cache": {
   "7e3d454baa45af0e073e": {
@@ -755,6 +755,78 @@
     "first_comment": "Would you have taken the draw or kept pushing for the win?",
     "layout": "split"
    }
+  },
+  "3cfd1bb16bf02bc48cf4": {
+   "day": "2026-12-14",
+   "task": "edit",
+   "result": {
+    "start": 3,
+    "end": 30,
+    "peak": 16,
+    "what_happened": "TypicalGamer notices a viewer gifted 100 subs, thanks them excitedly, then realizes chat already mentioned it and asks everyone to spam W.",
+    "confidence": 0.2,
+    "factors": {
+     "hook": 3,
+     "reaction": 4,
+     "clarity": 4,
+     "emotion": 3,
+     "share": 2
+    },
+    "why_score": "Sub gift thank-you, low stakes, gameplay-free lobby, tiny facecam, no real payoff",
+    "title": "TypicalGamer realizes he missed a huge 100 gifted subs",
+    "hook": "HOW DID HE MISS THAT",
+    "about": "TypicalGamer thanks a viewer for 100 gifted subs after missing it, then asks for W's.",
+    "first_comment": "Would you gift 100 subs to your favorite streamer?",
+    "layout": "split"
+   }
+  },
+  "6fd5c0ae33e1107333f2": {
+   "day": "2026-12-14",
+   "task": "edit",
+   "result": {
+    "start": 6,
+    "end": 28,
+    "peak": 18,
+    "what_happened": "TypicalGamer drives a car in Fortnite, repeatedly saying 'What's up Shazi' and 'What's up Hasan' while joking that he'll get banned, with no clear payoff.",
+    "confidence": 0.15,
+    "factors": {
+     "hook": 3,
+     "reaction": 3,
+     "clarity": 2,
+     "emotion": 3,
+     "share": 2
+    },
+    "why_score": "Inside joke, mumbled lines, tiny facecam, no clear payoff",
+    "title": "TypicalGamer keeps saying the one name that could get him banned",
+    "hook": "HE SAID IT TWICE",
+    "about": "TypicalGamer drives around joking about saying streamer names and getting banned.",
+    "first_comment": "Would you risk saying it a third time?",
+    "layout": "pip"
+   }
+  },
+  "9b0a38b588b504e69867": {
+   "day": "2026-12-14",
+   "task": "edit",
+   "result": {
+    "start": 6,
+    "end": 29,
+    "peak": 26,
+    "what_happened": "TypicalGamer, playing Fortnite on controller for the first time, jokes about a armless player, lands nervously saying it will be bad, then gets an elimination for his first controller kill.",
+    "confidence": 0.3,
+    "factors": {
+     "hook": 4,
+     "reaction": 4,
+     "clarity": 4,
+     "emotion": 3,
+     "share": 3
+    },
+    "why_score": "Low-energy, tiny facecam, game-knowledge context, payoff is a quiet kill.",
+    "title": "TypicalGamer lands his first kill ever on controller",
+    "hook": "HE'S NEVER PLAYED LIKE THIS",
+    "about": "TypicalGamer tries Fortnite on controller for the first time and gets a kill right away.",
+    "first_comment": "Could you win a game using a controller after years on keyboard?",
+    "layout": "pip"
+   }
   }
  },
  "templates": {
@@ -877,5 +949,5 @@
   "text": "- Second 1 has sound or action: a scream, shocked line, or visible chaos. Cut all greetings and warm-up; start on the line or just before it.\n- Target 20-40 s, ideally 24-30 s. Never go over 45 s: 45-60 s Shorts average 55 views.\n- One clear payoff with the streamer's face visible reacting. Prefer full-cam or split layouts with the face large; avoid tiny face-cam pip or gameplay-only.\n- Real-life surprises win: a fail, someone barging in, a big announcement, a hotel/door incident, a meltdown, a prank.\n- A stranger must get it with zero context. Skip inside jokes, chat drama, skin/case/trading talk, and game-knowledge moments.\n- Quotable, bold lines and big emotion (rage, shock, crying laughing) score high. Mumbled or vague moments like 'Wwww', 'best output' or 'double dih' score low.\n- Prefer Jynxzi and Kai Cenat moments; for TypicalGamer, ohnepixel and CaseOh require a clearly stronger moment than usual.\n- End 2-3 s after the reaction peaks. No trailing silence or chat reading.\n- Loud chat alone is a 4. Sexual, hateful, violent-for-shock or copyrighted-music moments score low.\n- Prefer clips whose payoff is understandable from the title alone, e.g. 'Kid tries to get in Jynxzi's hotel room'.",
   "learned": "Short (under 30 s), context-free clips with a big face reaction from Jynxzi or Kai Cenat get many times more views than long or niche clips, and 45-60 s clips and TypicalGamer clips almost always flo…"
  },
- "auth_ok": "2026-12-14T16:52:05+00:00"
+ "auth_ok": "2026-12-14T18:33:59+00:00"
 }

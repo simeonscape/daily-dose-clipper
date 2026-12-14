@@ -290,6 +290,9 @@
     ],
     "2957922346": [
       4577.35
+    ],
+    "2957013566": [
+      721.0
     ]
   },
   "posted": [
@@ -2975,6 +2978,38 @@
       "summary": "Jynxzi's chess opponent hangs his queen in a won position, the game ends in a draw, and Jynxzi explodes in screaming disbelief while the others crack up.",
       "judged_by": "Claude (viral 6.0/10 = hook 6, reaction 7, clarity 5, emotion 7, share 5, confidence 0.55)",
       "written_by": "claude"
+    },
+    {
+      "streamer": "TypicalGamer",
+      "moment": "2957013566",
+      "t": 721.0,
+      "score": 443,
+      "viral": 0.4411,
+      "source": "clips",
+      "video_id": "_e4HlqIokTU",
+      "title": "TypicalGamer realizes he missed a huge 100 gifted subs",
+      "clip_title": "w in the chat",
+      "clip_ids": [
+        "PrettiestCulturedStrawberryBCouch-RaEeX9VNv-djvQUp"
+      ],
+      "day": "2026-12-14",
+      "at": "2026-12-14T19:00:02+00:00",
+      "slot": "2026-12-14T19:00:00+00:00",
+      "quota_day": "2026-12-14",
+      "layout": "split",
+      "hook": "HOW DID HE MISS THAT",
+      "viral_score": 3.2,
+      "factors": {
+        "hook": 3,
+        "reaction": 4,
+        "clarity": 4,
+        "emotion": 3,
+        "share": 2
+      },
+      "fallback": true,
+      "summary": "TypicalGamer notices a viewer gifted 100 subs, thanks them excitedly, then realizes chat already mentioned it and asks everyone to spam W.",
+      "judged_by": "Claude (viral 3.2/10 = hook 3, reaction 4, clarity 4, emotion 3, share 2, confidence 0.2)",
+      "written_by": "claude"
     }
   ],
   "used_clips": [
@@ -3127,7 +3162,8 @@
     "HilariousCrunchySrirachaShazBotstix-D2woxq8n5Ss1V1Oh",
     "TemperedSullenDiamondPartyTime-VfTWGAU1di7fEfrF",
     "BashfulSneakyCrowBrainSlug-UaE0-lsuwRXEa0vH",
-    "ObservantBumblingWolverineSwiftRage-onobuhLo8TegA3SG"
+    "ObservantBumblingWolverineSwiftRage-onobuhLo8TegA3SG",
+    "PrettiestCulturedStrawberryBCouch-RaEeX9VNv-djvQUp"
   ],
   "rejected": [
     {
@@ -3272,6 +3308,24 @@
       "score": 3.8,
       "why": "Chess game with calm talk, small face, no big payoff",
       "clip_title": "adhd.2",
+      "day": "2026-12-14"
+    },
+    {
+      "streamer": "TypicalGamer",
+      "moment": "2956319509",
+      "t": 464.0,
+      "score": 2.6,
+      "why": "Inside joke, mumbled lines, tiny facecam, no clear payoff",
+      "clip_title": "yoooooo he said it twice",
+      "day": "2026-12-14"
+    },
+    {
+      "streamer": "TypicalGamer",
+      "moment": "2953417616",
+      "t": 408.0,
+      "score": 3.6,
+      "why": "Low-energy, tiny facecam, game-knowledge context, payoff is a quiet kill.",
+      "clip_title": "CRAZY FIRST KILL WITH CONTROLER",
       "day": "2026-12-14"
     }
   ]
