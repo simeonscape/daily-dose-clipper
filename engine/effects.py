@@ -4,7 +4,8 @@
                    (PANNs, the same free sound model the music check uses; if
                    it can't run, very loud shouting from the loudness)
   - chat burst   - when chat explodes at the payoff, 4 to 6 real chat lines
-                   pop up big over the game for 1.5 s
+                   scroll up from the bottom of the lower panel like a real
+                   chat, 3 on screen at a time
   - key words    - the word that carries the punchline turns yellow (Claude
                    names it in the edit call; otherwise a guess near the peak)
   - payoff zoom  - the camera punches in at the peak (drawn by editor.render)
@@ -35,7 +36,7 @@ BLOCK = re.compile(r"https?://|www\.|\.com\b|\bn[i1]gg|\bf[a@]gg|\bretard|\bkys\
 
 def defaults(cfg):
     p = {"zoom": 1.3, "zoom_in_s": 0.3, "zoom_hold_s": 2.0, "chat_burst": True, "chat_lines": 6,
-         "chat_burst_s": 1.5, "chat_ratio": 2.0, "chat_min": 8, "message": True, "message_s": 3.0}
+         "chat_show": 3, "chat_every_s": 0.4, "chat_hold_s": 1.2, "chat_ratio": 2.0, "chat_min": 8, "message": True, "message_s": 3.0}
     p.update((cfg or {}).get("payoff") or {})
     c = {"words_per_line": 1, "size": 120, "outline": 10, "shadow": 4, "sound_tags": True}
     c.update((cfg or {}).get("captions") or {})
@@ -189,7 +190,10 @@ def chat_burst(chat, peak, dur, p):
             break
     if len(picked) < 4:
         return None
-    return {"t": round(max(0.0, peak + 0.2), 2), "dur": float(p.get("chat_burst_s", 1.5)), "lines": picked}
+    every = float(p.get("chat_every_s", 0.4))
+    hold = float(p.get("chat_hold_s", 1.2))
+    return {"t": round(max(0.0, peak + 0.2), 2), "lines": picked, "show": int(p.get("chat_show", 3)),
+            "every": every, "hold": hold, "dur": round(every * (len(picked) - 1) + hold, 2)}
 
 
 # ---- the rest ------------------------------------------------------------------

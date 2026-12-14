@@ -96,7 +96,7 @@ def test_chat_burst():
     burst = calm + [(9.5 + i * 0.25, b) for i, b in enumerate(
         ["LMAOOOO", "NO WAY", "KEKW", "https://spam.link", "!discord", "CLIP IT", "bro is done", "W", "OMEGALUL"])]
     got = effects.chat_burst(burst, 9.4, 24, p)
-    assert got and 4 <= len(got["lines"]) <= 6
+    assert got and 4 <= len(got["lines"]) <= 6 and got["show"] == 3
     assert not any("http" in x or x.startswith("!") for x in got["lines"])
     assert effects.chat_burst(calm, 9.4, 24, p) is None
 
@@ -192,3 +192,21 @@ def test_weekday_slots_inside_3_to_8_pm():
         h, m = (int(x) for x in hm.split(":"))
         assert 15 <= h <= 20 and m == 0
     assert cfg["live"]["fast_lane"] is False
+
+
+def test_chat_scrolls_three_at_a_time():
+    boxes = editor.panel_boxes("split")
+    burst = {"t": 5.0, "lines": ["LMAOOOO", "NO WAY HE ACTUALLY DID THAT BRO", "KEKW", "CLIP IT", "W", "OMEGALUL"],
+             "show": 3, "every": 0.4, "hold": 1.2}
+    ev = editor.chat_events(burst, boxes, boxes["game"])
+    gx, gy, gw, gh = boxes["game"]
+
+    def t(s):
+        h, m, sec = s.split(":")
+        return int(h) * 3600 + int(m) * 60 + float(sec)
+    spans = [(t(e.split(",")[1]), t(e.split(",")[2])) for e in ev]
+    for probe in np.arange(5.0, 8.0, 0.05):
+        assert sum(1 for a, b in spans if a <= probe < b) <= 3
+    assert all(f"\\clip({gx},{gy},{gx + gw},{gy + gh})" in e for e in ev)
+    ys = [int(e.split("\\move(")[1].split(",")[3]) for e in ev]
+    assert max(ys) <= gy + gh - 40 and min(ys) > gy + 100       # newest at the bottom, inside the panel

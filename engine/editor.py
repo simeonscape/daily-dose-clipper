@@ -291,15 +291,7 @@ def fx_events(fx, boxes, sub_y):
         ay, ah = ay + ah * 0.35, ah * 0.6
     burst = fx.get("chat_burst")
     if burst:
-        t0, dur, msgs = burst["t"], burst["dur"], burst["lines"]
-        step = min(96, (ah - 40) / max(1, len(msgs)))
-        for i, m in enumerate(msgs):
-            a = t0 + 0.12 * i
-            x = ax + 40 + (70 if i % 2 else 0)
-            y = ay + 30 + step * i
-            out.append(f"Dialogue: 3,{_ass_time(a)},{_ass_time(t0 + dur)},Chat,,0,0,0,,"
-                       f"{{\\an7\\pos({int(x)},{int(y)})\\fscx70\\fscy70\\t(0,80,\\fscx100\\fscy100)\\fad(0,150)}}"
-                       f"{esc(m)}")
+        out += chat_events(burst, boxes, area, esc)
     msg = fx.get("message")
     if msg and msg.get("text"):
         lines = _wrap(esc(msg["text"]), 72, aw - 120)
@@ -313,6 +305,48 @@ def fx_events(fx, boxes, sub_y):
         gx, gy, _, _ = boxes["guest"]
         out.append(f"Dialogue: 2,{_ass_time(0)},{_ass_time(fx.get('duration', 600))},Label,,0,0,0,,"
                    f"{{\\an7\\pos({gx + 26},{gy + 22})}}{esc(fx['guest_name']).upper()}")
+    return out
+
+
+CHAT_SIZE = 58
+
+
+def chat_events(burst, boxes, area, esc=str):
+    """The chat burst as a real chat: each message comes in at the bottom of
+    the lower panel and pushes the older ones up; at most `burst["show"]` (3)
+    are on screen at once, the oldest leaving at the top. Everything is
+    clipped to the panel, so nothing spills over its border."""
+    ax, ay, aw, ah = boxes.get("game") or boxes.get("guest") or area
+    msgs = burst["lines"]
+    show = int(burst.get("show", 3))
+    every = float(burst.get("every", 0.4))
+    t0 = burst["t"]
+    end = t0 + every * (len(msgs) - 1) + float(burst.get("hold", 1.2))
+    gap = 16
+    max_w = aw - 2 * 34 - 40                    # 34 px margin each side, 20 px box padding each side
+    sizes = [_fit_size(m, CHAT_SIZE, max_w, spacing=0) for m in msgs]
+    row = CHAT_SIZE + 2 * 14 + gap              # one message's height, box included
+    x = ax + 34 + 14
+    bottom = ay + ah - 34 - 14                  # baseline of the newest message
+    clip = f"\\clip({ax},{ay},{ax + aw},{ay + ah})"
+    out = []
+    for i, m in enumerate(msgs):
+        for k in range(show):                    # k = how many newer messages are below it
+            a = t0 + every * (i + k)
+            if a >= end:
+                break
+            b = min(end, t0 + every * (i + k + 1)) if i + k + 1 < len(msgs) else end
+            y = bottom - row * k
+            if k == 0:
+                anim = f"\\move({x},{bottom + row // 2},{x},{y},0,120)\\fad(100,0)"
+            else:
+                anim = f"\\move({x},{y + row},{x},{y},0,120)"
+            if k == show - 1 or b == end:
+                anim += f"\\fad(0,{150 if b == end else 120})"
+            out.append(f"Dialogue: 3,{_ass_time(a)},{_ass_time(b)},Chat,,0,0,0,,"
+                       f"{{\\an1{anim}{clip}\\fs{sizes[i]}}}{esc(m)}")
+            if b == end:
+                break                            # no newer message: it stays where it is until the end
     return out
 
 
@@ -330,7 +364,7 @@ WrapStyle: 2
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Cap,Inter Display Black,{int(st['size'])},&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,3,0,1,{st['outline']},{st['shadow']},5,40,40,0,1
 Style: Tag,Inter Display Black,62,&H00141414,&H00141414,&H0000E6FF,&H64000000,0,0,0,0,100,100,4,0,3,14,0,5,40,40,0,1
-Style: Chat,Inter Display Black,64,&H00141414,&H00141414,&H00FFFFFF,&H50000000,0,0,0,0,100,100,0,0,3,14,4,7,40,40,0,1
+Style: Chat,Inter Display Black,58,&H00141414,&H00141414,&H00FFFFFF,&H50000000,0,0,0,0,100,100,0,0,3,14,4,7,40,40,0,1
 Style: MsgBorder,Inter Display Black,72,&H00141414,&H00141414,&H00141414,&H00000000,0,0,0,0,100,100,0,0,3,30,0,5,40,40,0,1
 Style: Msg,Inter Display Black,72,&H00141414,&H00141414,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,3,22,0,5,40,40,0,1
 Style: Label,Inter Display Black,40,&H00284296,&H00284296,&H00FFFFFF,&H00000000,0,0,0,0,100,100,1,0,3,10,0,7,40,40,0,1
