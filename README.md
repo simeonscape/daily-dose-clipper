@@ -74,7 +74,7 @@ In the repo, go to **Settings > Secrets and variables > Actions > New repository
 
 ## Limits to know
 - **Copyright:** clips are the streamers' content. Unpermitted clips can get claims or strikes, and three strikes deletes the channel. Join their clip programs or ask permission (see the launch plan).
-- **YouTube quota:** 10,000 units a day. An upload costs 1,600 and a comment 50, so 5 a day fits and 6 is the most.
+- **YouTube quota:** 10,000 units a day. An upload costs 1,600, a comment 50 and a like 50, so 5 a day with likes fits and 6 is the most (on a 6-upload day some likes are skipped). The API cannot like, heart or pin comments.
 - **Live clipping** needs the stream to be public on Twitch. Live moments are cut from the stream's live VOD, so a streamer needs VODs turned on.
 - **Costs:** GitHub Actions is free for public repos. Private repos get 2,000 free minutes a month, and each run takes about 10 to 20 minutes, so 5 runs a day may go over. Titles cost nothing with the built-in writer. With the subscription option, they count toward your Claude plan's usage.
 

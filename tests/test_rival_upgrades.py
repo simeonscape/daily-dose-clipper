@@ -210,3 +210,49 @@ def test_chat_scrolls_three_at_a_time():
     assert all(f"\\clip({gx},{gy},{gx + gw},{gy + gh})" in e for e in ev)
     ys = [int(e.split("\\move(")[1].split(",")[3]) for e in ev]
     assert max(ys) <= gy + gh - 40 and min(ys) > gy + 100       # newest at the bottom, inside the panel
+
+
+def test_like_fits_the_quota():
+    import slots
+    cfg = {"max_uploads_per_day": 6, "streamers": [{"name": str(i), "login": str(i)} for i in range(5)],
+           "live": {"fast_lane": False}}
+    day = slots.quota_day()
+    posted = lambda n, liked: {"posted": [{"video_id": str(i), "quota_day": day, "liked": liked} for i in range(n)]}
+    # 5 Shorts a day: every one can be liked (5 x 1,700 = 8,500)
+    assert all(slots.like_fits(posted(n, True), cfg) for n in range(1, 6))
+    # fast lane, up to 6 uploads: likes stop before they'd cost an upload
+    cfg["live"] = {"fast_lane": True, "fast_max_per_day": 2}
+    assert slots.like_fits(posted(1, False), cfg) and not slots.like_fits(posted(3, True), cfg)
+    cfg["youtube"] = {"like_own_video": False}
+    assert not slots.like_fits(posted(1, False), cfg)
+
+
+def test_upload_likes_the_video(monkeypatch, tmp_path):
+    import youtube
+    calls = []
+
+    class Req:
+        def __init__(self, name, **kw):
+            self.name, self.kw = name, kw
+
+        def execute(self):
+            calls.append((self.name, self.kw))
+            return {}
+
+        def next_chunk(self):
+            return None, {"id": "vid1"}
+
+    class YT:
+        def videos(self):
+            return type("V", (), {"insert": lambda s, **k: Req("insert", **k), "rate": lambda s, **k: Req("rate", **k)})()
+
+        def commentThreads(self):
+            return type("C", (), {"insert": lambda s, **k: Req("comment", **k)})()
+    monkeypatch.setattr(youtube, "client", lambda: YT())
+    monkeypatch.setattr(youtube, "MediaFileUpload", lambda *a, **k: None)
+    meta = {"title": "t", "description": "d", "hashtags": ["#a"], "first_comment": "who wins?"}
+    assert youtube.upload("x.mp4", meta, like_it=True) == "vid1"
+    assert ("rate", {"id": "vid1", "rating": "like"}) in calls and meta["liked"]
+    calls.clear()
+    youtube.upload("x.mp4", meta, like_it=False)
+    assert not any(c[0] == "rate" for c in calls) and not meta["liked"]

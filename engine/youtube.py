@@ -3,11 +3,13 @@
 Needs YT_CLIENT_ID, YT_CLIENT_SECRET and YT_REFRESH_TOKEN (get the token once
 with `python setup_youtube.py` on any computer).
 
-Quota: YouTube gives 10,000 units a day. An upload costs 1,600 and a comment
-50, so 5 Shorts plus 5 comments a day (8,250) fits.
+Quota: YouTube gives 10,000 units a day. An upload costs 1,600, a comment 50
+and a like 50, so 5 Shorts with their comments and likes (8,500) fits.
 
-Note: YouTube's API can post a comment but cannot pin it. Pin it in the
-YouTube Studio app if you want it at the top.
+Right after the upload the channel likes its own Short (`youtube.like_own_video`
+in config.yaml; skipped when the day's quota is needed for uploads, see
+slots.like_fits). YouTube's API can't pin, like or heart a comment: do those in
+YouTube Studio if you want them.
 """
 import os
 from google.oauth2.credentials import Credentials
@@ -30,7 +32,20 @@ def client():
     return build("youtube", "v3", credentials=creds, cache_discovery=False)
 
 
-def upload(path, meta, privacy="public"):
+def like(yt, video_id):
+    """The channel likes its own video (50 quota units). Never fails the upload."""
+    try:
+        yt.videos().rate(id=video_id, rating="like").execute()
+        print("  liked the Short")
+        return True
+    except Exception as e:
+        print(f"  (couldn't like the Short: {str(e)[:150]})")
+        return False
+
+
+def upload(path, meta, privacy="public", like_it=False):
+    """Upload, post the first comment and (with `like_it`) like the video.
+    Returns the video id; meta["liked"] says whether the like went through."""
     yt = client()
     tags = [h.lstrip("#") for h in meta["hashtags"]]
     description = meta["description"].strip() + "\n\n" + " ".join(meta["hashtags"])
@@ -64,6 +79,7 @@ def upload(path, meta, privacy="public"):
         except Exception as e:
             # Happens while YouTube keeps uploads private (before the API audit).
             print(f"Couldn't post the first comment ({e}). Post it yourself: {meta['first_comment']}")
+    meta["liked"] = bool(like_it and privacy == "public" and like(yt, video_id))
     return video_id
 
 

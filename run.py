@@ -48,7 +48,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "engine"))
 import ai, judge, moments, pipeline, safety, spikes, twitch  # noqa: E402
 import state as st  # noqa: E402
-from slots import done_today, enabled_streamers, fast_today, posted_today, quota_day  # noqa: E402
+from slots import done_today, enabled_streamers, fast_today, like_fits, posted_today, quota_day  # noqa: E402
 
 WORK = os.path.join(HERE, "work")
 OUT = os.path.join(HERE, "output")
@@ -190,7 +190,9 @@ def run_one(s, m, cfg, state, dry_run=False, slot=None, require_claude=False, pr
             if wait > 0:
                 print(f"  waiting {wait / 60:.0f} min to post at {slot:%H:%M} UTC")
                 time.sleep(wait)
-        video_id = youtube.upload(out, meta, privacy=cfg.get("privacy", "public"))
+        # count this upload before deciding: the like must leave quota for the day's other uploads
+        probe = {"posted": state["posted"] + [{"video_id": "pending", "quota_day": quota_day()}]}
+        video_id = youtube.upload(out, meta, privacy=cfg.get("privacy", "public"), like_it=like_fits(probe, cfg))
         print(f"  uploaded: https://youtube.com/shorts/{video_id}")
         st.mark_posted(state, s["name"], m, video_id, meta, slot=slot, quota_day=quota_day(),
                        extra={"layout": meta.get("layout"), "hook": meta.get("hook"),
@@ -200,6 +202,7 @@ def run_one(s, m, cfg, state, dry_run=False, slot=None, require_claude=False, pr
                               "summary": ai.short(notes.get("summary", ""), 200),
                               "judged_by": notes.get("how", ""),
                               "written_by": meta.get("written_by", "built-in"),
+                              "liked": bool(meta.pop("liked", False)),
                               **({"fast": True} if fast else {})})
     return out
 

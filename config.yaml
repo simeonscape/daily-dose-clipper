@@ -17,6 +17,13 @@ post_times_weekend: ["10:00", "13:00", "16:00", "18:00", "21:00"]   # Saturday a
 # The first real run sets it through the API if it's different. Remove to leave it alone.
 channel_country: US
 
+# Right after each upload the channel likes its own Short (50 quota units).
+# It's skipped only when the day's quota is needed for the remaining uploads
+# (e.g. on fast-lane days with 6 uploads). YouTube's API can't like, heart or
+# pin a comment, so those stay manual in YouTube Studio.
+youtube:
+  like_own_video: true
+
 # How many Shorts a manual run makes when you don't pick a number.
 clips_per_run: 1
 max_uploads_per_day: 6    # YouTube's free API quota allows about 6 uploads a day

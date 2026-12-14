@@ -68,6 +68,28 @@ def fast_today(state, cfg, when=None):
     return n
 
 
+UPLOAD_UNITS = 1650      # upload 1,600 + first comment 50
+LIKE_UNITS = 50
+DAILY_UNITS = 10000
+
+
+def like_fits(state, cfg, when=None):
+    """Whether liking the Short being posted now still leaves YouTube quota for
+    the rest of the day's possible uploads. Uploads today already include this one.
+    Possible uploads: one per streamer, plus live.fast_lane extras, capped by
+    max_uploads_per_day. With 5 streamers and no fast lane every Short is liked."""
+    if not (cfg.get("youtube") or {}).get("like_own_video", True):
+        return False
+    today = quota_day(when)
+    mine = [p for p in state["posted"] if p.get("video_id") and p.get("quota_day", p.get("day")) == today]
+    used = len(mine) * UPLOAD_UNITS + sum(1 for p in mine if p.get("liked")) * LIKE_UNITS
+    lcfg = cfg.get("live") or {}
+    most = len(enabled_streamers(cfg)) + (int(lcfg.get("fast_max_per_day", 2)) if lcfg.get("fast_lane") else 0)
+    most = min(int(cfg.get("max_uploads_per_day", 6)), most)
+    still = max(0, most - len(mine))
+    return used + LIKE_UNITS + still * UPLOAD_UNITS <= DAILY_UNITS - 50     # 50 spare for small calls
+
+
 def enabled_streamers(cfg):
     return [s for s in cfg["streamers"] if s.get("platform", "twitch") == "twitch" and s.get("enabled", True)]
 
