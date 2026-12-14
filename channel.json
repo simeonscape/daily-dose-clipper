@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T00:27:31+00:00",
+  "updated": "2026-12-14T02:25:36+00:00",
   "timezone": "America/New_York",
   "today": "2026-12-13",
   "post_times": [
@@ -15,13 +15,27 @@
     "handle": "@daiiydoseofstreamers",
     "thumbnail": "https://yt3.ggpht.com/Uu6O8X3IEwHtJjxxFUBu73TnciuhwBZyfExiINoKdZ390SkOebQybjR8oGgx3DWCYJLi56u-_2w=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/channel/UCi-m2DxOpVMscZFNbVjfibg",
-    "subscribers": 19,
+    "subscribers": 20,
     "subscribers_hidden": false,
-    "views": 74074,
+    "views": 74870,
     "views_youtube_total": 69816,
-    "videos": 124
+    "videos": 125
   },
   "today_videos": [
+    {
+      "id": "JcKHnn7LsiQ",
+      "title": "Kai Cenat crashes the Avengers cast interview in costume",
+      "published": "2026-12-14T02:03:12Z",
+      "thumbnail": "https://i.ytimg.com/vi/JcKHnn7LsiQ/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/JcKHnn7LsiQ",
+      "privacy": "public",
+      "duration": "PT33S",
+      "views": 223,
+      "likes": 2,
+      "comments": 1,
+      "streamer": "Kai Cenat",
+      "day": "2026-12-13"
+    },
     {
       "id": "HZSnthMTfT4",
       "title": "CaseOh watches a quiet yard turn into a disaster",
@@ -30,8 +44,8 @@
       "url": "https://youtube.com/shorts/HZSnthMTfT4",
       "privacy": "public",
       "duration": "PT20S",
-      "views": 400,
-      "likes": 3,
+      "views": 704,
+      "likes": 16,
       "comments": 1,
       "streamer": "CaseOh",
       "day": "2026-12-13"
@@ -44,8 +58,8 @@
       "url": "https://youtube.com/shorts/ZcdZIMX-leE",
       "privacy": "public",
       "duration": "PT9S",
-      "views": 794,
-      "likes": 6,
+      "views": 1020,
+      "likes": 5,
       "comments": 2,
       "streamer": "ohnepixel",
       "day": "2026-12-13"
@@ -72,7 +86,7 @@
       "url": "https://youtube.com/shorts/JRfKaGH3LjQ",
       "privacy": "public",
       "duration": "PT28S",
-      "views": 980,
+      "views": 986,
       "likes": 4,
       "comments": 1,
       "streamer": "Jynxzi",
@@ -81,6 +95,20 @@
   ],
   "recent": [
     {
+      "id": "JcKHnn7LsiQ",
+      "title": "Kai Cenat crashes the Avengers cast interview in costume",
+      "published": "2026-12-14T02:03:12Z",
+      "thumbnail": "https://i.ytimg.com/vi/JcKHnn7LsiQ/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/JcKHnn7LsiQ",
+      "privacy": "public",
+      "duration": "PT33S",
+      "views": 223,
+      "likes": 2,
+      "comments": 1,
+      "streamer": "Kai Cenat",
+      "day": "2026-12-13"
+    },
+    {
       "id": "HZSnthMTfT4",
       "title": "CaseOh watches a quiet yard turn into a disaster",
       "published": "2026-12-13T23:00:19Z",
@@ -88,8 +116,8 @@
       "url": "https://youtube.com/shorts/HZSnthMTfT4",
       "privacy": "public",
       "duration": "PT20S",
-      "views": 400,
-      "likes": 3,
+      "views": 704,
+      "likes": 16,
       "comments": 1,
       "streamer": "CaseOh",
       "day": "2026-12-13"
@@ -102,8 +130,8 @@
       "url": "https://youtube.com/shorts/ZcdZIMX-leE",
       "privacy": "public",
       "duration": "PT9S",
-      "views": 794,
-      "likes": 6,
+      "views": 1020,
+      "likes": 5,
       "comments": 2,
       "streamer": "ohnepixel",
       "day": "2026-12-13"
@@ -130,7 +158,7 @@
       "url": "https://youtube.com/shorts/JRfKaGH3LjQ",
       "privacy": "public",
       "duration": "PT28S",
-      "views": 980,
+      "views": 986,
       "likes": 4,
       "comments": 1,
       "streamer": "Jynxzi",
@@ -158,7 +186,7 @@
       "url": "https://youtube.com/shorts/Fa9RvwH32Po",
       "privacy": "public",
       "duration": "PT31S",
-      "views": 1259,
+      "views": 1275,
       "likes": 29,
       "comments": 1,
       "streamer": "CaseOh",
@@ -200,7 +228,7 @@
       "url": "https://youtube.com/shorts/2hLk9NVJK6w",
       "privacy": "public",
       "duration": "PT30S",
-      "views": 1048,
+      "views": 1050,
       "likes": 12,
       "comments": 1,
       "streamer": "Kai Cenat",
@@ -298,7 +326,7 @@
       "url": "https://youtube.com/shorts/oKQX2EOc_aM",
       "privacy": "public",
       "duration": "PT27S",
-      "views": 1712,
+      "views": 1727,
       "likes": 25,
       "comments": 1,
       "streamer": "CaseOh",
@@ -326,7 +354,7 @@
       "url": "https://youtube.com/shorts/4sjoZRs0s1I",
       "privacy": "public",
       "duration": "PT30S",
-      "views": 2056,
+      "views": 2059,
       "likes": 11,
       "comments": 1,
       "streamer": "ohnepixel",
@@ -344,20 +372,6 @@
       "likes": 1,
       "comments": 1,
       "streamer": "CaseOh",
-      "day": "2026-12-09"
-    },
-    {
-      "id": "248HQT892bw",
-      "title": "Kai is being in a marvel movie thanking the fans (Kai Cenat) 🔥",
-      "published": "2026-12-09T22:28:54Z",
-      "thumbnail": "https://i.ytimg.com/vi/248HQT892bw/mqdefault.jpg",
-      "url": "https://youtube.com/shorts/248HQT892bw",
-      "privacy": "public",
-      "duration": "PT33S",
-      "views": 1020,
-      "likes": 8,
-      "comments": 1,
-      "streamer": "Kai Cenat",
       "day": "2026-12-09"
     }
   ]
