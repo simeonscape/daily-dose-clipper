@@ -4,16 +4,25 @@ channel_name: Daily Dose of Streamers
 # posted longest ago goes next. Times are US Eastern (most of these streamers'
 # viewers are in the US) and daylight saving is handled automatically. The
 # workflow starts about an hour early, makes the Short, and posts it on time.
-# Weekdays: lunch (12-2 PM) and the evening peak (5-9 PM), 2-3 hours apart.
-# Weekends: people are free earlier, so a morning slot replaces the 2 PM one.
+# Weekdays: inside 3 PM to 8 PM, when our viewers are most active (YouTube
+# Studio, Dec 2026). These slots are for VOD picks; strong live moments can
+# go out within the hour instead (live.fast_lane below).
+# Weekends: people are free earlier, so the day is spread from 10 AM.
 # Keep times on the hour: the workflow checks at :10 past every hour.
 post_timezone: America/New_York
-post_times: ["12:00", "14:00", "17:00", "19:00", "21:00"]           # Monday to Friday
+post_times: ["15:00", "16:00", "17:00", "18:00", "19:00"]           # Monday to Friday
 post_times_weekend: ["10:00", "13:00", "16:00", "18:00", "21:00"]   # Saturday and Sunday
 
 # The channel's country (YouTube Studio > Settings > Channel > Basic info).
 # The first real run sets it through the API if it's different. Remove to leave it alone.
 channel_country: US
+
+# Right after each upload the channel likes its own Short (50 quota units).
+# It's skipped only when the day's quota is needed for the remaining uploads
+# (e.g. on fast-lane days with 6 uploads). YouTube's API can't like, heart or
+# pin a comment, so those stay manual in YouTube Studio.
+youtube:
+  like_own_video: true
 
 # How many Shorts a manual run makes when you don't pick a number.
 clips_per_run: 1
@@ -110,7 +119,43 @@ smart:
     max_sheets: 3
   min_len: 20           # Short length range, in seconds
   max_len: 60
-  setup_s: 18           # built-in judge: about this much lead-up before the peak
+  setup_s: 10           # built-in judge: about this much lead-up before the peak (start on the action)
+
+# Jump cuts: pauses longer than max_silence_s where nothing loud happens are
+# taken out of the Short (a laugh, scream or explosion without words stays,
+# and so does the payoff around the peak).
+cut:
+  jump_cuts: true
+  max_silence_s: 0.6
+  pad_s: 0.15           # keep this much of each pause on both sides
+
+# Captions: one word at a time (two when both are tiny, "OH MY"), big, popping
+# in. The punchline word is yellow (Claude names it in the edit call), names
+# and numbers are cyan. Sound tags ("SCREAMS", "LAUGHING", "GASPS") show up
+# when the sound model hears them.
+captions:
+  words_per_line: 1
+  size: 120             # points on the 1080x1920 frame; long words shrink to fit
+  outline: 10
+  sound_tags: true
+
+# The payoff (the `peak` the judge returns): the camera punches in, and when
+# chat exploded, 4 to 6 real chat lines scroll up from the bottom of the lower
+# panel like a real chat, 3 at a time. When the
+# moment IS a chat message or donation (Claude says so), it's shown big.
+payoff:
+  zoom: 1.3             # 1.0 = no punch-in
+  zoom_in_s: 0.3
+  zoom_hold_s: 2.0
+  chat_burst: true
+  chat_lines: 6         # real chat lines used (they scroll up from the bottom of the lower panel)
+  chat_show: 3          # at most this many on screen at once
+  chat_every_s: 0.4     # a new line comes in every this many seconds
+  chat_hold_s: 1.2      # the last lines stay this long
+  chat_ratio: 2.0       # chat after the peak must be this many times its normal speed in the clip
+  chat_min: 8           # and at least this many messages
+  message: true
+  message_s: 3.0
 
 # Quality check and the spike chain: Claude watches the biggest spike and
 # rates its cut on 5 factors, 1-10 each: hook (do the first 2 seconds stop the
@@ -167,6 +212,7 @@ layout:
   min_cam_width: 300    # facecams narrower than this (in 1080p pixels) use pip
   pip_when_cam_still: true
   game_zoom: 1.0        # >1 zooms into the action in split/game layouts (e.g. 1.3)
+  duo: true             # two-person moments (call, collab, raid): the two cams stacked
 
 # Live: the "Live watcher" workflow is always on. It reads the streamers'
 # live chats, and when a stream's chat goes over chat_per_1000 messages a
@@ -188,6 +234,15 @@ live:
   min_reaction_share: 0.3  # and this share of chat must be reactions (LOL, CLIP IT, LMAO, OMG, DAMN, 💀...), not hellos
   min_reactions: 8       # and at least this many reaction messages
   skip_start_min: 5      # ignore the first minutes of a stream (everybody saying hello)
+  # Fast lane: a live moment always goes out within the hour, but until now a
+  # streamer who already had a Short today was skipped. With fast_lane: true,
+  # a strong live moment is posted anyway ("the stream hasn't ended" is a
+  # selling point; Claude may say so in the title), if Claude rates it at
+  # least fast_min_score, up to fast_max_per_day extra Shorts a day. They count
+  # toward max_uploads_per_day, so a busy day can leave the last slot empty.
+  fast_lane: false
+  fast_min_score: 7.5
+  fast_max_per_day: 2
 
 # video_quality: leave out for the best (source) quality, or e.g. 720p60
 whisper_model: small   # tiny / base / small / medium (bigger = better subtitles, slower)

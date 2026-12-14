@@ -102,13 +102,17 @@ Some of what chat typed:
 </chat>
 {recent}{layout}
 1. This stretch may hold more than one moment. Find the single most viral one by the rubric (biggest
-real reaction, clearest payoff a stranger gets) and the cut that tells it best: the first 2 seconds
-must already grab (start just before the action, never on dead air or greetings), keep only the setup
-a new viewer needs, include the payoff, end 2-3 seconds after the reaction peaks. Chat reacts a few
-seconds after things happen. Length {min_len:.0f} to {max_len:.0f} seconds; shorter is better when the story fits.
+real reaction, clearest payoff a stranger gets) and the cut that tells it best. START ON THE ACTION:
+the very first frame must already show the reaction or the line happening (a face mid-scream, a
+sentence already going). Open mid-sentence if that is where the energy is. Never open on dead air,
+greetings, a calm lead-up or the streamer explaining; cut the setup down to what a stranger needs,
+or drop it when the payoff explains itself. Include the payoff, end 2-3 seconds after the reaction
+peaks. Pauses inside the cut are removed automatically. Chat reacts a few seconds after things happen.
+Length {min_len:.0f} to {max_len:.0f} seconds; shorter is better when the story fits.
 2. Rate that cut honestly as a YouTube Short for people who don't know the streamer, on 5 factors,
 each 1-10 (be strict: most stretches are 4-6 on most factors):
- "hook" = do the first 2 seconds stop a stranger from swiping?
+ "hook" = do the first 2 seconds stop a stranger from swiping? (a cut that opens on talking, waiting or
+   a calm lead-up is 4 at most)
  "reaction" = how big and real is the streamer's visible/audible reaction?
  "clarity" = does a stranger get it with zero context (no inside jokes, chat drama, game knowledge)?
  "emotion" = how funny, shocking, wild or rage-filled is the payoff?
@@ -117,11 +121,18 @@ Chat busy for no visible reason, talking, greetings, waiting or ads = low on eve
 3. Write for that cut: "title" (max 70 characters, includes {streamer}, curiosity-driven but true,
 must not repeat or closely copy a recent title), "hook" (on-screen text for the first 2 seconds,
 max 7 words, all caps, no emoji, no spoilers), "about" (one short line about the moment),
-"first_comment" (a short question that gets replies).
+"first_comment" (a short question that gets replies).{live}
+4. For the edit: "key_words" = 1 to 3 words, exactly as in the transcript inside the cut, that carry the
+punchline (they are shown in yellow). "message" = when the moment is a chat message, donation or
+sub alert the streamer reacts to, its exact text (copied from chat/transcript/screen) and when it
+appears, else null. "duo" = true when the moment is between the streamer and another streamer or
+guest who is on screen too (a call, collab, raid, someone in the room, a reply on their stream),
+"guest" = that person's name if known, else "".
 
 Reply: {{"start": s, "end": s, "peak": s, "what_happened": "one sentence", "confidence": 0 to 1,
 "factors": {{"hook": 1-10, "reaction": 1-10, "clarity": 1-10, "emotion": 1-10, "share": 1-10}},
-"why_score": "max 12 words", "title": "...", "hook": "...", "about": "...", "first_comment": "..."{layout_key}}}"""
+"why_score": "max 12 words", "title": "...", "hook": "...", "about": "...", "first_comment": "...",
+"key_words": ["..."], "message": {{"text": "...", "t": s}} or null, "duo": true/false, "guest": "..."{layout_key}}}"""
 
 LAYOUTS = {
     "split": "facecam on top, the whole screen below (reaction and game both matter)",
@@ -149,7 +160,7 @@ def _sentence_ends(words, gap=0.6):
     return out
 
 
-def builtin(curve, step, words, guess, clip_ranges, min_len, max_len, setup=18.0):
+def builtin(curve, step, words, guess, clip_ranges, min_len, max_len, setup=10.0):
     """The heuristic judge. Returns (start, end, peak)."""
     n = len(curve)
     dur = n * step
@@ -272,7 +283,7 @@ def ask_claude(video, words, chat_rel, clip_ranges, guess, min_len, max_len, cfg
     lay_txt = lay_key = ""
     if opts:
         lay_txt = (f"\nThe stream has a facecam ({opts['cam_w']:.0f}px wide at 1080p; under 300 looks blurry blown up).\n"
-                   "4. Pick the Short's \"layout\": " +
+                   "5. Pick the Short's \"layout\": " +
                    "; ".join(f"{m} = {LAYOUTS[m]}" for m in opts["modes"]) + ".\n")
         lay_key = ', "layout": "' + "|".join(opts["modes"]) + '"'
     recent = info.get("recent_titles") or []
@@ -300,6 +311,8 @@ def ask_claude(video, words, chat_rel, clip_ranges, guess, min_len, max_len, cfg
                if clip_ranges else ""),
         clip_title=f"A viewer titled their clip: <clip_title>{ai.short(ct, 100)}</clip_title>\n" if ct else "",
         transcript=_transcript(words), timeline=timeline(video, chat_rel), chat=_chat_sample(chat_rel, guess),
+        live=("\nThis happened LIVE minutes ago and the stream is still going: the title or hook may say so "
+              "(e.g. \"right now\", \"just happened\") when it helps." if info.get("live") else ""),
         recent=rec_txt, layout=lay_txt, layout_key=lay_key, min_len=min_len, max_len=max_len)
 
     def check(ans):
@@ -329,6 +342,18 @@ def ask_claude(video, words, chat_rel, clip_ranges, guess, min_len, max_len, cfg
         out["meta"] = meta
     if opts and ans.get("layout") in opts["modes"]:
         out["layout"] = ans["layout"]
+    kw = ans.get("key_words")
+    if isinstance(kw, list):
+        out["key_words"] = [ai.short(w, 30) for w in kw if isinstance(w, str) and w.strip()][:3]
+    msg = ans.get("message")
+    if isinstance(msg, dict) and str(msg.get("text") or "").strip():
+        try:
+            out["message"] = {"text": ai.short(msg["text"], 140), "t": float(msg.get("t", p))}
+        except (TypeError, ValueError):
+            pass
+    if ans.get("duo") is True:
+        out["duo"] = True
+        out["guest"] = ai.short(ans.get("guest") or "", 30)
     return out
 
 
@@ -359,5 +384,5 @@ def judge(video, guess, cfg, chat_rel=None, clip_ranges=(), streamer="", workdir
     step = 0.5
     curve, _ = virality.excitement(video, chat_rel, 0.0, cfg.get("chat_delay_s", 6), step)
     s, e, p = builtin(curve, step, words, guess, list(clip_ranges), min_len, max_len,
-                      setup=float(sc.get("setup_s", 18)))
+                      setup=float(sc.get("setup_s", 10)))
     return {"start": s, "end": e, "peak": p, "summary": "", "score": None, "how": "built-in judge"}

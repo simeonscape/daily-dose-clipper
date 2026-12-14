@@ -48,7 +48,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "engine"))
 import ai, judge, moments, pipeline, safety, spikes, twitch  # noqa: E402
 import state as st  # noqa: E402
-from slots import done_today, enabled_streamers, posted_today, quota_day  # noqa: E402
+from slots import done_today, enabled_streamers, fast_today, like_fits, posted_today, quota_day  # noqa: E402
 
 WORK = os.path.join(HERE, "work")
 OUT = os.path.join(HERE, "output")
@@ -118,12 +118,20 @@ def get_segment(m, cfg, tag, streamer="", info=None):
             if getattr(e, "cut", None):
                 cut, a, notes = e.cut
                 e.prepared = (cut, [b for t, b in (chat or []) if start + a <= t <= start + a + before + after + 8]
-                              or m.messages, notes)
+                              or m.messages, with_chat(notes, chat, start + a))
             raise
         msgs = [b for t, b in (chat or []) if start + a <= t <= start + a + before + after + 8] or m.messages
-        return cut, msgs, notes
+        return cut, msgs, with_chat(notes, chat, start + a)
     print(f"  the stream's VOD is gone, using clip {m.clip_id} itself")
     return judge_clip(m, seg, cfg, streamer, info)
+
+
+def with_chat(notes, chat, cut_start):
+    """Add the chat, timed in seconds from the start of the Short, for the
+    chat burst at the payoff (chat the engine already downloaded)."""
+    if not chat:
+        return notes
+    return dict(notes, chat=[(round(t - cut_start, 2), b) for t, b in chat if t >= cut_start - 2])
 
 
 def judge_clip(m, seg, cfg, streamer, info):
@@ -146,7 +154,8 @@ def judge_clip(m, seg, cfg, streamer, info):
         return seg, [], {}
 
 
-def run_one(s, m, cfg, state, dry_run=False, slot=None, require_claude=False, prepared=None):
+def run_one(s, m, cfg, state, dry_run=False, slot=None, require_claude=False, prepared=None, min_score=None,
+            fast=False):
     """Make (and unless dry_run, post) the Short for moment `m`. `prepared` is
     (video, chat lines, notes) already judged and cut, e.g. the first spike
     posted as the fallback, so it isn't downloaded or judged again."""
@@ -156,7 +165,8 @@ def run_one(s, m, cfg, state, dry_run=False, slot=None, require_claude=False, pr
     recent = list(dict.fromkeys(recent))
     info = {"streamer": s["name"], "channel": cfg["channel_name"], "clip_title": m.title,
             "recent_titles": recent,
-            "forced_layout": s.get("layout") or (cfg.get("layout", {}) or {}).get("force") or s.get("cam")}
+            "forced_layout": s.get("layout") or (cfg.get("layout", {}) or {}).get("force") or s.get("cam"),
+            "live": bool(fast)}
     seg, msgs, notes = prepared or get_segment(m, cfg, tag, streamer=s["name"], info=info)
     out, meta = pipeline.make_short(s, seg, msgs, cfg, tag, OUT, WORK, clip_title=m.title, notes=notes,
                                     recent=recent, recent_hooks=ai.recent_titles(state, field="hook", n=25))
@@ -167,6 +177,10 @@ def run_one(s, m, cfg, state, dry_run=False, slot=None, require_claude=False, pr
     if require_claude and notes.get("score") is None and not dry_run:
         print("  Not uploading: Claude didn't watch and rate this moment (live.post is 'claude').")
         dry_run = True
+    if min_score is not None and not dry_run and (notes.get("score") is None or notes["score"] < min_score):
+        print(f"  Not uploading: this streamer already has a Short today, and an extra live one needs "
+              f"Claude's viral score {min_score:g}+ (live.fast_min_score); it got {notes.get('score')}.")
+        dry_run = True
 
     video_id = None
     if not dry_run:
@@ -176,7 +190,9 @@ def run_one(s, m, cfg, state, dry_run=False, slot=None, require_claude=False, pr
             if wait > 0:
                 print(f"  waiting {wait / 60:.0f} min to post at {slot:%H:%M} UTC")
                 time.sleep(wait)
-        video_id = youtube.upload(out, meta, privacy=cfg.get("privacy", "public"))
+        # count this upload before deciding: the like must leave quota for the day's other uploads
+        probe = {"posted": state["posted"] + [{"video_id": "pending", "quota_day": quota_day()}]}
+        video_id = youtube.upload(out, meta, privacy=cfg.get("privacy", "public"), like_it=like_fits(probe, cfg))
         print(f"  uploaded: https://youtube.com/shorts/{video_id}")
         st.mark_posted(state, s["name"], m, video_id, meta, slot=slot, quota_day=quota_day(),
                        extra={"layout": meta.get("layout"), "hook": meta.get("hook"),
@@ -185,7 +201,9 @@ def run_one(s, m, cfg, state, dry_run=False, slot=None, require_claude=False, pr
                               "fallback": bool(notes.get("fallback")),
                               "summary": ai.short(notes.get("summary", ""), 200),
                               "judged_by": notes.get("how", ""),
-                              "written_by": meta.get("written_by", "built-in")})
+                              "written_by": meta.get("written_by", "built-in"),
+                              "liked": bool(meta.pop("liked", False)),
+                              **({"fast": True} if fast else {})})
     return out
 
 
@@ -202,9 +220,22 @@ def clip_live(args, cfg, state):
     if need_claude and post and not ai.available(cfg, "edit"):
         print("live.post is 'claude' but Claude isn't available right now: making the video without posting.")
         post = False
+    fast = bool(lcfg.get("fast_lane", False))
+    extra_min = None
     if post and s["name"] in done_today(state, cfg):
-        print(f"{s['name']} already has a Short today. Nothing to do.")
-        return
+        if not fast:
+            print(f"{s['name']} already has a Short today. Nothing to do.")
+            return
+        if fast_today(state, cfg) >= int(lcfg.get("fast_max_per_day", 2)):
+            print(f"{s['name']} already has a Short today and today's extra live Shorts "
+                  f"(live.fast_max_per_day) are used up. Nothing to do.")
+            return
+        if not ai.available(cfg, "edit"):
+            print(f"{s['name']} already has a Short today and Claude can't rate this one. Nothing to do.")
+            return
+        extra_min = float(lcfg.get("fast_min_score", 7.5))
+        print(f"{s['name']} already has a Short today, but the fast lane is on: posting this one too "
+              f"if Claude rates it {extra_min:g}+.")
     if post and posted_today(state) >= cfg.get("max_uploads_per_day", 6):
         print("Already posted today's maximum (YouTube's daily upload quota). Nothing to do.")
         return
@@ -224,7 +255,7 @@ def clip_live(args, cfg, state):
                created_at=datetime.now(timezone.utc).isoformat(timespec="seconds"))
     print(f"Live moment from the watcher: {s['name']}, {args.rate or '?'} chats/min per 1,000 viewers")
     try:
-        run_one(s, m, cfg, state, dry_run=not post, require_claude=need_claude)
+        run_one(s, m, cfg, state, dry_run=not post, require_claude=need_claude, min_score=extra_min, fast=fast)
     except safety.Unsafe as e:
         print(f"Not posting this moment: {e}. The watcher will signal the next one.")
         return

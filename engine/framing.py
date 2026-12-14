@@ -10,6 +10,9 @@ Layouts (drawn by editor.py):
   cam   - one tall panel of the camera (Just Chatting / IRL), following the
           streamer's face as they move around.
   game  - no camera: one panel of the stream, following the action.
+  duo   - two people (Claude says the moment is a call / collab / raid / a
+          guest in the room, and layout.find_guest sees the other face): the
+          streamer's camera on top, the other person below.
 
 Following the action: frames are sampled 4 times a second. In each, the spots
 that changed most since the last sample (things moving, explosions, a car)
@@ -190,6 +193,8 @@ def expr(keys, idx):
 
 def choose_mode(lay, samples, cfg, override=None):
     """Which layout fits this clip."""
+    if override == "duo" and lay.get("guest"):
+        return "duo", "two-person moment: the streamer on top, the other person below"
     if override in ("split", "pip", "cam", "game"):
         return override, "set in config"
     allowed = set(cfg.get("allowed", ["split", "pip", "cam", "game"]))
@@ -245,7 +250,18 @@ def plan(video, lay, cfg=None, override=None):
         x, y, w, h = lay_mod.crop_box(dict(lay, mode="split"), aspect)
         crops[name] = {"w": w, "h": h, "x": str(x), "y": str(y), "src_w": w, "lift": lay.get("dark", False)}
 
-    if mode == "split":
+    def around(name, face, aspect):
+        x, y, w, h = lay_mod.face_crop(size, face, aspect)
+        crops[name] = {"w": w, "h": h, "x": str(x), "y": str(y), "src_w": w, "lift": lay.get("dark", False)}
+
+    if mode == "duo":
+        aspect = boxes["cam"][2] / boxes["cam"][3]
+        if lay.get("cam") and lay["mode"] == "split":
+            static("cam", aspect)
+        else:
+            around("cam", lay["face"], aspect)
+        around("guest", lay["guest"], boxes["guest"][2] / boxes["guest"][3])
+    elif mode == "split":
         static("cam", boxes["cam"][2] / boxes["cam"][3])
         z = float(cfg.get("game_zoom", 1.0))
         if z > 1.0:
