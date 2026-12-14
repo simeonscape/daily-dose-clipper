@@ -87,7 +87,36 @@ def like_fits(state, cfg, when=None):
     most = len(enabled_streamers(cfg)) + (int(lcfg.get("fast_max_per_day", 2)) if lcfg.get("fast_lane") else 0)
     most = min(int(cfg.get("max_uploads_per_day", 6)), most)
     still = max(0, most - len(mine))
-    return used + LIKE_UNITS + still * UPLOAD_UNITS <= DAILY_UNITS - 50     # 50 spare for small calls
+    return used + LIKE_UNITS + still * UPLOAD_UNITS <= DAILY_UNITS - SPARE_UNITS
+
+
+SPARE_UNITS = 50           # kept free for small calls (stats, rivals)
+
+
+def scheduled_left(state, cfg, when=None):
+    """Scheduled slots of this quota day that still have to post: not filled
+    yet and not long past (a slot more than LATE old won't run any more),
+    capped by the streamers who don't have a Short yet today."""
+    now = when or datetime.now(timezone.utc)
+    today = quota_day(now)
+    filled = {p["slot"] for p in state["posted"] if p.get("slot") and p.get("video_id")}
+    open_slots = [t for t in slot_times(cfg, now)
+                  if quota_day(t) == today and t >= now - LATE and t.isoformat() not in filled]
+    waiting = len(enabled_streamers(cfg)) - len(done_today(state, cfg, now))
+    return min(len(open_slots), max(0, waiting))
+
+
+def fast_fits(state, cfg, when=None):
+    """Quota reserve for live.fast_lane: the scheduled Shorts always come first.
+    A fast-lane Short may upload only if, after it, YouTube's quota still has
+    room for every scheduled slot left today (upload + first comment, 1,650
+    each), on top of what the day has already used (uploads and likes).
+    The fast Short itself costs 1,650; its like is decided afterwards by like_fits."""
+    today = quota_day(when)
+    mine = [p for p in state["posted"] if p.get("video_id") and p.get("quota_day", p.get("day")) == today]
+    used = len(mine) * UPLOAD_UNITS + sum(1 for p in mine if p.get("liked")) * LIKE_UNITS
+    need = used + UPLOAD_UNITS + scheduled_left(state, cfg, when) * UPLOAD_UNITS
+    return need <= DAILY_UNITS - SPARE_UNITS
 
 
 def enabled_streamers(cfg):
