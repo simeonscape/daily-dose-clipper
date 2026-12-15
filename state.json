@@ -298,6 +298,9 @@
     ],
     "2958269581": [
       12996.06
+    ],
+    "2959053073": [
+      696.73
     ]
   },
   "posted": [
@@ -3114,6 +3117,39 @@
       "judged_by": "Claude (viral 3.4/10 = hook 4, reaction 4, clarity 3, emotion 3, share 3, confidence 0.3)",
       "written_by": "claude",
       "liked": true
+    },
+    {
+      "streamer": "TypicalGamer",
+      "moment": "2959053073",
+      "t": 696.73,
+      "score": 869,
+      "viral": 0.5779,
+      "source": "clips",
+      "video_id": "sAeDL6-IQQo",
+      "title": "TypicalGamer picks a side and instantly denies it",
+      "clip_title": "TG supports Doom",
+      "clip_ids": [
+        "ConfidentFurtivePigeonDerp-K8FOsz2kLHo6Lvf_"
+      ],
+      "day": "2026-12-15",
+      "at": "2026-12-15T20:34:19+00:00",
+      "slot": "2026-12-15T20:00:00+00:00",
+      "quota_day": "2026-12-15",
+      "layout": "split",
+      "hook": "HE SAID WHAT HE SAID",
+      "viral_score": 3.6,
+      "factors": {
+        "hook": 4,
+        "reaction": 4,
+        "clarity": 4,
+        "emotion": 3,
+        "share": 3
+      },
+      "fallback": true,
+      "summary": "TypicalGamer counts down to pick Doom or the Avengers, says the wrong side, then denies it when called out and someone says to clip it.",
+      "judged_by": "Claude (viral 3.6/10 = hook 4, reaction 4, clarity 4, emotion 3, share 3, confidence 0.3)",
+      "written_by": "claude",
+      "liked": true
     }
   ],
   "used_clips": [
@@ -3270,7 +3306,8 @@
     "PrettiestCulturedStrawberryBCouch-RaEeX9VNv-djvQUp",
     "ZanyVictoriousEchidnaGivePLZ-evKulR1qBTklbMtV",
     "FamousTemperedShrewDatBoi-skjSmo7xrjtaGnXl",
-    "SquareDependableKittenFunRun-D7EMvypm6Bhye1hN"
+    "SquareDependableKittenFunRun-D7EMvypm6Bhye1hN",
+    "ConfidentFurtivePigeonDerp-K8FOsz2kLHo6Lvf_"
   ],
   "rejected": [
     {
@@ -3478,6 +3515,24 @@
       "score": 4.0,
       "why": "Movie scene, tiny facecam, no real streamer reaction",
       "clip_title": "Wolverine uses his powers \ud83d\udc4f",
+      "day": "2026-12-15"
+    },
+    {
+      "streamer": "TypicalGamer",
+      "moment": "2959053073",
+      "t": 407.1,
+      "score": 2.8,
+      "why": "Calm narration, no real reaction or payoff, just stream intro talk.",
+      "clip_title": "Join the Stream Now",
+      "day": "2026-12-15"
+    },
+    {
+      "streamer": "TypicalGamer",
+      "moment": "2959053073",
+      "t": 2057.95,
+      "score": 2.4,
+      "why": "Calm game explanation, tiny facecam, needs Fortnite knowledge, no payoff",
+      "clip_title": "New Bounties",
       "day": "2026-12-15"
     }
   ]

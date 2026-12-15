@@ -19,7 +19,7 @@
   "2026-12-12": 15,
   "2026-12-13": 12,
   "2026-12-14": 14,
-  "2026-12-15": 3
+  "2026-12-15": 6
  },
  "cache": {
   "7e3d454baa45af0e073e": {
@@ -1073,6 +1073,99 @@
     "guest": "",
     "layout": "pip"
    }
+  },
+  "72d4d797c45b455f4e2b": {
+   "day": "2026-12-15",
+   "task": "edit",
+   "result": {
+    "start": 8,
+    "end": 22,
+    "peak": 19,
+    "what_happened": "TypicalGamer counts down to pick Doom or the Avengers, says the wrong side, then denies it when called out and someone says to clip it.",
+    "confidence": 0.3,
+    "factors": {
+     "hook": 4,
+     "reaction": 4,
+     "clarity": 4,
+     "emotion": 3,
+     "share": 3
+    },
+    "why_score": "Mild banter, small face-cam, game-knowledge joke, low energy",
+    "title": "TypicalGamer picks a side and instantly denies it",
+    "hook": "HE SAID WHAT HE SAID",
+    "about": "TypicalGamer is asked to choose Doom or the Avengers, then denies what he just said.",
+    "first_comment": "Did he say Doom or Avengers? 👀",
+    "key_words": [
+     "Avengers",
+     "clip"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "split"
+   }
+  },
+  "644d2f07b6dd512a9b33": {
+   "day": "2026-12-15",
+   "task": "edit",
+   "result": {
+    "start": 8,
+    "end": 23,
+    "peak": 14,
+    "what_happened": "TypicalGamer sits on a green couch at an Avengers premiere set, showing off the all-green real-life setting while narrating that it's no CGI or green screen.",
+    "confidence": 0.25,
+    "factors": {
+     "hook": 3,
+     "reaction": 3,
+     "clarity": 4,
+     "emotion": 2,
+     "share": 2
+    },
+    "why_score": "Calm narration, no real reaction or payoff, just stream intro talk.",
+    "title": "TypicalGamer streams from a real-life green set at Avengers premiere",
+    "hook": "NO CGI NO GREEN SCREEN",
+    "about": "TypicalGamer shows the all-green Avengers premiere set and says it's real life, not a green screen.",
+    "first_comment": "Is this the best stream setup you've ever seen?",
+    "key_words": [
+     "real life",
+     "no CGI"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "cam"
+   }
+  },
+  "48303c9fd8aab8b9ff10": {
+   "day": "2026-12-15",
+   "task": "edit",
+   "result": {
+    "start": 0,
+    "end": 28,
+    "peak": 25,
+    "what_happened": "TypicalGamer explains Fortnite Reload's new duel bounty system where you fight for Doom or the Avengers, with calm gameplay and no real reaction.",
+    "confidence": 0.2,
+    "factors": {
+     "hook": 3,
+     "reaction": 2,
+     "clarity": 3,
+     "emotion": 2,
+     "share": 2
+    },
+    "why_score": "Calm game explanation, tiny facecam, needs Fortnite knowledge, no payoff",
+    "title": "TypicalGamer shows Fortnite's new Doom vs Avengers duels",
+    "hook": "FORTNITE JUST CHANGED EVERYTHING",
+    "about": "Streamer explains the new Fortnite Reload duel bounty system.",
+    "first_comment": "Would you fight for Doom or the Avengers?",
+    "key_words": [
+     "duel",
+     "Avengers"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "pip"
+   }
   }
  },
  "templates": {
@@ -1195,5 +1288,5 @@
   "text": "- Second 1 has sound or action: a scream, shocked line, or visible chaos. Cut all greetings and warm-up; start on the line or just before it.\n- Target 20-40 s, ideally 24-30 s. Never go over 45 s: 45-60 s Shorts average 55 views.\n- One clear payoff with the streamer's face visible reacting. Prefer full-cam or split layouts with the face large; avoid tiny face-cam pip or gameplay-only.\n- Real-life surprises win: a fail, someone barging in, a big announcement, a hotel/door incident, a meltdown, a prank.\n- A stranger must get it with zero context. Skip inside jokes, chat drama, skin/case/trading talk, and game-knowledge moments.\n- Quotable, bold lines and big emotion (rage, shock, crying laughing) score high. Mumbled or vague moments like 'Wwww', 'best output' or 'double dih' score low.\n- Prefer Jynxzi and Kai Cenat moments; for TypicalGamer, ohnepixel and CaseOh require a clearly stronger moment than usual.\n- End 2-3 s after the reaction peaks. No trailing silence or chat reading.\n- Loud chat alone is a 4. Sexual, hateful, violent-for-shock or copyrighted-music moments score low.\n- Prefer clips whose payoff is understandable from the title alone, e.g. 'Kid tries to get in Jynxzi's hotel room'.",
   "learned": "Short (under 30 s), context-free clips with a big face reaction from Jynxzi or Kai Cenat get many times more views than long or niche clips, and 45-60 s clips and TypicalGamer clips almost always flo…"
  },
- "auth_ok": "2026-12-15T00:26:15+00:00"
+ "auth_ok": "2026-12-15T20:32:20+00:00"
 }
