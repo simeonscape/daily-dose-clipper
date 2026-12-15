@@ -18,7 +18,8 @@
   "2026-12-11": 16,
   "2026-12-12": 15,
   "2026-12-13": 12,
-  "2026-12-14": 14
+  "2026-12-14": 14,
+  "2026-12-15": 3
  },
  "cache": {
   "7e3d454baa45af0e073e": {
@@ -980,6 +981,98 @@
     "guest": "",
     "layout": "split"
    }
+  },
+  "f038169d99b90420e417": {
+   "day": "2026-12-15",
+   "task": "edit",
+   "result": {
+    "start": 3,
+    "end": 29,
+    "peak": 12,
+    "what_happened": "Kai Cenat opens a silver case with a Tether-branded item inside, says they brought it just for him, and shows it off while talking calmly.",
+    "confidence": 0.3,
+    "factors": {
+     "hook": 4,
+     "reaction": 4,
+     "clarity": 3,
+     "emotion": 3,
+     "share": 3
+    },
+    "why_score": "Calm unboxing talk, unclear context, no big reaction or payoff",
+    "title": "Kai Cenat gets a mysterious silver case just for him",
+    "hook": "THEY BROUGHT THIS JUST FOR ME",
+    "about": "Kai Cenat opens a silver case that was brought to his stream and reacts with excitement.",
+    "first_comment": "What do you think is inside Kai's silver case?",
+    "key_words": [
+     "gosh",
+     "Tether",
+     "touch"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "cam"
+   }
+  },
+  "8c80b30bdee0dcec4c2e": {
+   "day": "2026-12-15",
+   "task": "edit",
+   "result": {
+    "start": 0,
+    "end": 28,
+    "peak": 24,
+    "what_happened": "Kai Cenat watches the Avengers assemble scene from the Marvel movie on stream with silent reactions, ending on Loki, while the facecam is a tiny corner pip.",
+    "confidence": 0.3,
+    "factors": {
+     "hook": 4,
+     "reaction": 3,
+     "clarity": 4,
+     "emotion": 3,
+     "share": 3
+    },
+    "why_score": "Silent movie footage, tiny facecam, no speech or chat reaction",
+    "title": "Kai Cenat rewatches the Avengers assemble scene live",
+    "hook": "AVENGERS ASSEMBLE",
+    "about": "Kai watches the Avengers lineup scene from the movie in silence with a small facecam.",
+    "first_comment": "Which Avenger moment gives you the most aura?",
+    "key_words": [],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "pip"
+   }
+  },
+  "378fadd97f0f290843e8": {
+   "day": "2026-12-15",
+   "task": "edit",
+   "result": {
+    "start": 0,
+    "end": 28,
+    "peak": 16,
+    "what_happened": "Kai Cenat watches an X-Men Origins Wolverine bar scene where Wolverine holds claws to a man's throat and a bartender yells 'Get out of my bar, freak!' while aiming a shotgun.",
+    "confidence": 0.35,
+    "factors": {
+     "hook": 6,
+     "reaction": 2,
+     "clarity": 5,
+     "emotion": 4,
+     "share": 3
+    },
+    "why_score": "Movie scene, tiny facecam, no real streamer reaction",
+    "title": "Kai Cenat watches Wolverine's bar scene go wrong",
+    "hook": "WOLVERINE VS THE WHOLE BAR",
+    "about": "Kai watches Wolverine's claws come out in a tense bar scene from the movie.",
+    "first_comment": "Is Wolverine the best X-Men character?",
+    "key_words": [
+     "Get",
+     "out",
+     "freak"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "pip"
+   }
   }
  },
  "templates": {
@@ -1102,5 +1195,5 @@
   "text": "- Second 1 has sound or action: a scream, shocked line, or visible chaos. Cut all greetings and warm-up; start on the line or just before it.\n- Target 20-40 s, ideally 24-30 s. Never go over 45 s: 45-60 s Shorts average 55 views.\n- One clear payoff with the streamer's face visible reacting. Prefer full-cam or split layouts with the face large; avoid tiny face-cam pip or gameplay-only.\n- Real-life surprises win: a fail, someone barging in, a big announcement, a hotel/door incident, a meltdown, a prank.\n- A stranger must get it with zero context. Skip inside jokes, chat drama, skin/case/trading talk, and game-knowledge moments.\n- Quotable, bold lines and big emotion (rage, shock, crying laughing) score high. Mumbled or vague moments like 'Wwww', 'best output' or 'double dih' score low.\n- Prefer Jynxzi and Kai Cenat moments; for TypicalGamer, ohnepixel and CaseOh require a clearly stronger moment than usual.\n- End 2-3 s after the reaction peaks. No trailing silence or chat reading.\n- Loud chat alone is a 4. Sexual, hateful, violent-for-shock or copyrighted-music moments score low.\n- Prefer clips whose payoff is understandable from the title alone, e.g. 'Kid tries to get in Jynxzi's hotel room'.",
   "learned": "Short (under 30 s), context-free clips with a big face reaction from Jynxzi or Kai Cenat get many times more views than long or niche clips, and 45-60 s clips and TypicalGamer clips almost always flo…"
  },
- "auth_ok": "2026-12-14T22:19:47+00:00"
+ "auth_ok": "2026-12-15T00:26:15+00:00"
 }

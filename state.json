@@ -253,7 +253,8 @@
       13133.48
     ],
     "2954217358": [
-      7486.53
+      7486.53,
+      756.93
     ],
     "2949545136": [
       64746.0,
@@ -3080,6 +3081,39 @@
       "judged_by": "Claude (viral 6.0/10 = hook 6, reaction 6, clarity 7, emotion 6, share 5, confidence 0.6)",
       "written_by": "claude",
       "liked": true
+    },
+    {
+      "streamer": "Kai Cenat",
+      "moment": "2954217358",
+      "t": 756.93,
+      "score": 14489,
+      "viral": 0.3727,
+      "source": "clips",
+      "video_id": "xfba5ncLWU4",
+      "title": "Kai Cenat gets a mysterious silver case just for him",
+      "clip_title": "kai makes history",
+      "clip_ids": [
+        "SquareDependableKittenFunRun-D7EMvypm6Bhye1hN"
+      ],
+      "day": "2026-12-15",
+      "at": "2026-12-15T00:28:43+00:00",
+      "slot": "2026-12-15T00:00:00+00:00",
+      "quota_day": "2026-12-14",
+      "layout": "cam",
+      "hook": "THEY BROUGHT THIS JUST FOR ME",
+      "viral_score": 3.4,
+      "factors": {
+        "hook": 4,
+        "reaction": 4,
+        "clarity": 3,
+        "emotion": 3,
+        "share": 3
+      },
+      "fallback": true,
+      "summary": "Kai Cenat opens a silver case with a Tether-branded item inside, says they brought it just for him, and shows it off while talking calmly.",
+      "judged_by": "Claude (viral 3.4/10 = hook 4, reaction 4, clarity 3, emotion 3, share 3, confidence 0.3)",
+      "written_by": "claude",
+      "liked": true
     }
   ],
   "used_clips": [
@@ -3235,7 +3269,8 @@
     "ObservantBumblingWolverineSwiftRage-onobuhLo8TegA3SG",
     "PrettiestCulturedStrawberryBCouch-RaEeX9VNv-djvQUp",
     "ZanyVictoriousEchidnaGivePLZ-evKulR1qBTklbMtV",
-    "FamousTemperedShrewDatBoi-skjSmo7xrjtaGnXl"
+    "FamousTemperedShrewDatBoi-skjSmo7xrjtaGnXl",
+    "SquareDependableKittenFunRun-D7EMvypm6Bhye1hN"
   ],
   "rejected": [
     {
@@ -3426,6 +3461,24 @@
       "why": "Mumbled joke, tiny facecam, gameplay-heavy, weak payoff for strangers.",
       "clip_title": "LMAOOO AYOO\ud83d\ude02\ud83d\ude02\ud83e\udd23\ud83e\udd23",
       "day": "2026-12-14"
+    },
+    {
+      "streamer": "Kai Cenat",
+      "moment": "2954743322",
+      "t": 7004.93,
+      "score": 3.4,
+      "why": "Silent movie footage, tiny facecam, no speech or chat reaction",
+      "clip_title": "Avengers Aura",
+      "day": "2026-12-15"
+    },
+    {
+      "streamer": "Kai Cenat",
+      "moment": "2954217358",
+      "t": 2624.29,
+      "score": 4.0,
+      "why": "Movie scene, tiny facecam, no real streamer reaction",
+      "clip_title": "Wolverine uses his powers \ud83d\udc4f",
+      "day": "2026-12-15"
     }
   ]
 }
