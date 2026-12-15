@@ -301,6 +301,9 @@
     ],
     "2959053073": [
       696.73
+    ],
+    "2956458034": [
+      2463.96
     ]
   },
   "posted": [
@@ -3150,6 +3153,39 @@
       "judged_by": "Claude (viral 3.6/10 = hook 4, reaction 4, clarity 4, emotion 3, share 3, confidence 0.3)",
       "written_by": "claude",
       "liked": true
+    },
+    {
+      "streamer": "ohnepixel",
+      "moment": "2956458034",
+      "t": 2463.96,
+      "score": 1023,
+      "viral": 0.3397,
+      "source": "clips",
+      "video_id": "ltixdHviI4Y",
+      "title": "NiKo shows up in ohnepixel's chat mid-match",
+      "clip_title": "niko in ohne chat",
+      "clip_ids": [
+        "RelentlessSpineyKoupreyBleedPurple-_VB_eC8z5HObQkfC"
+      ],
+      "day": "2026-12-15",
+      "at": "2026-12-15T22:35:36+00:00",
+      "slot": "2026-12-15T22:00:00+00:00",
+      "quota_day": "2026-12-15",
+      "layout": "pip",
+      "hook": "NIKO IS IN THE CHAT",
+      "viral_score": 3.2,
+      "factors": {
+        "hook": 4,
+        "reaction": 3,
+        "clarity": 3,
+        "emotion": 3,
+        "share": 3
+      },
+      "fallback": true,
+      "summary": "While watching a CS2 match, ohnepixel notices NiKo is in his chat, greets him, and NiKo replies that he's watching and cheering for Hunter.",
+      "judged_by": "Claude (viral 3.2/10 = hook 4, reaction 3, clarity 3, emotion 3, share 3, confidence 0.35)",
+      "written_by": "claude",
+      "liked": false
     }
   ],
   "used_clips": [
@@ -3307,7 +3343,8 @@
     "ZanyVictoriousEchidnaGivePLZ-evKulR1qBTklbMtV",
     "FamousTemperedShrewDatBoi-skjSmo7xrjtaGnXl",
     "SquareDependableKittenFunRun-D7EMvypm6Bhye1hN",
-    "ConfidentFurtivePigeonDerp-K8FOsz2kLHo6Lvf_"
+    "ConfidentFurtivePigeonDerp-K8FOsz2kLHo6Lvf_",
+    "RelentlessSpineyKoupreyBleedPurple-_VB_eC8z5HObQkfC"
   ],
   "rejected": [
     {
@@ -3533,6 +3570,24 @@
       "score": 2.4,
       "why": "Calm game explanation, tiny facecam, needs Fortnite knowledge, no payoff",
       "clip_title": "New Bounties",
+      "day": "2026-12-15"
+    },
+    {
+      "streamer": "ohnepixel",
+      "moment": "2957503924",
+      "t": 1006.0,
+      "score": 4.0,
+      "why": "Mild banter, calm reactions, no big payoff, small face",
+      "clip_title": "ohnepixel old pictures 2017",
+      "day": "2026-12-15"
+    },
+    {
+      "streamer": "ohnepixel",
+      "moment": "2954578303",
+      "t": 1685.0,
+      "score": 4.8,
+      "why": "Good reaction but needs CS game context, mumbled lead-up, tiny facecam",
+      "clip_title": "1v3",
       "day": "2026-12-15"
     }
   ]

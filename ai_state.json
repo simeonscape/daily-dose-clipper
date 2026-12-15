@@ -19,7 +19,7 @@
   "2026-12-12": 15,
   "2026-12-13": 12,
   "2026-12-14": 14,
-  "2026-12-15": 6
+  "2026-12-15": 9
  },
  "cache": {
   "7e3d454baa45af0e073e": {
@@ -1166,6 +1166,101 @@
     "guest": "",
     "layout": "pip"
    }
+  },
+  "5879486571d8a3c6aa02": {
+   "day": "2026-12-15",
+   "task": "edit",
+   "result": {
+    "start": 10,
+    "end": 36,
+    "peak": 18,
+    "what_happened": "While watching a CS2 match, ohnepixel notices NiKo is in his chat, greets him, and NiKo replies that he's watching and cheering for Hunter.",
+    "confidence": 0.35,
+    "factors": {
+     "hook": 4,
+     "reaction": 3,
+     "clarity": 3,
+     "emotion": 3,
+     "share": 3
+    },
+    "why_score": "Calm talking, game-specific, tiny facecam, no big reaction",
+    "title": "NiKo shows up in ohnepixel's chat mid-match",
+    "hook": "NIKO IS IN THE CHAT",
+    "about": "ohnepixel spots NiKo in his chat during the G2 vs NAVI semifinal and NiKo replies.",
+    "first_comment": "Would you expect a pro to hang out in a streamer's chat?",
+    "key_words": [
+     "Niko",
+     "chat",
+     "watching"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "pip"
+   }
+  },
+  "1dcef26240c96cb4dff9": {
+   "day": "2026-12-15",
+   "task": "edit",
+   "result": {
+    "start": 4,
+    "end": 34,
+    "peak": 24,
+    "what_happened": "ohnepixel shows old embarrassing photos of himself eating ramen and jokes about how different he looked years ago, comparing his 2017 pictures to now.",
+    "confidence": 0.35,
+    "factors": {
+     "hook": 4,
+     "reaction": 4,
+     "clarity": 5,
+     "emotion": 4,
+     "share": 3
+    },
+    "why_score": "Mild banter, calm reactions, no big payoff, small face",
+    "title": "ohnepixel roasts his own old photos from years ago",
+    "hook": "HE SHOWS HIS OLD PHOTOS",
+    "about": "ohnepixel shows chat his old photos and ramen-eating picture, joking he doesn't look like that anymore.",
+    "first_comment": "Did ohnepixel change more than you expected?",
+    "key_words": [
+     "ramen",
+     "fire"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "split"
+   }
+  },
+  "cfde405cd0067b13ea81": {
+   "day": "2026-12-15",
+   "task": "edit",
+   "result": {
+    "start": 8,
+    "end": 29,
+    "peak": 22,
+    "what_happened": "ohnepixel watches G2 player Krimbo in a CS2 major quarterfinal try a 1v3 clutch, and when it succeeds he throws his arms up and yells in disbelief.",
+    "confidence": 0.5,
+    "factors": {
+     "hook": 4,
+     "reaction": 6,
+     "clarity": 4,
+     "emotion": 6,
+     "share": 4
+    },
+    "why_score": "Good reaction but needs CS game context, mumbled lead-up, tiny facecam",
+    "title": "ohnepixel can't believe this insane 1v3 clutch",
+    "hook": "IMPOSSIBLE CLUTCH GOES WRONG",
+    "about": "ohnepixel watches a CS major 1v3 clutch and explodes when it works.",
+    "first_comment": "Is this the best clutch you've ever seen?",
+    "key_words": [
+     "impossible",
+     "serious",
+     "fucking"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "split"
+   }
   }
  },
  "templates": {
@@ -1288,5 +1383,5 @@
   "text": "- Second 1 has sound or action: a scream, shocked line, or visible chaos. Cut all greetings and warm-up; start on the line or just before it.\n- Target 20-40 s, ideally 24-30 s. Never go over 45 s: 45-60 s Shorts average 55 views.\n- One clear payoff with the streamer's face visible reacting. Prefer full-cam or split layouts with the face large; avoid tiny face-cam pip or gameplay-only.\n- Real-life surprises win: a fail, someone barging in, a big announcement, a hotel/door incident, a meltdown, a prank.\n- A stranger must get it with zero context. Skip inside jokes, chat drama, skin/case/trading talk, and game-knowledge moments.\n- Quotable, bold lines and big emotion (rage, shock, crying laughing) score high. Mumbled or vague moments like 'Wwww', 'best output' or 'double dih' score low.\n- Prefer Jynxzi and Kai Cenat moments; for TypicalGamer, ohnepixel and CaseOh require a clearly stronger moment than usual.\n- End 2-3 s after the reaction peaks. No trailing silence or chat reading.\n- Loud chat alone is a 4. Sexual, hateful, violent-for-shock or copyrighted-music moments score low.\n- Prefer clips whose payoff is understandable from the title alone, e.g. 'Kid tries to get in Jynxzi's hotel room'.",
   "learned": "Short (under 30 s), context-free clips with a big face reaction from Jynxzi or Kai Cenat get many times more views than long or niche clips, and 45-60 s clips and TypicalGamer clips almost always flo…"
  },
- "auth_ok": "2026-12-15T20:32:20+00:00"
+ "auth_ok": "2026-12-15T22:31:26+00:00"
 }
