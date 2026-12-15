@@ -240,9 +240,13 @@ live:
   # selling point; Claude may say so in the title), if Claude rates it at
   # least fast_min_score, up to fast_max_per_day extra Shorts a day. They count
   # toward max_uploads_per_day, so a busy day can leave the last slot empty.
-  fast_lane: false
+  fast_lane: true
   fast_min_score: 7.5
   fast_max_per_day: 2
+  # Quota reserve: the scheduled Shorts always come first. A fast-lane Short
+  # uploads only if, after it, YouTube's 10,000 units a day still cover every
+  # scheduled slot left today (1,650 each: upload + first comment), on top of
+  # the day's uploads and likes so far. Otherwise it is skipped (see slots.fast_fits).
 
 # video_quality: leave out for the best (source) quality, or e.g. 720p60
 whisper_model: small   # tiny / base / small / medium (bigger = better subtitles, slower)

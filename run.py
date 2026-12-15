@@ -48,7 +48,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "engine"))
 import ai, judge, moments, pipeline, safety, spikes, twitch  # noqa: E402
 import state as st  # noqa: E402
-from slots import done_today, enabled_streamers, fast_today, like_fits, posted_today, quota_day  # noqa: E402
+from slots import done_today, enabled_streamers, fast_fits, fast_today, like_fits, posted_today, quota_day  # noqa: E402
 
 WORK = os.path.join(HERE, "work")
 OUT = os.path.join(HERE, "output")
@@ -181,6 +181,9 @@ def run_one(s, m, cfg, state, dry_run=False, slot=None, require_claude=False, pr
         print(f"  Not uploading: this streamer already has a Short today, and an extra live one needs "
               f"Claude's viral score {min_score:g}+ (live.fast_min_score); it got {notes.get('score')}.")
         dry_run = True
+    if min_score is not None and not dry_run and not fast_fits(state, cfg):
+        print("  Not uploading: the fast lane never takes quota the scheduled Shorts still need today.")
+        dry_run = True
 
     video_id = None
     if not dry_run:
@@ -232,6 +235,10 @@ def clip_live(args, cfg, state):
             return
         if not ai.available(cfg, "edit"):
             print(f"{s['name']} already has a Short today and Claude can't rate this one. Nothing to do.")
+            return
+        if not fast_fits(state, cfg):
+            print(f"{s['name']} already has a Short today, but the rest of today's YouTube quota is reserved "
+                  f"for the scheduled Shorts still to post. Skipping the fast lane for this moment.")
             return
         extra_min = float(lcfg.get("fast_min_score", 7.5))
         print(f"{s['name']} already has a Short today, but the fast lane is on: posting this one too "

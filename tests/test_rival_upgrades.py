@@ -4,7 +4,7 @@ effects, the two-cam layout and the live fast lane. Run: python -m pytest tests
 import os
 import subprocess
 import sys
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 import numpy as np
 import pytest
@@ -191,7 +191,7 @@ def test_weekday_slots_inside_3_to_8_pm():
     for hm in cfg["post_times"]:
         h, m = (int(x) for x in hm.split(":"))
         assert 15 <= h <= 20 and m == 0
-    assert cfg["live"]["fast_lane"] is False
+    assert cfg["live"]["fast_lane"] is True
 
 
 def test_chat_scrolls_three_at_a_time():
@@ -256,3 +256,36 @@ def test_upload_likes_the_video(monkeypatch, tmp_path):
     calls.clear()
     youtube.upload("x.mp4", meta, like_it=False)
     assert not any(c[0] == "rate" for c in calls) and not meta["liked"]
+
+
+def test_fast_lane_keeps_quota_for_scheduled_slots():
+    import slots
+    cfg = {"post_timezone": "America/New_York", "post_times": ["15:00", "16:00", "17:00", "18:00", "19:00"],
+           "post_times_weekend": ["15:00", "16:00", "17:00", "18:00", "19:00"], "max_uploads_per_day": 6,
+           "streamers": [{"name": str(i), "login": str(i)} for i in range(5)],
+           "live": {"fast_lane": True, "fast_max_per_day": 2}}
+    noon = datetime(2026, 12, 15, 17, 0, tzinfo=timezone.utc)          # 12:00 ET / 09:00 PT, before every slot
+    day = slots.quota_day(noon)
+    slot_at = lambda h: (datetime(2026, 12, 15, tzinfo=timezone.utc) + timedelta(hours=h + 5)).isoformat()   # ET -> UTC in winter
+    post = lambda i, h, liked=False: {"video_id": str(i), "streamer": str(i), "quota_day": day, "liked": liked,
+                                      "slot": slot_at(h), "at": noon.isoformat()}
+    assert slots.scheduled_left({"posted": []}, cfg, noon) == 5
+    # nothing posted yet: 1,650 (fast) + 5 x 1,650 = 9,900 fits the 9,950 budget... but the fast Short's
+    # streamer must be one who is done, so the reserve only counts streamers still waiting
+    fast = {"video_id": "f", "streamer": "0", "quota_day": day, "liked": False, "at": noon.isoformat(), "fast": True}
+    assert slots.fast_fits({"posted": []}, cfg, noon)
+    # one scheduled posted and liked (1,700): 1,700 + 1,650 + 4 x 1,650 = 9,950 -> fits exactly
+    one = {"posted": [post(0, 15, True)]}
+    assert slots.fast_fits(one, cfg, noon) and slots.scheduled_left(one, cfg, noon) == 4
+    # every scheduled Short so far liked and one fast Short already up: a 2nd fast would eat a scheduled slot
+    two = {"posted": [post(0, 15, True), post(1, 16, True), fast]}
+    assert slots.scheduled_left(two, cfg, noon) == 3
+    assert not slots.fast_fits(two, cfg, noon)       # 1,700 x 2 + 1,650 + 1,650 + 3 x 1,650 = 12,000
+    # a scheduled slot that is long past (missed) no longer holds quota back
+    late = datetime(2026, 12, 15, 22, 30, tzinfo=timezone.utc)         # 17:30 ET: 15:00, 16:00 are gone, 17:00 is within the late grace
+    assert slots.scheduled_left({"posted": []}, cfg, late) == 3
+    # all 5 scheduled already posted: the 6th (fast) fits only if no like ate its room
+    full = {"posted": [post(i, 15 + i, False) for i in range(5)]}
+    assert slots.fast_fits(full, cfg, late) is True        # 5 x 1,650 + 1,650 = 9,900
+    full = {"posted": [post(i, 15 + i, True) for i in range(5)]}
+    assert slots.fast_fits(full, cfg, late) is False       # 5 x 1,700 + 1,650 = 10,150
