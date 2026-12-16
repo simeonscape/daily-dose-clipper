@@ -19,7 +19,8 @@
   "2026-12-12": 15,
   "2026-12-13": 12,
   "2026-12-14": 14,
-  "2026-12-15": 9
+  "2026-12-15": 9,
+  "2026-12-16": 3
  },
  "cache": {
   "7e3d454baa45af0e073e": {
@@ -1261,6 +1262,99 @@
     "guest": "",
     "layout": "split"
    }
+  },
+  "301f3d8182e95f9a91ec": {
+   "day": "2026-12-16",
+   "task": "edit",
+   "result": {
+    "start": 46,
+    "end": 70,
+    "peak": 61,
+    "what_happened": "CaseOh gets labeled 'well rounded' by a gaming quiz, takes a photo of it, then is offended by the first matchup in the next round.",
+    "confidence": 0.4,
+    "factors": {
+     "hook": 4,
+     "reaction": 4,
+     "clarity": 5,
+     "emotion": 4,
+     "share": 4
+    },
+    "why_score": "Mild reaction, tiny facecam, game-specific context, no big peak",
+    "title": "CaseOh gets a very specific label from his game results",
+    "hook": "THEY LABELED HIM WHAT?",
+    "about": "CaseOh is called 'well rounded' by a game ranking quiz, then reacts to a harsh matchup.",
+    "first_comment": "Would you call CaseOh well rounded, or something else?",
+    "key_words": [
+     "well rounded",
+     "serious"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "split"
+   }
+  },
+  "d69b458fb85512ed5453": {
+   "day": "2026-12-16",
+   "task": "edit",
+   "result": {
+    "start": 60,
+    "end": 83,
+    "peak": 66,
+    "what_happened": "CaseOh plays a clip of mousetraps snapping and says it sounds like Chris's belt hitting him, then jokes about the traps already being set.",
+    "confidence": 0.5,
+    "factors": {
+     "hook": 5,
+     "reaction": 5,
+     "clarity": 5,
+     "emotion": 6,
+     "share": 5
+    },
+    "why_score": "Funny belt joke, but needs Chris context and face is small",
+    "title": "CaseOh says mousetraps sound exactly like Chris's belt",
+    "hook": "THAT SOUND THOUGH",
+    "about": "CaseOh shows a mousetrap video and compares the snapping to Chris's belt.",
+    "first_comment": "Does this sound like a belt or a mousetrap to you?",
+    "key_words": [
+     "belt",
+     "mouse",
+     "traps"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": ""
+   }
+  },
+  "ddc388c48ac2d1a97677": {
+   "day": "2026-12-16",
+   "task": "edit",
+   "result": {
+    "start": 3,
+    "end": 30,
+    "peak": 24,
+    "what_happened": "CaseOh watches a video of a belt sound like mousetraps, jokes about Chris's belt, then teases Chris mid-bit, 'what'd you say? No, I'm playing'.",
+    "confidence": 0.3,
+    "factors": {
+     "hook": 5,
+     "reaction": 4,
+     "clarity": 4,
+     "emotion": 4,
+     "share": 3
+    },
+    "why_score": "Inside jokes about Chris, tiny face-cam, mild humor, no clear payoff",
+    "title": "CaseOh says mousetraps sound like Chris's belt",
+    "hook": "THAT SOUND IS CHRIS'S BELT",
+    "about": "CaseOh reacts to a clip joking that a mousetrap sound is like Chris's belt, then jokes with Chris.",
+    "first_comment": "Would you survive a belt sound like that?",
+    "key_words": [
+     "mouse",
+     "traps",
+     "belt"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": ""
+   }
   }
  },
  "templates": {
@@ -1383,5 +1477,5 @@
   "text": "- Second 1 has sound or action: a scream, shocked line, or visible chaos. Cut all greetings and warm-up; start on the line or just before it.\n- Target 20-40 s, ideally 24-30 s. Never go over 45 s: 45-60 s Shorts average 55 views.\n- One clear payoff with the streamer's face visible reacting. Prefer full-cam or split layouts with the face large; avoid tiny face-cam pip or gameplay-only.\n- Real-life surprises win: a fail, someone barging in, a big announcement, a hotel/door incident, a meltdown, a prank.\n- A stranger must get it with zero context. Skip inside jokes, chat drama, skin/case/trading talk, and game-knowledge moments.\n- Quotable, bold lines and big emotion (rage, shock, crying laughing) score high. Mumbled or vague moments like 'Wwww', 'best output' or 'double dih' score low.\n- Prefer Jynxzi and Kai Cenat moments; for TypicalGamer, ohnepixel and CaseOh require a clearly stronger moment than usual.\n- End 2-3 s after the reaction peaks. No trailing silence or chat reading.\n- Loud chat alone is a 4. Sexual, hateful, violent-for-shock or copyrighted-music moments score low.\n- Prefer clips whose payoff is understandable from the title alone, e.g. 'Kid tries to get in Jynxzi's hotel room'.",
   "learned": "Short (under 30 s), context-free clips with a big face reaction from Jynxzi or Kai Cenat get many times more views than long or niche clips, and 45-60 s clips and TypicalGamer clips almost always flo…"
  },
- "auth_ok": "2026-12-15T22:31:26+00:00"
+ "auth_ok": "2026-12-16T00:26:21+00:00"
 }
