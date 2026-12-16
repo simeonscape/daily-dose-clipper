@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T17:29:44+00:00",
+  "updated": "2026-12-16T18:08:15+00:00",
   "timezone": "America/New_York",
   "today": "2026-12-16",
   "post_times": [
@@ -15,9 +15,9 @@
     "handle": "@daiiydoseofstreamers",
     "thumbnail": "https://yt3.ggpht.com/Uu6O8X3IEwHtJjxxFUBu73TnciuhwBZyfExiINoKdZ390SkOebQybjR8oGgx3DWCYJLi56u-_2w=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/channel/UCi-m2DxOpVMscZFNbVjfibg",
-    "subscribers": 30,
+    "subscribers": 31,
     "subscribers_hidden": false,
-    "views": 102526,
+    "views": 102910,
     "views_youtube_total": 98764,
     "videos": 133
   },
@@ -45,7 +45,7 @@
       "url": "https://youtube.com/shorts/ltixdHviI4Y",
       "privacy": "public",
       "duration": "PT25S",
-      "views": 3332,
+      "views": 3417,
       "likes": 24,
       "comments": 2,
       "streamer": "ohnepixel",
@@ -59,8 +59,8 @@
       "url": "https://youtube.com/shorts/sAeDL6-IQQo",
       "privacy": "public",
       "duration": "PT19S",
-      "views": 9925,
-      "likes": 152,
+      "views": 10224,
+      "likes": 161,
       "comments": 7,
       "streamer": "TypicalGamer",
       "day": "2026-12-15"
@@ -172,7 +172,7 @@
       "privacy": "public",
       "duration": "PT9S",
       "views": 1419,
-      "likes": 6,
+      "likes": 7,
       "comments": 2,
       "streamer": "ohnepixel",
       "day": "2026-12-13"
