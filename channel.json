@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T19:14:14+00:00",
+  "updated": "2026-12-16T20:00:36+00:00",
   "timezone": "America/New_York",
   "today": "2026-12-16",
   "post_times": [
@@ -17,12 +17,41 @@
     "url": "https://www.youtube.com/channel/UCi-m2DxOpVMscZFNbVjfibg",
     "subscribers": 31,
     "subscribers_hidden": false,
-    "views": 103886,
+    "views": 104385,
     "views_youtube_total": 98764,
-    "videos": 133
+    "videos": 134
   },
-  "today_videos": [],
+  "today_videos": [
+    {
+      "id": "kX9kssN8vyQ",
+      "title": "Jynxzi loses it after one chess blunder",
+      "published": "2026-12-16T20:00:20Z",
+      "thumbnail": "https://i.ytimg.com/vi/kX9kssN8vyQ/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/kX9kssN8vyQ",
+      "privacy": "public",
+      "duration": "PT28S",
+      "views": 0,
+      "likes": 1,
+      "comments": 1,
+      "streamer": null,
+      "day": "2026-12-16"
+    }
+  ],
   "recent": [
+    {
+      "id": "kX9kssN8vyQ",
+      "title": "Jynxzi loses it after one chess blunder",
+      "published": "2026-12-16T20:00:20Z",
+      "thumbnail": "https://i.ytimg.com/vi/kX9kssN8vyQ/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/kX9kssN8vyQ",
+      "privacy": "public",
+      "duration": "PT28S",
+      "views": 0,
+      "likes": 1,
+      "comments": 1,
+      "streamer": null,
+      "day": "2026-12-16"
+    },
     {
       "id": "celY3BwJkhA",
       "title": "CaseOh gets a very specific label from his game results",
@@ -45,7 +74,7 @@
       "url": "https://youtube.com/shorts/ltixdHviI4Y",
       "privacy": "public",
       "duration": "PT25S",
-      "views": 3578,
+      "views": 3632,
       "likes": 24,
       "comments": 2,
       "streamer": "ohnepixel",
@@ -59,9 +88,9 @@
       "url": "https://youtube.com/shorts/sAeDL6-IQQo",
       "privacy": "public",
       "duration": "PT19S",
-      "views": 10896,
-      "likes": 162,
-      "comments": 7,
+      "views": 11345,
+      "likes": 166,
+      "comments": 8,
       "streamer": "TypicalGamer",
       "day": "2026-12-15"
     },
@@ -73,8 +102,8 @@
       "url": "https://youtube.com/shorts/xfba5ncLWU4",
       "privacy": "public",
       "duration": "PT26S",
-      "views": 1534,
-      "likes": 20,
+      "views": 1548,
+      "likes": 19,
       "comments": 1,
       "streamer": "Kai Cenat",
       "day": "2026-12-14"
@@ -101,7 +130,7 @@
       "url": "https://youtube.com/shorts/YBISNt6ZVC8",
       "privacy": "public",
       "duration": "PT30S",
-      "views": 3608,
+      "views": 3643,
       "likes": 29,
       "comments": 2,
       "streamer": "ohnepixel",
@@ -143,7 +172,7 @@
       "url": "https://youtube.com/shorts/JcKHnn7LsiQ",
       "privacy": "public",
       "duration": "PT33S",
-      "views": 1689,
+      "views": 1644,
       "likes": 30,
       "comments": 1,
       "streamer": "Kai Cenat",
@@ -172,7 +201,7 @@
       "privacy": "public",
       "duration": "PT9S",
       "views": 1419,
-      "likes": 7,
+      "likes": 6,
       "comments": 2,
       "streamer": "ohnepixel",
       "day": "2026-12-13"
@@ -185,7 +214,7 @@
       "url": "https://youtube.com/shorts/t6uJf9HoKgE",
       "privacy": "public",
       "duration": "PT20S",
-      "views": 1234,
+      "views": 1232,
       "likes": 10,
       "comments": 1,
       "streamer": "TypicalGamer",
@@ -241,7 +270,7 @@
       "url": "https://youtube.com/shorts/1WV7prgLyXg",
       "privacy": "public",
       "duration": "PT26S",
-      "views": 493,
+      "views": 487,
       "likes": 2,
       "comments": 1,
       "streamer": "ohnepixel",
@@ -287,20 +316,6 @@
       "likes": 51,
       "comments": 5,
       "streamer": "Jynxzi",
-      "day": "2026-12-11"
-    },
-    {
-      "id": "-WbPhRKbA24",
-      "title": "IM DEAD 🤣🤣😂😂 (CaseOh)",
-      "published": "2026-12-11T22:00:29Z",
-      "thumbnail": "https://i.ytimg.com/vi/-WbPhRKbA24/mqdefault.jpg",
-      "url": "https://youtube.com/shorts/-WbPhRKbA24",
-      "privacy": "public",
-      "duration": "PT29S",
-      "views": 2378,
-      "likes": 25,
-      "comments": 1,
-      "streamer": "CaseOh",
       "day": "2026-12-11"
     }
   ]
