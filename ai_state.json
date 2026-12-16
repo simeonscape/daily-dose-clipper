@@ -20,7 +20,7 @@
   "2026-12-13": 12,
   "2026-12-14": 14,
   "2026-12-15": 9,
-  "2026-12-16": 7
+  "2026-12-16": 13
  },
  "cache": {
   "7e3d454baa45af0e073e": {
@@ -1479,6 +1479,192 @@
     "duo": false,
     "guest": ""
    }
+  },
+  "2aa2da34ff73e7df0d94": {
+   "day": "2026-12-16",
+   "task": "edit",
+   "result": {
+    "start": 9,
+    "end": 33,
+    "peak": 26,
+    "what_happened": "After a Windows blue screen crash scare, TypicalGamer excitedly counts down and activates his Fortnite Pirate Token, celebrating with arms raised as the shop starts plundering.",
+    "confidence": 0.4,
+    "factors": {
+     "hook": 5,
+     "reaction": 5,
+     "clarity": 4,
+     "emotion": 4,
+     "share": 3
+    },
+    "why_score": "Blue screen scare then game-specific token activation; mild hype, needs Fortnite knowledge",
+    "title": "TypicalGamer's PC crashes right before the big countdown",
+    "hook": "HIS PC JUST CRASHED",
+    "about": "A blue screen scare gives way to TypicalGamer counting down and activating his Fortnite Pirate Token.",
+    "first_comment": "Would you have panicked at that blue screen too?",
+    "key_words": [
+     "WHAT?!",
+     "BANG!"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "split"
+   }
+  },
+  "cd2aa59274dab6fdb5c4": {
+   "day": "2026-12-16",
+   "task": "edit",
+   "result": {
+    "start": 2,
+    "end": 29,
+    "peak": 15,
+    "what_happened": "TypicalGamer wanders a gun store in a game, chatting about what people are saying and calling a gun interesting, with no real payoff.",
+    "confidence": 0.3,
+    "factors": {
+     "hook": 3,
+     "reaction": 2,
+     "clarity": 3,
+     "emotion": 2,
+     "share": 2
+    },
+    "why_score": "Calm talking, tiny facecam, no clear payoff or reaction",
+    "title": "TypicalGamer browses a gun store and gets curious",
+    "hook": "WHAT IS THIS GUN",
+    "about": "TypicalGamer explores an in-game gun shop and comments on an interesting weapon.",
+    "first_comment": "Pistol or AR: which would you pick?",
+    "key_words": [
+     "Interesting",
+     "gun"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "pip"
+   }
+  },
+  "a7e2d1b16f2823b50cd9": {
+   "day": "2026-12-16",
+   "task": "edit",
+   "result": {
+    "start": 5,
+    "end": 31,
+    "peak": 14,
+    "what_happened": "In GTA 6, TypicalGamer tackles a motorcyclist off his bike with a suplex, brags 'you call me the suplex god', then steals the bike and rides off.",
+    "confidence": 0.5,
+    "factors": {
+     "hook": 6,
+     "reaction": 5,
+     "clarity": 7,
+     "emotion": 5,
+     "share": 5
+    },
+    "why_score": "Chaotic GTA 6 suplex is clear, but reaction is modest",
+    "title": "TypicalGamer suplexes a biker off his motorcycle in GTA 6",
+    "hook": "HE SUPLEXED A BIKER",
+    "about": "TypicalGamer body-slams a motorcyclist in GTA 6 and steals the bike, declaring himself the suplex god.",
+    "first_comment": "Would you steal the bike or just walk away?",
+    "key_words": [
+     "suplex",
+     "God"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "split"
+   }
+  },
+  "873749571c64065f4bb3": {
+   "day": "2026-12-16",
+   "task": "edit",
+   "result": {
+    "start": 0,
+    "end": 29,
+    "peak": 24,
+    "what_happened": "ohnepixel watches a CS2 pro match with a G2 vs NIP round, celebrates a gifted-subs moment, and then cheers as an AWP play lands at the end.",
+    "confidence": 0.25,
+    "factors": {
+     "hook": 4,
+     "reaction": 4,
+     "clarity": 3,
+     "emotion": 4,
+     "share": 3
+    },
+    "why_score": "Game-knowledge moment, tiny facecam, mumbled lines, no clear payoff.",
+    "title": "ohnepixel gets hyped watching a G2 vs NIP AWP play",
+    "hook": "HE CAN'T BELIEVE THIS ROUND",
+    "about": "ohnepixel cheers on a CS2 pro match round ending with an AWP shot.",
+    "first_comment": "Would you have taken that AWP shot?",
+    "key_words": [
+     "Let's go"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "split"
+   }
+  },
+  "4d1e4f2ca573630a42d5": {
+   "day": "2026-12-16",
+   "task": "edit",
+   "result": {
+    "start": 12,
+    "end": 40,
+    "peak": 33,
+    "what_happened": "ohnepixel shows a low-quality video of a fishing trip in Ecuador and tells a story about being taken out to sea at 4 a.m. by a stranger he met at a bar.",
+    "confidence": 0.3,
+    "factors": {
+     "hook": 4,
+     "reaction": 4,
+     "clarity": 5,
+     "emotion": 3,
+     "share": 3
+    },
+    "why_score": "Calm storytelling, no clear payoff or big reaction",
+    "title": "ohnepixel's 4 a.m. boat trip with a stranger in Ecuador",
+    "hook": "THIS GUY TOOK US OUT AT 4 AM",
+    "about": "ohnepixel tells how a stranger he met at a bar took him two hours out to sea to fish.",
+    "first_comment": "Would you go two hours out to sea with a stranger?",
+    "key_words": [
+     "4",
+     "a.m.",
+     "crazy"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "split"
+   }
+  },
+  "a709459879591bb1f9f6": {
+   "day": "2026-12-16",
+   "task": "edit",
+   "result": {
+    "start": 3,
+    "end": 19,
+    "peak": 11,
+    "what_happened": "ohnepixel, watching a CS2 Major match from the crowd with the score tied 6-6 in a paused game, chats about seeing the Mac 10 three times and wonders if it was a sign, then comments on CT Mirage.",
+    "confidence": 0.2,
+    "factors": {
+     "hook": 3,
+     "reaction": 2,
+     "clarity": 3,
+     "emotion": 2,
+     "share": 2
+    },
+    "why_score": "Calm talk, game-specific banter, no real reaction or payoff",
+    "title": "ohnepixel sees the same Mac 10 three times at PGL",
+    "hook": "WAS THAT A SIGN?",
+    "about": "ohnepixel at a PGL match talks about seeing the Mac 10 three times and CT Mirage.",
+    "first_comment": "Do you believe in signs during a match?",
+    "key_words": [
+     "Mac 10",
+     "sign"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "split"
+   }
   }
  },
  "templates": {
@@ -1601,5 +1787,5 @@
   "text": "- Second 1 has sound or action: a scream, shocked line, or visible chaos. Cut all greetings and warm-up; start on the line or just before it.\n- Target 20-40 s, ideally 24-30 s. Never go over 45 s: 45-60 s Shorts average 55 views.\n- One clear payoff with the streamer's face visible reacting. Prefer full-cam or split layouts with the face large; avoid tiny face-cam pip or gameplay-only.\n- Real-life surprises win: a fail, someone barging in, a big announcement, a hotel/door incident, a meltdown, a prank.\n- A stranger must get it with zero context. Skip inside jokes, chat drama, skin/case/trading talk, and game-knowledge moments.\n- Quotable, bold lines and big emotion (rage, shock, crying laughing) score high. Mumbled or vague moments like 'Wwww', 'best output' or 'double dih' score low.\n- Prefer Jynxzi and Kai Cenat moments; for TypicalGamer, ohnepixel and CaseOh require a clearly stronger moment than usual.\n- End 2-3 s after the reaction peaks. No trailing silence or chat reading.\n- Loud chat alone is a 4. Sexual, hateful, violent-for-shock or copyrighted-music moments score low.\n- Prefer clips whose payoff is understandable from the title alone, e.g. 'Kid tries to get in Jynxzi's hotel room'.",
   "learned": "Short (under 30 s), context-free clips with a big face reaction from Jynxzi or Kai Cenat get many times more views than long or niche clips, and 45-60 s clips and TypicalGamer clips almost always flo…"
  },
- "auth_ok": "2026-12-16T20:09:18+00:00"
+ "auth_ok": "2026-12-16T22:05:17+00:00"
 }

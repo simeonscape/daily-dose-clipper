@@ -261,7 +261,8 @@
       77513.06
     ],
     "2954578303": [
-      217.0
+      217.0,
+      1869.0
     ],
     "2955323009": [
       11950.0,
@@ -313,6 +314,9 @@
     ],
     "2959980078": [
       1437.0
+    ],
+    "2959874630": [
+      2052.67
     ]
   },
   "posted": [
@@ -3294,6 +3298,72 @@
       "judged_by": "Claude (viral 4.0/10 = hook 4, reaction 5, clarity 4, emotion 4, share 3, confidence 0.4)",
       "written_by": "claude",
       "liked": false
+    },
+    {
+      "streamer": "TypicalGamer",
+      "moment": "2959874630",
+      "t": 2052.67,
+      "score": 316,
+      "viral": 0.3068,
+      "source": "clips",
+      "video_id": "dDx03iMUAtc",
+      "title": "TypicalGamer's PC crashes right before the big countdown",
+      "clip_title": "Typical Gamer claims his Pirate Token!",
+      "clip_ids": [
+        "TameFragileEggnogNomNom-q1baewcILs4nilxh"
+      ],
+      "day": "2026-12-16",
+      "at": "2026-12-16T22:00:02+00:00",
+      "slot": "2026-12-16T22:00:00+00:00",
+      "quota_day": "2026-12-16",
+      "layout": "split",
+      "hook": "HIS PC JUST CRASHED",
+      "viral_score": 4.2,
+      "factors": {
+        "hook": 5,
+        "reaction": 5,
+        "clarity": 4,
+        "emotion": 4,
+        "share": 3
+      },
+      "fallback": true,
+      "summary": "After a Windows blue screen crash scare, TypicalGamer excitedly counts down and activates his Fortnite Pirate Token, celebrating with arms raised as the shop starts plundering.",
+      "judged_by": "Claude (viral 4.2/10 = hook 5, reaction 5, clarity 4, emotion 4, share 3, confidence 0.4)",
+      "written_by": "claude",
+      "liked": false
+    },
+    {
+      "streamer": "ohnepixel",
+      "moment": "2954578303",
+      "t": 1869.0,
+      "score": 914,
+      "viral": 0.3047,
+      "source": "clips",
+      "video_id": "E7FqwJlELrI",
+      "title": "ohnepixel gets hyped watching a G2 vs NIP AWP play",
+      "clip_title": "10 GIFTED",
+      "clip_ids": [
+        "AliveKathishGoblinM4xHeh-nRcsKcdgkSzEhHQq"
+      ],
+      "day": "2026-12-16",
+      "at": "2026-12-16T23:00:02+00:00",
+      "slot": "2026-12-16T23:00:00+00:00",
+      "quota_day": "2026-12-16",
+      "layout": "split",
+      "hook": "HE CAN'T BELIEVE THIS ROUND",
+      "viral_score": 3.6,
+      "factors": {
+        "hook": 4,
+        "reaction": 4,
+        "clarity": 3,
+        "emotion": 4,
+        "share": 3
+      },
+      "fallback": true,
+      "summary": "ohnepixel watches a CS2 pro match with a G2 vs NIP round, celebrates a gifted-subs moment, and then cheers as an AWP play lands at the end.",
+      "judged_by": "Claude (viral 3.6/10 = hook 4, reaction 4, clarity 3, emotion 4, share 3, confidence 0.25)",
+      "written_by": "claude",
+      "liked": false
     }
   ],
   "used_clips": [
@@ -3455,7 +3525,9 @@
     "RelentlessSpineyKoupreyBleedPurple-_VB_eC8z5HObQkfC",
     "OnerousToughAirGuitarCurseLit-XIXlguaznwLpwBYL",
     "SmoothAggressiveWebKeepo-vohWsvpoT_dBAIqm",
-    "AdorablePricklyCaterpillarDatSheffy--3Dwzcsg8Ybw1wV7"
+    "AdorablePricklyCaterpillarDatSheffy--3Dwzcsg8Ybw1wV7",
+    "TameFragileEggnogNomNom-q1baewcILs4nilxh",
+    "AliveKathishGoblinM4xHeh-nRcsKcdgkSzEhHQq"
   ],
   "rejected": [
     {
@@ -3735,6 +3807,42 @@
       "score": 5.2,
       "why": "Fun celebration but mumbled lines, little context for strangers",
       "clip_title": "Marvel put Kai's actual height on his official S.H.I.E.L.D. ID",
+      "day": "2026-12-16"
+    },
+    {
+      "streamer": "TypicalGamer",
+      "moment": "2955313345",
+      "t": 1351.0,
+      "score": 2.4,
+      "why": "Calm talking, tiny facecam, no clear payoff or reaction",
+      "clip_title": "lmaoo",
+      "day": "2026-12-16"
+    },
+    {
+      "streamer": "TypicalGamer",
+      "moment": "2954344238",
+      "t": 24812.0,
+      "score": 5.6,
+      "why": "Chaotic GTA 6 suplex is clear, but reaction is modest",
+      "clip_title": "TypicalGamer GTA 6 moment",
+      "day": "2026-12-16"
+    },
+    {
+      "streamer": "ohnepixel",
+      "moment": "2957503924",
+      "t": 1097.0,
+      "score": 3.8,
+      "why": "Calm storytelling, no clear payoff or big reaction",
+      "clip_title": "fisher-fish-ecuador-story",
+      "day": "2026-12-16"
+    },
+    {
+      "streamer": "ohnepixel",
+      "moment": "2956458034",
+      "t": 2020.79,
+      "score": 2.4,
+      "why": "Calm talk, game-specific banter, no real reaction or payoff",
+      "clip_title": "mac10guy",
       "day": "2026-12-16"
     }
   ]
