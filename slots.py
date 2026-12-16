@@ -19,6 +19,10 @@ STATE = os.path.join(HERE, "state.json")
 
 EARLY = timedelta(minutes=80)   # start this long before a posting time, at most
 LATE = timedelta(minutes=45)    # if GitHub starts the run late, still post up to this long after
+# GitHub often starts the hourly run only every ~2 hours, so a slot with no run
+# near it would be lost. A missed slot is still posted (straight away) by the
+# next run up to this long after its time, oldest first.
+CATCHUP = timedelta(hours=3)
 
 
 def quota_day(when=None):
@@ -95,13 +99,13 @@ SPARE_UNITS = 50           # kept free for small calls (stats, rivals)
 
 def scheduled_left(state, cfg, when=None):
     """Scheduled slots of this quota day that still have to post: not filled
-    yet and not long past (a slot more than LATE old won't run any more),
+    yet and not long past (a slot more than CATCHUP old won't run any more),
     capped by the streamers who don't have a Short yet today."""
     now = when or datetime.now(timezone.utc)
     today = quota_day(now)
     filled = {p["slot"] for p in state["posted"] if p.get("slot") and p.get("video_id")}
     open_slots = [t for t in slot_times(cfg, now)
-                  if quota_day(t) == today and t >= now - LATE and t.isoformat() not in filled]
+                  if quota_day(t) == today and t >= now - CATCHUP and t.isoformat() not in filled]
     waiting = len(enabled_streamers(cfg)) - len(done_today(state, cfg, now))
     return min(len(open_slots), max(0, waiting))
 
@@ -145,12 +149,15 @@ def slot_times(cfg, now):
     return sorted(out)
 
 
-def due_slot(cfg, state, now=None):
-    """The posting time this run should fill, or None."""
+def due_slot(cfg, state, now=None, skip=()):
+    """The posting time this run should fill, or None: the oldest unfilled slot
+    from the last CATCHUP hours (a missed one is posted straight away) or the
+    next one within EARLY. `skip` holds slots this run already tried."""
     now = now or datetime.now(timezone.utc)
     filled = {p["slot"] for p in state["posted"] if p.get("slot") and p.get("video_id")}
+    filled |= set(skip)
     for t in slot_times(cfg, now):
-        if now - LATE <= t <= now + EARLY and t.isoformat() not in filled:
+        if now - CATCHUP <= t <= now + EARLY and t.isoformat() not in filled:
             names = {s["name"] for s in enabled_streamers(cfg)}
             if names and names <= done_today(state, cfg, t):
                 return None      # every streamer already has a Short that day (e.g. from live)
@@ -172,7 +179,8 @@ def load():
 
 if __name__ == "__main__":
     cfg, state = load()
-    t = due_slot(cfg, state)
+    skip = [x for x in os.environ.get("SKIP_SLOTS", "").split(",") if x]
+    t = due_slot(cfg, state, skip=skip)
     if t:
         print(t.isoformat())
     else:

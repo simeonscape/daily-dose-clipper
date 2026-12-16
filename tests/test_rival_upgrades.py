@@ -281,11 +281,36 @@ def test_fast_lane_keeps_quota_for_scheduled_slots():
     two = {"posted": [post(0, 15, True), post(1, 16, True), fast]}
     assert slots.scheduled_left(two, cfg, noon) == 3
     assert not slots.fast_fits(two, cfg, noon)       # 1,700 x 2 + 1,650 + 1,650 + 3 x 1,650 = 12,000
-    # a scheduled slot that is long past (missed) no longer holds quota back
-    late = datetime(2026, 12, 15, 22, 30, tzinfo=timezone.utc)         # 17:30 ET: 15:00, 16:00 are gone, 17:00 is within the late grace
-    assert slots.scheduled_left({"posted": []}, cfg, late) == 3
+    # a missed slot is still caught up for CATCHUP hours, so it keeps its quota
+    late = datetime(2026, 12, 15, 22, 30, tzinfo=timezone.utc)         # 17:30 ET: 15:00 and 16:00 missed but still caught up
+    assert slots.scheduled_left({"posted": []}, cfg, late) == 5
+    # only once a slot is more than CATCHUP old does it stop holding quota back
+    later = datetime(2026, 12, 16, 0, 30, tzinfo=timezone.utc)         # 19:30 ET: 15:00 and 16:00 are over 3 h old
+    assert slots.scheduled_left({"posted": []}, cfg, later) == 3
     # all 5 scheduled already posted: the 6th (fast) fits only if no like ate its room
     full = {"posted": [post(i, 15 + i, False) for i in range(5)]}
     assert slots.fast_fits(full, cfg, late) is True        # 5 x 1,650 + 1,650 = 9,900
     full = {"posted": [post(i, 15 + i, True) for i in range(5)]}
     assert slots.fast_fits(full, cfg, late) is False       # 5 x 1,700 + 1,650 = 10,150
+
+
+def test_missed_slot_is_caught_up():
+    """GitHub sometimes starts the hourly run only every ~2 hours (Dec 15:
+    runs at 20:26, 22:22, 00:20 UTC skipped the 16:00 and 18:00 ET slots).
+    A missed slot must still be posted by the next run, oldest first."""
+    import slots
+    cfg = {"post_timezone": "America/New_York", "post_times": ["15:00", "16:00", "17:00", "18:00", "19:00"],
+           "max_uploads_per_day": 6, "streamers": [{"name": str(i), "login": str(i)} for i in range(5)]}
+    at = lambda s: datetime.fromisoformat(s)
+    state = {"posted": [{"slot": "2026-12-15T20:00:00+00:00", "video_id": "a", "streamer": "0",
+                         "at": "2026-12-15T20:34:00+00:00"}]}
+    assert slots.due_slot(cfg, state, at("2026-12-15T22:22:00+00:00")).isoformat() == "2026-12-15T21:00:00+00:00"
+    state["posted"].append({"slot": "2026-12-15T21:00:00+00:00", "video_id": "b", "streamer": "1",
+                            "at": "2026-12-15T22:30:00+00:00"})
+    now = at("2026-12-15T22:31:00+00:00")
+    assert slots.due_slot(cfg, state, now).isoformat() == "2026-12-15T22:00:00+00:00"
+    # a slot this run already tried (and couldn't fill) is skipped, so the run moves on
+    assert slots.due_slot(cfg, state, now, skip=["2026-12-15T22:00:00+00:00"]).isoformat() == "2026-12-15T23:00:00+00:00"
+    # nothing due in the morning, and a slot over 3 hours old is given up
+    assert slots.due_slot(cfg, {"posted": []}, at("2026-12-15T12:00:00+00:00")) is None
+    assert slots.due_slot(cfg, {"posted": []}, at("2026-12-16T01:30:00+00:00")).isoformat() == "2026-12-15T23:00:00+00:00"

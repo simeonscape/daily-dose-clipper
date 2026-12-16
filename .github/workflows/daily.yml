@@ -121,12 +121,25 @@ jobs:
           TWITCHDOWNLOADER_CLI: ./TwitchDownloaderCLI
           PYTHONUNBUFFERED: "1"
         run: |
-          args="--slot ${{ needs.check.outputs.slot }}"
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             args="--clips ${{ inputs.clips }} --streamer ${{ inputs.streamer }}"
             [ "${{ inputs.dry_run }}" = "true" ] && args="$args --dry-run"
+            python run.py $args
+            exit 0
           fi
-          python run.py $args
+          # GitHub often starts this hourly run only every ~2 hours, so after
+          # posting, keep filling any other slot that is missed or coming up
+          # soon (slots.py decides), each slot tried once, while time allows.
+          slot="${{ needs.check.outputs.slot }}"
+          tried=""
+          status=0
+          while [ -n "$slot" ]; do
+            tried="$tried,$slot"
+            python run.py --slot "$slot" || status=$?
+            [ "$SECONDS" -gt 5400 ] && break     # leave room for one more Short before the 200-minute timeout
+            slot=$(SKIP_SLOTS="$tried" python slots.py 2>/dev/null || true)
+          done
+          exit $status
 
       - name: Keep the video as a download
         if: always()
