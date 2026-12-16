@@ -20,7 +20,7 @@
   "2026-12-13": 12,
   "2026-12-14": 14,
   "2026-12-15": 9,
-  "2026-12-16": 3
+  "2026-12-16": 7
  },
  "cache": {
   "7e3d454baa45af0e073e": {
@@ -1355,6 +1355,130 @@
     "duo": false,
     "guest": ""
    }
+  },
+  "271e3173793a62cf2bcf": {
+   "day": "2026-12-16",
+   "task": "edit",
+   "result": {
+    "start": 40,
+    "end": 69,
+    "peak": 46,
+    "what_happened": "Jynxzi realizes he just hung a piece in chess, screams and rages, then says he finally made a move and hung something again.",
+    "confidence": 0.55,
+    "factors": {
+     "hook": 6,
+     "reaction": 7,
+     "clarity": 6,
+     "emotion": 6,
+     "share": 5
+    },
+    "why_score": "Real chess rage, clear blunder, but facecam small and setup thin",
+    "title": "Jynxzi loses it after one chess blunder",
+    "hook": "OH NO HE HUNG IT",
+    "about": "Jynxzi blunders a piece in a chess game and rages.",
+    "first_comment": "Have you ever blundered this badly in chess?",
+    "key_words": [
+     "hung",
+     "Fuck",
+     "damn"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "split"
+   }
+  },
+  "13afde1943df5987a3bd": {
+   "day": "2026-12-16",
+   "task": "edit",
+   "result": {
+    "start": 0,
+    "end": 28,
+    "peak": 25,
+    "what_happened": "Kai Cenat tells a story about meeting someone dressed as Spider-Man who asked where he's from, and reacts with confusion when the answer is Queens instead of the Bronx.",
+    "confidence": 0.4,
+    "factors": {
+     "hook": 4,
+     "reaction": 5,
+     "clarity": 4,
+     "emotion": 4,
+     "share": 3
+    },
+    "why_score": "Story mid-telling, mumbled, needs context, moderate animated reaction",
+    "title": "Kai Cenat realizes who he's being asked about",
+    "hook": "WAIT HOLD ON WHAT",
+    "about": "Kai Cenat animatedly retells a Spider-Man exchange about being from the Bronx versus Queens.",
+    "first_comment": "Bronx or Queens: which Spider-Man is Kai?",
+    "key_words": [
+     "Queens",
+     "Bronx"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "split"
+   }
+  },
+  "260e9b9e7384cfdbf488": {
+   "day": "2026-12-16",
+   "task": "edit",
+   "result": {
+    "start": 35,
+    "end": 58,
+    "peak": 42,
+    "what_happened": "Kai Cenat opens a green box from Ray and pulls out a chrome watch, stunned, then asks how much it costs while the room reacts.",
+    "confidence": 0.6,
+    "factors": {
+     "hook": 5,
+     "reaction": 6,
+     "clarity": 6,
+     "emotion": 5,
+     "share": 4
+    },
+    "why_score": "Clear gift surprise, but reaction is mild and mumbled",
+    "title": "Kai Cenat opens a birthday box and can't believe what's inside",
+    "hook": "HE WASN'T EXPECTING THIS",
+    "about": "Kai Cenat opens a surprise birthday gift from Ray and finds a chrome watch.",
+    "first_comment": "What's the best gift you've ever gotten?",
+    "key_words": [
+     "Oh",
+     "how much"
+    ],
+    "message": null,
+    "duo": true,
+    "guest": "Ray",
+    "layout": "split"
+   }
+  },
+  "24abc9078ddc629cbdc0": {
+   "day": "2026-12-16",
+   "task": "edit",
+   "result": {
+    "start": 8,
+    "end": 38,
+    "peak": 24,
+    "what_happened": "Kai Cenat shows off his official Marvel S.H.I.E.L.D. agent ID, then jumps up and dances around celebrating before reading the ID number.",
+    "confidence": 0.5,
+    "factors": {
+     "hook": 5,
+     "reaction": 6,
+     "clarity": 5,
+     "emotion": 6,
+     "share": 4
+    },
+    "why_score": "Fun celebration but mumbled lines, little context for strangers",
+    "title": "Kai Cenat gets his own official S.H.I.E.L.D. agent ID",
+    "hook": "HE IS OFFICIALLY AN AGENT",
+    "about": "Kai shows his Marvel S.H.I.E.L.D. ID card and celebrates by dancing around his room.",
+    "first_comment": "Would you want your own Marvel agent ID?",
+    "key_words": [
+     "on the team",
+     "lit"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": ""
+   }
   }
  },
  "templates": {
@@ -1477,5 +1601,5 @@
   "text": "- Second 1 has sound or action: a scream, shocked line, or visible chaos. Cut all greetings and warm-up; start on the line or just before it.\n- Target 20-40 s, ideally 24-30 s. Never go over 45 s: 45-60 s Shorts average 55 views.\n- One clear payoff with the streamer's face visible reacting. Prefer full-cam or split layouts with the face large; avoid tiny face-cam pip or gameplay-only.\n- Real-life surprises win: a fail, someone barging in, a big announcement, a hotel/door incident, a meltdown, a prank.\n- A stranger must get it with zero context. Skip inside jokes, chat drama, skin/case/trading talk, and game-knowledge moments.\n- Quotable, bold lines and big emotion (rage, shock, crying laughing) score high. Mumbled or vague moments like 'Wwww', 'best output' or 'double dih' score low.\n- Prefer Jynxzi and Kai Cenat moments; for TypicalGamer, ohnepixel and CaseOh require a clearly stronger moment than usual.\n- End 2-3 s after the reaction peaks. No trailing silence or chat reading.\n- Loud chat alone is a 4. Sexual, hateful, violent-for-shock or copyrighted-music moments score low.\n- Prefer clips whose payoff is understandable from the title alone, e.g. 'Kid tries to get in Jynxzi's hotel room'.",
   "learned": "Short (under 30 s), context-free clips with a big face reaction from Jynxzi or Kai Cenat get many times more views than long or niche clips, and 45-60 s clips and TypicalGamer clips almost always flo…"
  },
- "auth_ok": "2026-12-16T00:26:21+00:00"
+ "auth_ok": "2026-12-16T20:09:18+00:00"
 }

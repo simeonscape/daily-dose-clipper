@@ -307,6 +307,12 @@
     ],
     "2959157269": [
       3603.35
+    ],
+    "2959698980": [
+      1896.0
+    ],
+    "2959980078": [
+      1437.0
     ]
   },
   "posted": [
@@ -3222,6 +3228,72 @@
       "judged_by": "Claude (viral 4.2/10 = hook 4, reaction 4, clarity 5, emotion 4, share 4, confidence 0.4)",
       "written_by": "claude",
       "liked": false
+    },
+    {
+      "streamer": "Jynxzi",
+      "moment": "2959698980",
+      "t": 1896.0,
+      "score": 1958,
+      "viral": 0.4267,
+      "source": "clips",
+      "video_id": "kX9kssN8vyQ",
+      "title": "Jynxzi loses it after one chess blunder",
+      "clip_title": "chess rage clip",
+      "clip_ids": [
+        "SmoothAggressiveWebKeepo-vohWsvpoT_dBAIqm"
+      ],
+      "day": "2026-12-16",
+      "at": "2026-12-16T20:00:02+00:00",
+      "slot": "2026-12-16T20:00:00+00:00",
+      "quota_day": "2026-12-16",
+      "layout": "split",
+      "hook": "OH NO HE HUNG IT",
+      "viral_score": 6.0,
+      "factors": {
+        "hook": 6,
+        "reaction": 7,
+        "clarity": 6,
+        "emotion": 6,
+        "share": 5
+      },
+      "fallback": false,
+      "summary": "Jynxzi realizes he just hung a piece in chess, screams and rages, then says he finally made a move and hung something again.",
+      "judged_by": "Claude (viral 6.0/10 = hook 6, reaction 7, clarity 6, emotion 6, share 5, confidence 0.55)",
+      "written_by": "claude",
+      "liked": true
+    },
+    {
+      "streamer": "Kai Cenat",
+      "moment": "2959980078",
+      "t": 1437.0,
+      "score": 5748,
+      "viral": 0.4014,
+      "source": "clips",
+      "video_id": "ziwwuTmuDE4",
+      "title": "Kai Cenat realizes who he's being asked about",
+      "clip_title": "rdj",
+      "clip_ids": [
+        "AdorablePricklyCaterpillarDatSheffy--3Dwzcsg8Ybw1wV7"
+      ],
+      "day": "2026-12-16",
+      "at": "2026-12-16T21:00:02+00:00",
+      "slot": "2026-12-16T21:00:00+00:00",
+      "quota_day": "2026-12-16",
+      "layout": "split",
+      "hook": "WAIT HOLD ON WHAT",
+      "viral_score": 4.0,
+      "factors": {
+        "hook": 4,
+        "reaction": 5,
+        "clarity": 4,
+        "emotion": 4,
+        "share": 3
+      },
+      "fallback": true,
+      "summary": "Kai Cenat tells a story about meeting someone dressed as Spider-Man who asked where he's from, and reacts with confusion when the answer is Queens instead of the Bronx.",
+      "judged_by": "Claude (viral 4.0/10 = hook 4, reaction 5, clarity 4, emotion 4, share 3, confidence 0.4)",
+      "written_by": "claude",
+      "liked": false
     }
   ],
   "used_clips": [
@@ -3381,7 +3453,9 @@
     "SquareDependableKittenFunRun-D7EMvypm6Bhye1hN",
     "ConfidentFurtivePigeonDerp-K8FOsz2kLHo6Lvf_",
     "RelentlessSpineyKoupreyBleedPurple-_VB_eC8z5HObQkfC",
-    "OnerousToughAirGuitarCurseLit-XIXlguaznwLpwBYL"
+    "OnerousToughAirGuitarCurseLit-XIXlguaznwLpwBYL",
+    "SmoothAggressiveWebKeepo-vohWsvpoT_dBAIqm",
+    "AdorablePricklyCaterpillarDatSheffy--3Dwzcsg8Ybw1wV7"
   ],
   "rejected": [
     {
@@ -3643,6 +3717,24 @@
       "score": 4.0,
       "why": "Inside jokes about Chris, tiny face-cam, mild humor, no clear payoff",
       "clip_title": "yupu",
+      "day": "2026-12-16"
+    },
+    {
+      "streamer": "Kai Cenat",
+      "moment": "2959980078",
+      "t": 16443.93,
+      "score": 5.2,
+      "why": "Clear gift surprise, but reaction is mild and mumbled",
+      "clip_title": "Ray's Birthday Gift To Kai",
+      "day": "2026-12-16"
+    },
+    {
+      "streamer": "Kai Cenat",
+      "moment": "2954217358",
+      "t": 25603.82,
+      "score": 5.2,
+      "why": "Fun celebration but mumbled lines, little context for strangers",
+      "clip_title": "Marvel put Kai's actual height on his official S.H.I.E.L.D. ID",
       "day": "2026-12-16"
     }
   ]
