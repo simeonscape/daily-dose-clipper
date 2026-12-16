@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T23:47:21+00:00",
+  "updated": "2026-12-16T01:02:48+00:00",
   "timezone": "America/New_York",
   "today": "2026-12-15",
   "post_times": [
@@ -15,13 +15,27 @@
     "handle": "@daiiydoseofstreamers",
     "thumbnail": "https://yt3.ggpht.com/Uu6O8X3IEwHtJjxxFUBu73TnciuhwBZyfExiINoKdZ390SkOebQybjR8oGgx3DWCYJLi56u-_2w=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/channel/UCi-m2DxOpVMscZFNbVjfibg",
-    "subscribers": 26,
+    "subscribers": 27,
     "subscribers_hidden": false,
-    "views": 88088,
+    "views": 89251,
     "views_youtube_total": 85150,
-    "videos": 132
+    "videos": 133
   },
   "today_videos": [
+    {
+      "id": "celY3BwJkhA",
+      "title": "CaseOh gets a very specific label from his game results",
+      "published": "2026-12-16T00:27:57Z",
+      "thumbnail": "https://i.ytimg.com/vi/celY3BwJkhA/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/celY3BwJkhA",
+      "privacy": "public",
+      "duration": "PT18S",
+      "views": 114,
+      "likes": 1,
+      "comments": 1,
+      "streamer": "CaseOh",
+      "day": "2026-12-15"
+    },
     {
       "id": "ltixdHviI4Y",
       "title": "NiKo shows up in ohnepixel's chat mid-match",
@@ -30,8 +44,8 @@
       "url": "https://youtube.com/shorts/ltixdHviI4Y",
       "privacy": "public",
       "duration": "PT25S",
-      "views": 104,
-      "likes": 1,
+      "views": 623,
+      "likes": 9,
       "comments": 1,
       "streamer": "ohnepixel",
       "day": "2026-12-15"
@@ -44,8 +58,8 @@
       "url": "https://youtube.com/shorts/sAeDL6-IQQo",
       "privacy": "public",
       "duration": "PT19S",
-      "views": 1098,
-      "likes": 19,
+      "views": 1490,
+      "likes": 22,
       "comments": 1,
       "streamer": "TypicalGamer",
       "day": "2026-12-15"
@@ -53,6 +67,20 @@
   ],
   "recent": [
     {
+      "id": "celY3BwJkhA",
+      "title": "CaseOh gets a very specific label from his game results",
+      "published": "2026-12-16T00:27:57Z",
+      "thumbnail": "https://i.ytimg.com/vi/celY3BwJkhA/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/celY3BwJkhA",
+      "privacy": "public",
+      "duration": "PT18S",
+      "views": 114,
+      "likes": 1,
+      "comments": 1,
+      "streamer": "CaseOh",
+      "day": "2026-12-15"
+    },
+    {
       "id": "ltixdHviI4Y",
       "title": "NiKo shows up in ohnepixel's chat mid-match",
       "published": "2026-12-15T22:35:56Z",
@@ -60,8 +88,8 @@
       "url": "https://youtube.com/shorts/ltixdHviI4Y",
       "privacy": "public",
       "duration": "PT25S",
-      "views": 104,
-      "likes": 1,
+      "views": 623,
+      "likes": 9,
       "comments": 1,
       "streamer": "ohnepixel",
       "day": "2026-12-15"
@@ -74,8 +102,8 @@
       "url": "https://youtube.com/shorts/sAeDL6-IQQo",
       "privacy": "public",
       "duration": "PT19S",
-      "views": 1098,
-      "likes": 19,
+      "views": 1490,
+      "likes": 22,
       "comments": 1,
       "streamer": "TypicalGamer",
       "day": "2026-12-15"
@@ -88,8 +116,8 @@
       "url": "https://youtube.com/shorts/xfba5ncLWU4",
       "privacy": "public",
       "duration": "PT26S",
-      "views": 1358,
-      "likes": 15,
+      "views": 1410,
+      "likes": 16,
       "comments": 1,
       "streamer": "Kai Cenat",
       "day": "2026-12-14"
@@ -116,7 +144,7 @@
       "url": "https://youtube.com/shorts/YBISNt6ZVC8",
       "privacy": "public",
       "duration": "PT30S",
-      "views": 2917,
+      "views": 2938,
       "likes": 27,
       "comments": 1,
       "streamer": "ohnepixel",
@@ -158,8 +186,8 @@
       "url": "https://youtube.com/shorts/JcKHnn7LsiQ",
       "privacy": "public",
       "duration": "PT33S",
-      "views": 1276,
-      "likes": 23,
+      "views": 1335,
+      "likes": 24,
       "comments": 1,
       "streamer": "Kai Cenat",
       "day": "2026-12-13"
@@ -256,7 +284,7 @@
       "url": "https://youtube.com/shorts/1WV7prgLyXg",
       "privacy": "public",
       "duration": "PT26S",
-      "views": 473,
+      "views": 477,
       "likes": 1,
       "comments": 1,
       "streamer": "ohnepixel",
@@ -270,7 +298,7 @@
       "url": "https://youtube.com/shorts/R5fCDbNxA1I",
       "privacy": "public",
       "duration": "PT36S",
-      "views": 1898,
+      "views": 1900,
       "likes": 26,
       "comments": 2,
       "streamer": "TypicalGamer",
@@ -316,20 +344,6 @@
       "likes": 25,
       "comments": 1,
       "streamer": "CaseOh",
-      "day": "2026-12-11"
-    },
-    {
-      "id": "bedYkuTxYnk",
-      "title": "Lamp-huss-hus-aura (ohnepixel) 😳",
-      "published": "2026-12-11T19:00:26Z",
-      "thumbnail": "https://i.ytimg.com/vi/bedYkuTxYnk/mqdefault.jpg",
-      "url": "https://youtube.com/shorts/bedYkuTxYnk",
-      "privacy": "public",
-      "duration": "PT30S",
-      "views": 138,
-      "likes": 0,
-      "comments": 1,
-      "streamer": "ohnepixel",
       "day": "2026-12-11"
     }
   ]
