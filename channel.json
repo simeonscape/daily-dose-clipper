@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T20:00:36+00:00",
+  "updated": "2026-12-16T21:12:07+00:00",
   "timezone": "America/New_York",
   "today": "2026-12-16",
   "post_times": [
@@ -17,11 +17,25 @@
     "url": "https://www.youtube.com/channel/UCi-m2DxOpVMscZFNbVjfibg",
     "subscribers": 31,
     "subscribers_hidden": false,
-    "views": 104385,
+    "views": 105302,
     "views_youtube_total": 98764,
-    "videos": 134
+    "videos": 135
   },
   "today_videos": [
+    {
+      "id": "ziwwuTmuDE4",
+      "title": "Kai Cenat realizes who he's being asked about",
+      "published": "2026-12-16T21:00:16Z",
+      "thumbnail": "https://i.ytimg.com/vi/ziwwuTmuDE4/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/ziwwuTmuDE4",
+      "privacy": "public",
+      "duration": "PT25S",
+      "views": 56,
+      "likes": 1,
+      "comments": 1,
+      "streamer": "Kai Cenat",
+      "day": "2026-12-16"
+    },
     {
       "id": "kX9kssN8vyQ",
       "title": "Jynxzi loses it after one chess blunder",
@@ -33,12 +47,26 @@
       "views": 0,
       "likes": 1,
       "comments": 1,
-      "streamer": null,
+      "streamer": "Jynxzi",
       "day": "2026-12-16"
     }
   ],
   "recent": [
     {
+      "id": "ziwwuTmuDE4",
+      "title": "Kai Cenat realizes who he's being asked about",
+      "published": "2026-12-16T21:00:16Z",
+      "thumbnail": "https://i.ytimg.com/vi/ziwwuTmuDE4/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/ziwwuTmuDE4",
+      "privacy": "public",
+      "duration": "PT25S",
+      "views": 56,
+      "likes": 1,
+      "comments": 1,
+      "streamer": "Kai Cenat",
+      "day": "2026-12-16"
+    },
+    {
       "id": "kX9kssN8vyQ",
       "title": "Jynxzi loses it after one chess blunder",
       "published": "2026-12-16T20:00:20Z",
@@ -49,7 +77,7 @@
       "views": 0,
       "likes": 1,
       "comments": 1,
-      "streamer": null,
+      "streamer": "Jynxzi",
       "day": "2026-12-16"
     },
     {
@@ -74,7 +102,7 @@
       "url": "https://youtube.com/shorts/ltixdHviI4Y",
       "privacy": "public",
       "duration": "PT25S",
-      "views": 3632,
+      "views": 3783,
       "likes": 24,
       "comments": 2,
       "streamer": "ohnepixel",
@@ -88,9 +116,9 @@
       "url": "https://youtube.com/shorts/sAeDL6-IQQo",
       "privacy": "public",
       "duration": "PT19S",
-      "views": 11345,
-      "likes": 166,
-      "comments": 8,
+      "views": 12011,
+      "likes": 172,
+      "comments": 9,
       "streamer": "TypicalGamer",
       "day": "2026-12-15"
     },
@@ -130,7 +158,7 @@
       "url": "https://youtube.com/shorts/YBISNt6ZVC8",
       "privacy": "public",
       "duration": "PT30S",
-      "views": 3643,
+      "views": 3608,
       "likes": 29,
       "comments": 2,
       "streamer": "ohnepixel",
@@ -172,7 +200,7 @@
       "url": "https://youtube.com/shorts/JcKHnn7LsiQ",
       "privacy": "public",
       "duration": "PT33S",
-      "views": 1644,
+      "views": 1689,
       "likes": 30,
       "comments": 1,
       "streamer": "Kai Cenat",
@@ -186,7 +214,7 @@
       "url": "https://youtube.com/shorts/HZSnthMTfT4",
       "privacy": "public",
       "duration": "PT20S",
-      "views": 1129,
+      "views": 1131,
       "likes": 17,
       "comments": 1,
       "streamer": "CaseOh",
@@ -200,8 +228,8 @@
       "url": "https://youtube.com/shorts/ZcdZIMX-leE",
       "privacy": "public",
       "duration": "PT9S",
-      "views": 1419,
-      "likes": 6,
+      "views": 1435,
+      "likes": 7,
       "comments": 2,
       "streamer": "ohnepixel",
       "day": "2026-12-13"
@@ -214,7 +242,7 @@
       "url": "https://youtube.com/shorts/t6uJf9HoKgE",
       "privacy": "public",
       "duration": "PT20S",
-      "views": 1232,
+      "views": 1241,
       "likes": 10,
       "comments": 1,
       "streamer": "TypicalGamer",
@@ -270,7 +298,7 @@
       "url": "https://youtube.com/shorts/1WV7prgLyXg",
       "privacy": "public",
       "duration": "PT26S",
-      "views": 487,
+      "views": 494,
       "likes": 2,
       "comments": 1,
       "streamer": "ohnepixel",
@@ -302,20 +330,6 @@
       "likes": 14,
       "comments": 1,
       "streamer": "Kai Cenat",
-      "day": "2026-12-11"
-    },
-    {
-      "id": "SlyD1pb_Nvc",
-      "title": "React to mbappe goal (Jynxzi) 😳",
-      "published": "2026-12-12T00:00:26Z",
-      "thumbnail": "https://i.ytimg.com/vi/SlyD1pb_Nvc/mqdefault.jpg",
-      "url": "https://youtube.com/shorts/SlyD1pb_Nvc",
-      "privacy": "public",
-      "duration": "PT26S",
-      "views": 3254,
-      "likes": 51,
-      "comments": 5,
-      "streamer": "Jynxzi",
       "day": "2026-12-11"
     }
   ]
