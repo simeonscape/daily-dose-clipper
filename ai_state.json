@@ -21,7 +21,7 @@
   "2026-12-14": 14,
   "2026-12-15": 9,
   "2026-12-16": 16,
-  "2026-12-17": 6
+  "2026-12-17": 12
  },
  "cache": {
   "7e3d454baa45af0e073e": {
@@ -1940,6 +1940,190 @@
     "guest": "",
     "layout": "pip"
    }
+  },
+  "7a48067c935af8793d12": {
+   "day": "2026-12-17",
+   "task": "edit",
+   "result": {
+    "start": 8,
+    "end": 18,
+    "peak": 16,
+    "what_happened": "ohnepixel watches a CS2 Major play where a team lands a trick and then swears in disbelief at what he sees on the replay.",
+    "confidence": 0.25,
+    "factors": {
+     "hook": 4,
+     "reaction": 4,
+     "clarity": 3,
+     "emotion": 4,
+     "share": 2
+    },
+    "why_score": "Game-specific co-stream, small face-cam, mild reaction, only 10 seconds.",
+    "title": "ohnepixel can't believe this Major trick",
+    "hook": "WHAT IS THAT",
+    "about": "ohnepixel reacts with a curse to a wild CS2 Major play on the co-stream.",
+    "first_comment": "Was this the craziest play of the Major?",
+    "key_words": [
+     "bullshit"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "split"
+   }
+  },
+  "7d2343a850b0f4b7b0e8": {
+   "day": "2026-12-17",
+   "task": "edit",
+   "result": {
+    "start": 0,
+    "end": 28,
+    "peak": 25,
+    "what_happened": "ohnepixel co-streams a CS2 major quarterfinal where Vitality is knocked out by a last-second comeback, and the caster calls it a robbery that should be illegal.",
+    "confidence": 0.35,
+    "factors": {
+     "hook": 4,
+     "reaction": 3,
+     "clarity": 4,
+     "emotion": 4,
+     "share": 3
+    },
+    "why_score": "Caster commentary, tiny facecam, needs esports knowledge, no streamer reaction",
+    "title": "ohnepixel watches Vitality get robbed in the quarterfinals",
+    "hook": "THAT SHOULD BE ILLEGAL",
+    "about": "Vitality is eliminated from the PGL quarterfinals in a last-second robbery while ohnepixel watches.",
+    "first_comment": "Was this a robbery or did the better team win?",
+    "key_words": [
+     "robbery",
+     "illegal"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "split"
+   }
+  },
+  "2d98674a7cd3d8607df6": {
+   "day": "2026-12-17",
+   "task": "edit",
+   "result": {
+    "start": 41,
+    "end": 56,
+    "peak": 46,
+    "what_happened": "ohnepixel watches a CS2 compilation of Major deaths, winces and says he feels terrible watching the battery gameplay, then tells chat to be quiet.",
+    "confidence": 0.25,
+    "factors": {
+     "hook": 3,
+     "reaction": 3,
+     "clarity": 3,
+     "emotion": 3,
+     "share": 2
+    },
+    "why_score": "Mostly watching gameplay, mild reaction, needs CS context",
+    "title": "ohnepixel can't watch this CS2 clip without wincing",
+    "hook": "HE FEELS TERRIBLE WATCHING THIS",
+    "about": "ohnepixel winces while watching a CS2 gameplay compilation and says he feels terrible.",
+    "first_comment": "Have you ever felt second-hand embarrassment watching gameplay?",
+    "key_words": [
+     "feel terrible"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "split"
+   }
+  },
+  "3686f779a80aef65e1f7": {
+   "day": "2026-12-17",
+   "task": "edit",
+   "result": {
+    "start": 58,
+    "end": 80,
+    "peak": 65,
+    "what_happened": "CaseOh watches a clip of a man in the snow sliding away, cracks up calling him a goober, then jokes they're being stalked by a jolly old guy.",
+    "confidence": 0.45,
+    "factors": {
+     "hook": 5,
+     "reaction": 6,
+     "clarity": 5,
+     "emotion": 6,
+     "share": 5
+    },
+    "why_score": "Chat laughs hard, but the facecam is tiny and the setup is murky.",
+    "title": "CaseOh loses it at a guy scooting away in the snow",
+    "hook": "HE JUST SLID AWAY",
+    "about": "CaseOh watches a clip of a man sliding off through the snow and laughs, calling him a goober.",
+    "first_comment": "Would you be scared or laughing if this guy was following you?",
+    "key_words": [
+     "goober",
+     "stalked"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "split"
+   }
+  },
+  "eccc7736b8a0e0486b4b": {
+   "day": "2026-12-17",
+   "task": "edit",
+   "result": {
+    "start": 27,
+    "end": 56,
+    "peak": 38,
+    "what_happened": "In a bingo horror game, CaseOh's mic glitches the numbers and a furious old man, voiced by a viewer, threatens to kick his butt, then CaseOh stammers that the machine is malfunctioning.",
+    "confidence": 0.5,
+    "factors": {
+     "hook": 6,
+     "reaction": 5,
+     "clarity": 6,
+     "emotion": 6,
+     "share": 5
+    },
+    "why_score": "Funny voiced threats, but facecam is small and reaction is mild",
+    "title": "CaseOh gets threatened by angry grandpas over a broken bingo machine",
+    "hook": "BINGO GONE WRONG",
+    "about": "Old bingo players threaten CaseOh when the number machine breaks.",
+    "first_comment": "Which old person had the best voice?",
+    "key_words": [
+     "kick",
+     "butt"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "split"
+   }
+  },
+  "a58b8f4abf94e1acf4e2": {
+   "day": "2026-12-17",
+   "task": "edit",
+   "result": {
+    "start": 14,
+    "end": 41,
+    "peak": 36,
+    "what_happened": "CaseOh, playing a bus driver game, rants at a rude passenger who talks sideways to him, then sees a figure hanging from a light pole and yells at chat to clip it.",
+    "confidence": 0.6,
+    "factors": {
+     "hook": 6,
+     "reaction": 6,
+     "clarity": 6,
+     "emotion": 6,
+     "share": 5
+    },
+    "why_score": "Funny bus rant then jump-scare payoff, but face-cam is small",
+    "title": "CaseOh kicks a rude passenger off his bus, then sees something",
+    "hook": "YOU HOPE I DIE OUT THERE?",
+    "about": "CaseOh refuses a rude passenger a seat, rants at her, then spots a figure hanging from a light pole.",
+    "first_comment": "Would you have let her on the bus?",
+    "key_words": [
+     "clip it",
+     "hanging"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "split"
+   }
   }
  },
  "templates": {
@@ -2062,5 +2246,5 @@
   "text": "- Second 1 has sound or action: a scream, shocked line, or visible chaos. Cut all greetings and warm-up; start on the line or just before it.\n- Target 20-40 s, ideally 24-30 s. Never go over 45 s: 45-60 s Shorts average 55 views.\n- One clear payoff with the streamer's face visible reacting. Prefer full-cam or split layouts with the face large; avoid tiny face-cam pip or gameplay-only.\n- Real-life surprises win: a fail, someone barging in, a big announcement, a hotel/door incident, a meltdown, a prank.\n- A stranger must get it with zero context. Skip inside jokes, chat drama, skin/case/trading talk, and game-knowledge moments.\n- Quotable, bold lines and big emotion (rage, shock, crying laughing) score high. Mumbled or vague moments like 'Wwww', 'best output' or 'double dih' score low.\n- Prefer Jynxzi and Kai Cenat moments; for TypicalGamer, ohnepixel and CaseOh require a clearly stronger moment than usual.\n- End 2-3 s after the reaction peaks. No trailing silence or chat reading.\n- Loud chat alone is a 4. Sexual, hateful, violent-for-shock or copyrighted-music moments score low.\n- Prefer clips whose payoff is understandable from the title alone, e.g. 'Kid tries to get in Jynxzi's hotel room'.",
   "learned": "Short (under 30 s), context-free clips with a big face reaction from Jynxzi or Kai Cenat get many times more views than long or niche clips, and 45-60 s clips and TypicalGamer clips almost always flo…"
  },
- "auth_ok": "2026-12-17T20:04:31+00:00"
+ "auth_ok": "2026-12-17T22:06:55+00:00"
 }
