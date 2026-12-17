@@ -317,6 +317,9 @@
     ],
     "2959874630": [
       2052.67
+    ],
+    "2960051141": [
+      12886.5
     ]
   },
   "posted": [
@@ -3364,6 +3367,39 @@
       "judged_by": "Claude (viral 3.6/10 = hook 4, reaction 4, clarity 3, emotion 4, share 3, confidence 0.25)",
       "written_by": "claude",
       "liked": false
+    },
+    {
+      "streamer": "CaseOh",
+      "moment": "2960051141",
+      "t": 12886.5,
+      "score": 2626,
+      "viral": 0.5194,
+      "source": "clips",
+      "video_id": "FxUNUzlETMQ",
+      "title": "CaseOh arms up to defend his gas station at night",
+      "clip_title": "GET OFF MY PROPERTY\u203c\ufe0f\ud83d\udd2b\ud83d\udc79\ud83d\udc79",
+      "clip_ids": [
+        "WrongImpossibleAardvarkPRChase-5_fMJPynPXrfZLGE"
+      ],
+      "day": "2026-12-17",
+      "at": "2026-12-17T00:00:03+00:00",
+      "slot": "2026-12-17T00:00:00+00:00",
+      "quota_day": "2026-12-16",
+      "layout": "split",
+      "hook": "GET OFF MY PROPERTY",
+      "viral_score": 5.2,
+      "factors": {
+        "hook": 5,
+        "reaction": 5,
+        "clarity": 6,
+        "emotion": 5,
+        "share": 5
+      },
+      "fallback": true,
+      "summary": "CaseOh grabs a gun, patrols behind the gas station at night and asks if anyone back there wants some smoke, while chat goes wild.",
+      "judged_by": "Claude (viral 5.2/10 = hook 5, reaction 5, clarity 6, emotion 5, share 5, confidence 0.45)",
+      "written_by": "claude",
+      "liked": false
     }
   ],
   "used_clips": [
@@ -3527,7 +3563,8 @@
     "SmoothAggressiveWebKeepo-vohWsvpoT_dBAIqm",
     "AdorablePricklyCaterpillarDatSheffy--3Dwzcsg8Ybw1wV7",
     "TameFragileEggnogNomNom-q1baewcILs4nilxh",
-    "AliveKathishGoblinM4xHeh-nRcsKcdgkSzEhHQq"
+    "AliveKathishGoblinM4xHeh-nRcsKcdgkSzEhHQq",
+    "WrongImpossibleAardvarkPRChase-5_fMJPynPXrfZLGE"
   ],
   "rejected": [
     {
@@ -3843,6 +3880,24 @@
       "score": 2.4,
       "why": "Calm talk, game-specific banter, no real reaction or payoff",
       "clip_title": "mac10guy",
+      "day": "2026-12-16"
+    },
+    {
+      "streamer": "CaseOh",
+      "moment": "2960051141",
+      "t": 13347.13,
+      "score": 5.6,
+      "why": "Funny disgust reaction, but long silent stretch and tiny facecam.",
+      "clip_title": "Caseoh walks into a dookie explosion \ud83d\udca9\ud83e\udd22\ud83e\udd23\ud83e\udd23",
+      "day": "2026-12-16"
+    },
+    {
+      "streamer": "CaseOh",
+      "moment": "2960051141",
+      "t": 11020.9,
+      "score": 4.2,
+      "why": "Mild laugh at a game line; tiny facecam, needs context",
+      "clip_title": "They\u2019re crazy about bingo \ud83d\ude02\ud83d\ude02",
       "day": "2026-12-16"
     }
   ]

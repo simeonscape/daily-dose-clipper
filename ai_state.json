@@ -20,7 +20,7 @@
   "2026-12-13": 12,
   "2026-12-14": 14,
   "2026-12-15": 9,
-  "2026-12-16": 13
+  "2026-12-16": 16
  },
  "cache": {
   "7e3d454baa45af0e073e": {
@@ -1665,6 +1665,99 @@
     "guest": "",
     "layout": "split"
    }
+  },
+  "fdfc43f49c03384c39ee": {
+   "day": "2026-12-16",
+   "task": "edit",
+   "result": {
+    "start": 57,
+    "end": 78,
+    "peak": 72,
+    "what_happened": "CaseOh grabs a gun, patrols behind the gas station at night and asks if anyone back there wants some smoke, while chat goes wild.",
+    "confidence": 0.45,
+    "factors": {
+     "hook": 5,
+     "reaction": 5,
+     "clarity": 6,
+     "emotion": 5,
+     "share": 5
+    },
+    "why_score": "Funny armed-patrol bit, but the reaction is mild and the face is small.",
+    "title": "CaseOh arms up to defend his gas station at night",
+    "hook": "GET OFF MY PROPERTY",
+    "about": "CaseOh grabs a gun and checks behind the gas station, daring anyone lurking to step up.",
+    "first_comment": "Would you work the night shift here with a gun or without one?",
+    "key_words": [
+     "smoke"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "split"
+   }
+  },
+  "954fbb59e6348c7b77f9": {
+   "day": "2026-12-16",
+   "task": "edit",
+   "result": {
+    "start": 46,
+    "end": 107,
+    "peak": 96,
+    "what_happened": "CaseOh warns a customer not to blow up the bathroom, then reacts in disgust after she does, covering his face and calling it the most disgusting thing he's ever seen.",
+    "confidence": 0.55,
+    "factors": {
+     "hook": 5,
+     "reaction": 6,
+     "clarity": 6,
+     "emotion": 6,
+     "share": 5
+    },
+    "why_score": "Funny disgust reaction, but long silent stretch and tiny facecam.",
+    "title": "CaseOh sends a customer to the bathroom and instantly regrets it",
+    "hook": "DON'T BLOW THAT BATHROOM UP",
+    "about": "CaseOh lets an NPC customer use the bathroom, and what she does leaves him horrified.",
+    "first_comment": "Would you have checked the bathroom after her?",
+    "key_words": [
+     "disgusting",
+     "physically",
+     "possible"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "split"
+   }
+  },
+  "9c8cfc9199f486a1bf87": {
+   "day": "2026-12-16",
+   "task": "edit",
+   "result": {
+    "start": 85,
+    "end": 105,
+    "peak": 91,
+    "what_happened": "CaseOh reacts when a security guard NPC tells him 'they didn't squirt, so stay positive' and he laughs that the guard called him squirt, then they head into the dark basement.",
+    "confidence": 0.35,
+    "factors": {
+     "hook": 4,
+     "reaction": 5,
+     "clarity": 4,
+     "emotion": 5,
+     "share": 3
+    },
+    "why_score": "Mild laugh at a game line; tiny facecam, needs context",
+    "title": "CaseOh's security guard has a very weird idea of staying positive",
+    "hook": "HE CALLED ME WHAT?",
+    "about": "CaseOh reacts to a game guard's odd pep talk before going into the basement.",
+    "first_comment": "Would you follow this security guard into the basement?",
+    "key_words": [
+     "squirt",
+     "positive"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "split"
+   }
   }
  },
  "templates": {
@@ -1787,5 +1880,5 @@
   "text": "- Second 1 has sound or action: a scream, shocked line, or visible chaos. Cut all greetings and warm-up; start on the line or just before it.\n- Target 20-40 s, ideally 24-30 s. Never go over 45 s: 45-60 s Shorts average 55 views.\n- One clear payoff with the streamer's face visible reacting. Prefer full-cam or split layouts with the face large; avoid tiny face-cam pip or gameplay-only.\n- Real-life surprises win: a fail, someone barging in, a big announcement, a hotel/door incident, a meltdown, a prank.\n- A stranger must get it with zero context. Skip inside jokes, chat drama, skin/case/trading talk, and game-knowledge moments.\n- Quotable, bold lines and big emotion (rage, shock, crying laughing) score high. Mumbled or vague moments like 'Wwww', 'best output' or 'double dih' score low.\n- Prefer Jynxzi and Kai Cenat moments; for TypicalGamer, ohnepixel and CaseOh require a clearly stronger moment than usual.\n- End 2-3 s after the reaction peaks. No trailing silence or chat reading.\n- Loud chat alone is a 4. Sexual, hateful, violent-for-shock or copyrighted-music moments score low.\n- Prefer clips whose payoff is understandable from the title alone, e.g. 'Kid tries to get in Jynxzi's hotel room'.",
   "learned": "Short (under 30 s), context-free clips with a big face reaction from Jynxzi or Kai Cenat get many times more views than long or niche clips, and 45-60 s clips and TypicalGamer clips almost always flo…"
  },
- "auth_ok": "2026-12-16T22:05:17+00:00"
+ "auth_ok": "2026-12-16T23:12:01+00:00"
 }
