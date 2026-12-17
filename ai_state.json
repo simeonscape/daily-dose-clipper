@@ -20,7 +20,8 @@
   "2026-12-13": 12,
   "2026-12-14": 14,
   "2026-12-15": 9,
-  "2026-12-16": 16
+  "2026-12-16": 16,
+  "2026-12-17": 6
  },
  "cache": {
   "7e3d454baa45af0e073e": {
@@ -1758,6 +1759,187 @@
     "guest": "",
     "layout": "split"
    }
+  },
+  "78fb5b54e3be978b5a8c": {
+   "day": "2026-12-17",
+   "task": "edit",
+   "result": {
+    "start": 0,
+    "end": 28,
+    "peak": 10,
+    "what_happened": "Kai Cenat watches a Black Panther: Wakanda Forever trailer-style scene where a character is blown up by an explosion and sent flying, with little verbal reaction from him.",
+    "confidence": 0.25,
+    "factors": {
+     "hook": 4,
+     "reaction": 2,
+     "clarity": 3,
+     "emotion": 3,
+     "share": 2
+    },
+    "why_score": "Movie footage, tiny facecam, no speech or reaction",
+    "title": "Kai Cenat watches a huge explosion send him flying",
+    "hook": "HE DID NOT SEE THAT COMING",
+    "about": "Kai watches a movie clip where a character is blasted out of the sky.",
+    "first_comment": "Did you see that explosion coming?",
+    "key_words": [
+     "Oh"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "pip"
+   }
+  },
+  "617b1b2d9eb56a70a468": {
+   "day": "2026-12-17",
+   "task": "edit",
+   "result": {
+    "start": 0,
+    "end": 30,
+    "peak": 13,
+    "what_happened": "Kai Cenat watches the Infinity War scene where Peter Parker pleads 'I don't want to go' and turns to dust in Tony Stark's arms, then reacts with 'Oh my god, this is crazy.'",
+    "confidence": 0.45,
+    "factors": {
+     "hook": 6,
+     "reaction": 4,
+     "clarity": 7,
+     "emotion": 6,
+     "share": 5
+    },
+    "why_score": "Famous sad movie scene, but Kai's face is tiny and quiet",
+    "title": "Kai Cenat watches Spider-Man's heartbreaking final goodbye",
+    "hook": "HE DIDN'T WANT TO GO",
+    "about": "Kai watches Peter Parker fade away in Iron Man's arms in Infinity War and reacts.",
+    "first_comment": "Is this the saddest Marvel death ever?",
+    "key_words": [
+     "I don't want to go"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "pip"
+   }
+  },
+  "a9f570369fc264c1480c": {
+   "day": "2026-12-17",
+   "task": "edit",
+   "result": {
+    "start": 0,
+    "end": 30,
+    "peak": 6,
+    "what_happened": "Kai Cenat watches the Avengers Endgame 'I am Iron Man' snap and Captain America's assemble scene on a movie screen with no speech and no visible big reaction.",
+    "confidence": 0.2,
+    "factors": {
+     "hook": 4,
+     "reaction": 2,
+     "clarity": 5,
+     "emotion": 3,
+     "share": 3
+    },
+    "why_score": "Silent movie watch, tiny face-cam, copyrighted film, no reaction",
+    "title": "Kai Cenat goes silent watching the Endgame snap",
+    "hook": "HE COULDN'T SPEAK",
+    "about": "Kai watches the Iron Man snap scene from Endgame in silence.",
+    "first_comment": "Which Endgame scene hits you hardest?",
+    "key_words": [],
+    "message": null,
+    "duo": false,
+    "guest": ""
+   }
+  },
+  "ba810bfe7bb290c48e13": {
+   "day": "2026-12-17",
+   "task": "edit",
+   "result": {
+    "start": 11,
+    "end": 29,
+    "peak": 14,
+    "what_happened": "TypicalGamer sits down at an Avengers Endgame event and excitedly points out Donald Mustard, the Fortnite creator, joining the interview.",
+    "confidence": 0.3,
+    "factors": {
+     "hook": 4,
+     "reaction": 4,
+     "clarity": 4,
+     "emotion": 3,
+     "share": 3
+    },
+    "why_score": "Calm interview talk, context-heavy, no big reaction or payoff",
+    "title": "TypicalGamer meets the Fortnite legend at a Marvel premiere",
+    "hook": "HE DROPPED EVERYTHING FOR THIS",
+    "about": "At an Avengers event interview, TypicalGamer gets excited when Donald Mustard sits down with him.",
+    "first_comment": "Would you drop everything to meet your favorite game creator?",
+    "key_words": [
+     "Donald",
+     "Mustard"
+    ],
+    "message": null,
+    "duo": true,
+    "guest": "Donald Mustard",
+    "layout": "split"
+   }
+  },
+  "d43d019c54cb8476d617": {
+   "day": "2026-12-17",
+   "task": "edit",
+   "result": {
+    "start": 14,
+    "end": 44,
+    "peak": 42,
+    "what_happened": "TypicalGamer, playing a GTA-style game as a pirate-themed rampage, taunts NPCs and cops with grenades, shouts 'I'm right frickin here pookie', and ends by declaring he's the best pirate ever as a huge explosion goes off.",
+    "confidence": 0.35,
+    "factors": {
+     "hook": 5,
+     "reaction": 4,
+     "clarity": 4,
+     "emotion": 4,
+     "share": 3
+    },
+    "why_score": "Gameplay chaos with taunts, but small facecam and weak context",
+    "title": "TypicalGamer goes full villain and blows up the whole highway",
+    "hook": "HE SNAPPED ON THE ENTIRE CITY",
+    "about": "TypicalGamer taunts the cops, throws grenades and wrecks a highway while calling himself the best pirate ever.",
+    "first_comment": "Is he the best villain you've seen in a game?",
+    "key_words": [
+     "pookie",
+     "best",
+     "pirate"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "pip"
+   }
+  },
+  "36f82f0a8f33e5ab2aa4": {
+   "day": "2026-12-17",
+   "task": "edit",
+   "result": {
+    "start": 13,
+    "end": 29,
+    "peak": 25,
+    "what_happened": "TypicalGamer navigates a game's gun shop menu, picking a pistol for a headshots-only challenge while calmly explaining his plan.",
+    "confidence": 0.2,
+    "factors": {
+     "hook": 2,
+     "reaction": 2,
+     "clarity": 3,
+     "emotion": 2,
+     "share": 1
+    },
+    "why_score": "Calm menu browsing, no reaction, game-specific, tiny facecam.",
+    "title": "TypicalGamer shops for the perfect headshots-only pistol",
+    "hook": "HEADSHOTS ONLY CHALLENGE",
+    "about": "TypicalGamer browses a gun store to pick a pistol for a headshots-only run.",
+    "first_comment": "Which pistol would you pick for headshots only?",
+    "key_words": [
+     "headshots",
+     "pistol"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "pip"
+   }
   }
  },
  "templates": {
@@ -1880,5 +2062,5 @@
   "text": "- Second 1 has sound or action: a scream, shocked line, or visible chaos. Cut all greetings and warm-up; start on the line or just before it.\n- Target 20-40 s, ideally 24-30 s. Never go over 45 s: 45-60 s Shorts average 55 views.\n- One clear payoff with the streamer's face visible reacting. Prefer full-cam or split layouts with the face large; avoid tiny face-cam pip or gameplay-only.\n- Real-life surprises win: a fail, someone barging in, a big announcement, a hotel/door incident, a meltdown, a prank.\n- A stranger must get it with zero context. Skip inside jokes, chat drama, skin/case/trading talk, and game-knowledge moments.\n- Quotable, bold lines and big emotion (rage, shock, crying laughing) score high. Mumbled or vague moments like 'Wwww', 'best output' or 'double dih' score low.\n- Prefer Jynxzi and Kai Cenat moments; for TypicalGamer, ohnepixel and CaseOh require a clearly stronger moment than usual.\n- End 2-3 s after the reaction peaks. No trailing silence or chat reading.\n- Loud chat alone is a 4. Sexual, hateful, violent-for-shock or copyrighted-music moments score low.\n- Prefer clips whose payoff is understandable from the title alone, e.g. 'Kid tries to get in Jynxzi's hotel room'.",
   "learned": "Short (under 30 s), context-free clips with a big face reaction from Jynxzi or Kai Cenat get many times more views than long or niche clips, and 45-60 s clips and TypicalGamer clips almost always flo…"
  },
- "auth_ok": "2026-12-16T23:12:01+00:00"
+ "auth_ok": "2026-12-17T20:04:31+00:00"
 }
