@@ -328,6 +328,9 @@
     ],
     "2960941087": [
       9381.72
+    ],
+    "2960593112": [
+      5585.28
     ]
   },
   "posted": [
@@ -3540,6 +3543,39 @@
       "judged_by": "Claude (viral 5.4/10 = hook 5, reaction 6, clarity 5, emotion 6, share 5, confidence 0.45)",
       "written_by": "claude",
       "liked": false
+    },
+    {
+      "streamer": "Jynxzi",
+      "moment": "2960593112",
+      "t": 5585.28,
+      "score": 1996,
+      "viral": 0.3879,
+      "source": "clips",
+      "video_id": "QmySQ47FK3I",
+      "title": "Jynxzi realizes he just made a huge mistake",
+      "clip_title": "CANCELLED",
+      "clip_ids": [
+        "DarlingEntertainingTaroArsonNoSexy-MXOAFITZ6Mc8ahbK"
+      ],
+      "day": "2026-12-18",
+      "at": "2026-12-18T00:00:02+00:00",
+      "slot": "2026-12-18T00:00:00+00:00",
+      "quota_day": "2026-12-17",
+      "layout": "split",
+      "hook": "WAIT WHAT DID I DO",
+      "viral_score": 3.8,
+      "factors": {
+        "hook": 4,
+        "reaction": 4,
+        "clarity": 4,
+        "emotion": 4,
+        "share": 3
+      },
+      "fallback": true,
+      "summary": "Jynxzi hypes centralizing his knight in chess, then his knight move loses material and he goes quiet asking 'What did I do?' as viewers clip it as CANCELLED.",
+      "judged_by": "Claude (viral 3.8/10 = hook 4, reaction 4, clarity 4, emotion 4, share 3, confidence 0.35)",
+      "written_by": "claude",
+      "liked": false
     }
   ],
   "used_clips": [
@@ -3708,7 +3744,8 @@
     "EndearingIntelligentMinkGivePLZ-8QufL0k-gVcJR8pA",
     "PiliableDarlingOstrichKippa-RkrnKSL6e_m7X5FX",
     "DependableHelpfulCurlewVoteNay-ezxbamEDbgAZl00x",
-    "KawaiiTastyLeopardGingerPower-nX6Iee1UQn7SwsQv"
+    "KawaiiTastyLeopardGingerPower-nX6Iee1UQn7SwsQv",
+    "DarlingEntertainingTaroArsonNoSexy-MXOAFITZ6Mc8ahbK"
   ],
   "rejected": [
     {
@@ -4114,6 +4151,24 @@
       "score": 5.8,
       "why": "Funny bus rant then jump-scare payoff, but face-cam is small",
       "clip_title": "cant sit",
+      "day": "2026-12-17"
+    },
+    {
+      "streamer": "Jynxzi",
+      "moment": "2955962691",
+      "t": 12797.0,
+      "score": 5.0,
+      "why": "Real panic then stream cuts out, but face is small and context is thin",
+      "clip_title": "crashout \ud83d\ude2d\ud83e\udd40",
+      "day": "2026-12-17"
+    },
+    {
+      "streamer": "Jynxzi",
+      "moment": "2960593112",
+      "t": 2672.68,
+      "score": 3.9,
+      "why": "Small slip of the tongue, calm reaction, tiny facecam, mostly documentary narration.",
+      "clip_title": "ALIEN GAMBIT",
       "day": "2026-12-17"
     }
   ]

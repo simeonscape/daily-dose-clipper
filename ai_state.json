@@ -21,7 +21,7 @@
   "2026-12-14": 14,
   "2026-12-15": 9,
   "2026-12-16": 16,
-  "2026-12-17": 12
+  "2026-12-17": 15
  },
  "cache": {
   "7e3d454baa45af0e073e": {
@@ -2124,6 +2124,99 @@
     "guest": "",
     "layout": "split"
    }
+  },
+  "443f5f052ecab2ff2ae1": {
+   "day": "2026-12-17",
+   "task": "edit",
+   "result": {
+    "start": 48,
+    "end": 78,
+    "peak": 72,
+    "what_happened": "Jynxzi hypes centralizing his knight in chess, then his knight move loses material and he goes quiet asking 'What did I do?' as viewers clip it as CANCELLED.",
+    "confidence": 0.35,
+    "factors": {
+     "hook": 4,
+     "reaction": 4,
+     "clarity": 4,
+     "emotion": 4,
+     "share": 3
+    },
+    "why_score": "Chess blunder, mild reaction, face-cam small, needs game context",
+    "title": "Jynxzi realizes he just made a huge mistake",
+    "hook": "WAIT WHAT DID I DO",
+    "about": "Jynxzi keeps preaching centralizing the knight, then blunders and asks what he did wrong.",
+    "first_comment": "Would you have caught his chess mistake?",
+    "key_words": [
+     "What did I do?"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "split"
+   }
+  },
+  "249fdfa52d5fbca518c6": {
+   "day": "2026-12-17",
+   "task": "edit",
+   "result": {
+    "start": 42,
+    "end": 62,
+    "peak": 57,
+    "what_happened": "Jynxzi gets eliminated in Fortnite by a player, panics that 16 people are on him, says 'nah, nah' and BRB, then the stream drops to a connection lost screen.",
+    "confidence": 0.5,
+    "factors": {
+     "hook": 5,
+     "reaction": 6,
+     "clarity": 5,
+     "emotion": 5,
+     "share": 4
+    },
+    "why_score": "Real panic then stream cuts out, but face is small and context is thin",
+    "title": "Jynxzi's stream dies right in the middle of a meltdown",
+    "hook": "HIS STREAM JUST DIED",
+    "about": "Jynxzi panics as people swarm him, says BRB, and the stream cuts out.",
+    "first_comment": "Did his stream actually crash, or did he rage quit?",
+    "key_words": [
+     "16",
+     "people",
+     "nah"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "split"
+   }
+  },
+  "33b5f3807ef17f2e7b91": {
+   "day": "2026-12-17",
+   "task": "edit",
+   "result": {
+    "start": 74,
+    "end": 94,
+    "peak": 77,
+    "what_happened": "While reacting to a chess documentary, Jynxzi mangles 'Queen's Gambit' into 'Alien Gambit', corrects himself, then keeps watching the Netflix clips with a big grin.",
+    "confidence": 0.35,
+    "factors": {
+     "hook": 4,
+     "reaction": 4,
+     "clarity": 5,
+     "emotion": 4,
+     "share": 3
+    },
+    "why_score": "Small slip of the tongue, calm reaction, tiny facecam, mostly documentary narration.",
+    "title": "Jynxzi says 'Alien Gambit' instead of Queen's Gambit",
+    "hook": "WAIT, WHAT DID HE SAY",
+    "about": "Jynxzi flubs the name Queen's Gambit as 'Alien Gambit' while watching a chess documentary.",
+    "first_comment": "Would you watch an Alien Gambit series on Netflix?",
+    "key_words": [
+     "Alien",
+     "Gambit"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "pip"
+   }
   }
  },
  "templates": {
@@ -2246,5 +2339,5 @@
   "text": "- Second 1 has sound or action: a scream, shocked line, or visible chaos. Cut all greetings and warm-up; start on the line or just before it.\n- Target 20-40 s, ideally 24-30 s. Never go over 45 s: 45-60 s Shorts average 55 views.\n- One clear payoff with the streamer's face visible reacting. Prefer full-cam or split layouts with the face large; avoid tiny face-cam pip or gameplay-only.\n- Real-life surprises win: a fail, someone barging in, a big announcement, a hotel/door incident, a meltdown, a prank.\n- A stranger must get it with zero context. Skip inside jokes, chat drama, skin/case/trading talk, and game-knowledge moments.\n- Quotable, bold lines and big emotion (rage, shock, crying laughing) score high. Mumbled or vague moments like 'Wwww', 'best output' or 'double dih' score low.\n- Prefer Jynxzi and Kai Cenat moments; for TypicalGamer, ohnepixel and CaseOh require a clearly stronger moment than usual.\n- End 2-3 s after the reaction peaks. No trailing silence or chat reading.\n- Loud chat alone is a 4. Sexual, hateful, violent-for-shock or copyrighted-music moments score low.\n- Prefer clips whose payoff is understandable from the title alone, e.g. 'Kid tries to get in Jynxzi's hotel room'.",
   "learned": "Short (under 30 s), context-free clips with a big face reaction from Jynxzi or Kai Cenat get many times more views than long or niche clips, and 45-60 s clips and TypicalGamer clips almost always flo…"
  },
- "auth_ok": "2026-12-17T22:06:55+00:00"
+ "auth_ok": "2026-12-17T23:06:43+00:00"
 }
