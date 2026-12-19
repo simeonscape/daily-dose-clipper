@@ -298,7 +298,8 @@
       16634.96
     ],
     "2957013566": [
-      721.0
+      721.0,
+      193.19
     ],
     "2958269581": [
       12996.06
@@ -3722,6 +3723,33 @@
       "judged_by": "built-in judge",
       "written_by": "built-in",
       "liked": false
+    },
+    {
+      "streamer": "TypicalGamer",
+      "moment": "2957013566",
+      "t": 193.19,
+      "score": 280,
+      "viral": 0.2117,
+      "source": "clips",
+      "video_id": "33vNA7mWdiw",
+      "title": "Cant wait (TypicalGamer) \ud83d\udd25",
+      "clip_title": "cant wait",
+      "clip_ids": [
+        "EasyBigPigeonPeteZarollTie-x0Bv9UCMwEmP4Smd"
+      ],
+      "day": "2026-12-19",
+      "at": "2026-12-19T15:00:02+00:00",
+      "slot": "2026-12-19T15:00:00+00:00",
+      "quota_day": "2026-12-19",
+      "layout": "split",
+      "hook": "CANT WAIT",
+      "viral_score": null,
+      "factors": null,
+      "fallback": false,
+      "summary": "",
+      "judged_by": "built-in judge",
+      "written_by": "built-in",
+      "liked": true
     }
   ],
   "used_clips": [
@@ -3896,7 +3924,8 @@
     "SpookyKitschyNeanderthalJonCarnage-JdfevvtSI35gT_qe",
     "CogentProtectiveAlmondMikeHogu-kUPYM8dP8bQ6GnCe",
     "YummyGenerousSparrowSeemsGood-tMd5ZGHtcMc5wuhX",
-    "SarcasticInterestingDogFutureMan-LfZFtKVTA3h84hkF"
+    "SarcasticInterestingDogFutureMan-LfZFtKVTA3h84hkF",
+    "EasyBigPigeonPeteZarollTie-x0Bv9UCMwEmP4Smd"
   ],
   "rejected": [
     {
