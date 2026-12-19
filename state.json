@@ -287,13 +287,15 @@
     "2957503924": [
       13801.0,
       774.44,
-      4035.51
+      4035.51,
+      17524.12
     ],
     "2952581724": [
       2515.37
     ],
     "2957922346": [
-      4577.35
+      4577.35,
+      16634.96
     ],
     "2957013566": [
       721.0
@@ -331,6 +333,15 @@
     ],
     "2960593112": [
       5585.28
+    ],
+    "2961819959": [
+      1167.0
+    ],
+    "2961812377": [
+      10015.0
+    ],
+    "2956017265": [
+      4047.0
     ]
   },
   "posted": [
@@ -3576,6 +3587,141 @@
       "judged_by": "Claude (viral 3.8/10 = hook 4, reaction 4, clarity 4, emotion 4, share 3, confidence 0.35)",
       "written_by": "claude",
       "liked": false
+    },
+    {
+      "streamer": "TypicalGamer",
+      "moment": "2961819959",
+      "t": 1167.0,
+      "score": 293,
+      "viral": 0.2958,
+      "source": "clips",
+      "video_id": "A-k-4JAcaHU",
+      "title": "TypicalGamer came back and absolutely cooked \ud83d\udd25",
+      "clip_title": "Fortnite",
+      "clip_ids": [
+        "PolishedMuddyDurianCorgiDerp-3aOoWpEwLwWP9-M-"
+      ],
+      "day": "2026-12-18",
+      "at": "2026-12-18T22:00:03+00:00",
+      "slot": "2026-12-18T20:00:00+00:00",
+      "quota_day": "2026-12-18",
+      "layout": "pip",
+      "hook": "THE ROOM WENT SILENT",
+      "viral_score": null,
+      "factors": null,
+      "fallback": false,
+      "summary": "",
+      "judged_by": "built-in judge",
+      "written_by": "built-in",
+      "liked": true
+    },
+    {
+      "streamer": "ohnepixel",
+      "moment": "2957503924",
+      "t": 17524.12,
+      "score": 489,
+      "viral": 0.2733,
+      "source": "clips",
+      "video_id": "xgUjhvTpdFQ",
+      "title": "Molodoy mvp (ohnepixel) \ud83d\udd25",
+      "clip_title": "molodoy mvp",
+      "clip_ids": [
+        "SpookyKitschyNeanderthalJonCarnage-JdfevvtSI35gT_qe"
+      ],
+      "day": "2026-12-18",
+      "at": "2026-12-18T22:04:43+00:00",
+      "slot": "2026-12-18T21:00:00+00:00",
+      "quota_day": "2026-12-18",
+      "layout": "split",
+      "hook": "MOLODOY MVP",
+      "viral_score": null,
+      "factors": null,
+      "fallback": false,
+      "summary": "",
+      "judged_by": "built-in judge",
+      "written_by": "built-in",
+      "liked": false
+    },
+    {
+      "streamer": "CaseOh",
+      "moment": "2961812377",
+      "t": 10015.0,
+      "score": 1327,
+      "viral": 0.4106,
+      "source": "clips",
+      "video_id": "yV0DIPnA4dE",
+      "title": "CaseOh tried to keep a straight face and failed \ud83e\udd23",
+      "clip_title": "unexpected",
+      "clip_ids": [
+        "CogentProtectiveAlmondMikeHogu-kUPYM8dP8bQ6GnCe"
+      ],
+      "day": "2026-12-18",
+      "at": "2026-12-18T22:07:30+00:00",
+      "slot": "2026-12-18T22:00:00+00:00",
+      "quota_day": "2026-12-18",
+      "layout": "split",
+      "hook": "HIS FACE SAYS EVERYTHING",
+      "viral_score": null,
+      "factors": null,
+      "fallback": false,
+      "summary": "",
+      "judged_by": "built-in judge",
+      "written_by": "built-in",
+      "liked": false
+    },
+    {
+      "streamer": "Kai Cenat",
+      "moment": "2956017265",
+      "t": 4047.0,
+      "score": 7583,
+      "viral": 0.4355,
+      "source": "clips",
+      "video_id": "B1U9p4vyhJE",
+      "title": "Sue Storm impressing Kai (Kai Cenat) \ud83d\udd25",
+      "clip_title": "Sue Storm impressing Kai",
+      "clip_ids": [
+        "YummyGenerousSparrowSeemsGood-tMd5ZGHtcMc5wuhX"
+      ],
+      "day": "2026-12-18",
+      "at": "2026-12-18T23:00:02+00:00",
+      "slot": "2026-12-18T23:00:00+00:00",
+      "quota_day": "2026-12-18",
+      "layout": "split",
+      "hook": "SUE STORM IMPRESSING KAI",
+      "viral_score": null,
+      "factors": null,
+      "fallback": false,
+      "summary": "",
+      "judged_by": "built-in judge",
+      "written_by": "built-in",
+      "liked": false
+    },
+    {
+      "streamer": "Jynxzi",
+      "moment": "2957922346",
+      "t": 16634.96,
+      "score": 2523,
+      "viral": 0.5714,
+      "source": "clips",
+      "video_id": "egXtMsH12Sc",
+      "title": "Jynxzi had chat in tears \ud83d\udc80",
+      "clip_title": "LMFAOAOAOAO",
+      "clip_ids": [
+        "SarcasticInterestingDogFutureMan-LfZFtKVTA3h84hkF"
+      ],
+      "day": "2026-12-19",
+      "at": "2026-12-19T00:00:02+00:00",
+      "slot": "2026-12-19T00:00:00+00:00",
+      "quota_day": "2026-12-18",
+      "layout": "split",
+      "hook": "WAIT FOR THE ENDING",
+      "viral_score": null,
+      "factors": null,
+      "fallback": false,
+      "summary": "",
+      "judged_by": "built-in judge",
+      "written_by": "built-in",
+      "liked": false
     }
   ],
   "used_clips": [
@@ -3745,7 +3891,12 @@
     "PiliableDarlingOstrichKippa-RkrnKSL6e_m7X5FX",
     "DependableHelpfulCurlewVoteNay-ezxbamEDbgAZl00x",
     "KawaiiTastyLeopardGingerPower-nX6Iee1UQn7SwsQv",
-    "DarlingEntertainingTaroArsonNoSexy-MXOAFITZ6Mc8ahbK"
+    "DarlingEntertainingTaroArsonNoSexy-MXOAFITZ6Mc8ahbK",
+    "PolishedMuddyDurianCorgiDerp-3aOoWpEwLwWP9-M-",
+    "SpookyKitschyNeanderthalJonCarnage-JdfevvtSI35gT_qe",
+    "CogentProtectiveAlmondMikeHogu-kUPYM8dP8bQ6GnCe",
+    "YummyGenerousSparrowSeemsGood-tMd5ZGHtcMc5wuhX",
+    "SarcasticInterestingDogFutureMan-LfZFtKVTA3h84hkF"
   ],
   "rejected": [
     {
