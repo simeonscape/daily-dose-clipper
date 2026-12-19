@@ -288,7 +288,8 @@
       13801.0,
       774.44,
       4035.51,
-      17524.12
+      17524.12,
+      11810.34
     ],
     "2952581724": [
       2515.37
@@ -3750,6 +3751,33 @@
       "judged_by": "built-in judge",
       "written_by": "built-in",
       "liked": true
+    },
+    {
+      "streamer": "ohnepixel",
+      "moment": "2957503924",
+      "t": 11810.34,
+      "score": 524,
+      "viral": 0.294,
+      "source": "clips",
+      "video_id": "6PItTslR27g",
+      "title": "Cant touch coach (ohnepixel) \ud83d\ude02",
+      "clip_title": "cant touch coach",
+      "clip_ids": [
+        "RoughNimbleCheddarDeIlluminati-XC6NTGQPn6tMPEZ-"
+      ],
+      "day": "2026-12-19",
+      "at": "2026-12-19T18:28:10+00:00",
+      "slot": "2026-12-19T18:00:00+00:00",
+      "quota_day": "2026-12-19",
+      "layout": "split",
+      "hook": "CANT TOUCH COACH",
+      "viral_score": null,
+      "factors": null,
+      "fallback": false,
+      "summary": "",
+      "judged_by": "built-in judge",
+      "written_by": "built-in",
+      "liked": false
     }
   ],
   "used_clips": [
@@ -3925,7 +3953,8 @@
     "CogentProtectiveAlmondMikeHogu-kUPYM8dP8bQ6GnCe",
     "YummyGenerousSparrowSeemsGood-tMd5ZGHtcMc5wuhX",
     "SarcasticInterestingDogFutureMan-LfZFtKVTA3h84hkF",
-    "EasyBigPigeonPeteZarollTie-x0Bv9UCMwEmP4Smd"
+    "EasyBigPigeonPeteZarollTie-x0Bv9UCMwEmP4Smd",
+    "RoughNimbleCheddarDeIlluminati-XC6NTGQPn6tMPEZ-"
   ],
   "rejected": [
     {
