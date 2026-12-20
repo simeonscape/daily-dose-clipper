@@ -346,7 +346,8 @@
       4047.0
     ],
     "2962715366": [
-      5663.78
+      5663.78,
+      4532.0
     ],
     "2962301983": [
       351.0
@@ -356,6 +357,9 @@
     ],
     "2963389952": [
       118.0
+    ],
+    "2944253931": [
+      6281.0
     ]
   },
   "posted": [
@@ -3898,6 +3902,60 @@
       "judged_by": "built-in judge",
       "written_by": "built-in",
       "liked": true
+    },
+    {
+      "streamer": "ohnepixel",
+      "moment": "2944253931",
+      "t": 6281.0,
+      "score": 679,
+      "viral": 0.2607,
+      "source": "clips",
+      "video_id": "axhtNOWYTo4",
+      "title": "Chat went crazy for ohnepixel \ud83d\udd25",
+      "clip_title": "drive",
+      "clip_ids": [
+        "FuriousEagerPlumageTheThing-0miGYOhe5Xdec3gZ"
+      ],
+      "day": "2026-12-20",
+      "at": "2026-12-20T22:26:59+00:00",
+      "slot": "2026-12-20T21:00:00+00:00",
+      "quota_day": "2026-12-20",
+      "layout": "split",
+      "hook": "ONE SHOT CHANGED EVERYTHING",
+      "viral_score": null,
+      "factors": null,
+      "fallback": false,
+      "summary": "",
+      "judged_by": "built-in judge",
+      "written_by": "built-in",
+      "liked": false
+    },
+    {
+      "streamer": "CaseOh",
+      "moment": "2962715366",
+      "t": 4532.0,
+      "score": 5789,
+      "viral": 0.3757,
+      "source": "clips",
+      "video_id": "v1Q-SNEP-Iw",
+      "title": "OH YEAH (CaseOh) \ud83d\ude02",
+      "clip_title": "OH YEAH",
+      "clip_ids": [
+        "BlightedCooperativeFalconDansGame-_pCNm5djhh_Tcc5l"
+      ],
+      "day": "2026-12-20",
+      "at": "2026-12-20T23:00:02+00:00",
+      "slot": "2026-12-20T23:00:00+00:00",
+      "quota_day": "2026-12-20",
+      "layout": "game",
+      "hook": "OH YEAH",
+      "viral_score": null,
+      "factors": null,
+      "fallback": false,
+      "summary": "",
+      "judged_by": "built-in judge",
+      "written_by": "built-in",
+      "liked": false
     }
   ],
   "used_clips": [
@@ -4078,7 +4136,9 @@
     "PhilanthropicCallousPeppermintChocolateRain-stWzA7VssmSK_Wa9",
     "IncredulousFastPotWTRuck-Bo6202mM0jLP22nC",
     "ElegantDistinctRavenSquadGoals-UtEtWi4VfR35qOmq",
-    "TacitFlirtyJamBigBrother-g9Dzl_9D6_m628wp"
+    "TacitFlirtyJamBigBrother-g9Dzl_9D6_m628wp",
+    "FuriousEagerPlumageTheThing-0miGYOhe5Xdec3gZ",
+    "BlightedCooperativeFalconDansGame-_pCNm5djhh_Tcc5l"
   ],
   "rejected": [
     {
