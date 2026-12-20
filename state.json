@@ -353,6 +353,9 @@
     ],
     "2962373907": [
       11575.06
+    ],
+    "2963389952": [
+      118.0
     ]
   },
   "posted": [
@@ -3868,6 +3871,33 @@
       "judged_by": "built-in judge",
       "written_by": "built-in",
       "liked": false
+    },
+    {
+      "streamer": "TypicalGamer",
+      "moment": "2963389952",
+      "t": 118.0,
+      "score": 393,
+      "viral": 0.3679,
+      "source": "clips",
+      "video_id": "MZG446cuGVE",
+      "title": "This clutch from TypicalGamer is unreal",
+      "clip_title": "\ud83d\udd34 TOURNEY w/ @peterbot and @richhomiequinn \ud83d\udd34 !BAE !JOGO",
+      "clip_ids": [
+        "TacitFlirtyJamBigBrother-g9Dzl_9D6_m628wp"
+      ],
+      "day": "2026-12-20",
+      "at": "2026-12-20T18:24:12+00:00",
+      "slot": "2026-12-20T18:00:00+00:00",
+      "quota_day": "2026-12-20",
+      "layout": "split",
+      "hook": "HE WAS NOT SUPPOSED TO HIT THAT",
+      "viral_score": null,
+      "factors": null,
+      "fallback": false,
+      "summary": "",
+      "judged_by": "built-in judge",
+      "written_by": "built-in",
+      "liked": true
     }
   ],
   "used_clips": [
@@ -4047,7 +4077,8 @@
     "RoughNimbleCheddarDeIlluminati-XC6NTGQPn6tMPEZ-",
     "PhilanthropicCallousPeppermintChocolateRain-stWzA7VssmSK_Wa9",
     "IncredulousFastPotWTRuck-Bo6202mM0jLP22nC",
-    "ElegantDistinctRavenSquadGoals-UtEtWi4VfR35qOmq"
+    "ElegantDistinctRavenSquadGoals-UtEtWi4VfR35qOmq",
+    "TacitFlirtyJamBigBrother-g9Dzl_9D6_m628wp"
   ],
   "rejected": [
     {
