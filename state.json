@@ -350,6 +350,9 @@
     ],
     "2962301983": [
       351.0
+    ],
+    "2962373907": [
+      11575.06
     ]
   },
   "posted": [
@@ -3838,6 +3841,33 @@
       "judged_by": "built-in judge",
       "written_by": "built-in",
       "liked": false
+    },
+    {
+      "streamer": "Jynxzi",
+      "moment": "2962373907",
+      "t": 11575.06,
+      "score": 3229,
+      "viral": 0.4359,
+      "source": "clips",
+      "video_id": "zQ05RfpJMOY",
+      "title": "Holy rare one (Jynxzi) \ud83d\ude02",
+      "clip_title": "holy rare one",
+      "clip_ids": [
+        "ElegantDistinctRavenSquadGoals-UtEtWi4VfR35qOmq"
+      ],
+      "day": "2026-12-20",
+      "at": "2026-12-20T02:00:02+00:00",
+      "slot": "2026-12-20T02:00:00+00:00",
+      "quota_day": "2026-12-19",
+      "layout": "split",
+      "hook": "HOLY RARE ONE",
+      "viral_score": null,
+      "factors": null,
+      "fallback": false,
+      "summary": "",
+      "judged_by": "built-in judge",
+      "written_by": "built-in",
+      "liked": false
     }
   ],
   "used_clips": [
@@ -4016,7 +4046,8 @@
     "EasyBigPigeonPeteZarollTie-x0Bv9UCMwEmP4Smd",
     "RoughNimbleCheddarDeIlluminati-XC6NTGQPn6tMPEZ-",
     "PhilanthropicCallousPeppermintChocolateRain-stWzA7VssmSK_Wa9",
-    "IncredulousFastPotWTRuck-Bo6202mM0jLP22nC"
+    "IncredulousFastPotWTRuck-Bo6202mM0jLP22nC",
+    "ElegantDistinctRavenSquadGoals-UtEtWi4VfR35qOmq"
   ],
   "rejected": [
     {
