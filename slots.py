@@ -19,10 +19,11 @@ STATE = os.path.join(HERE, "state.json")
 
 EARLY = timedelta(minutes=80)   # start this long before a posting time, at most
 LATE = timedelta(minutes=45)    # if GitHub starts the run late, still post up to this long after
-# GitHub often starts the hourly run only every ~2 hours, so a slot with no run
-# near it would be lost. A missed slot is still posted (straight away) by the
-# next run up to this long after its time, oldest first.
-CATCHUP = timedelta(hours=3)
+# GitHub often starts the hourly run only every ~2 hours, and sometimes not for
+# 5 hours (Dec 20: no run 13:15-18:18 UTC, so the 10:00 ET slot was lost at
+# 3 h). A missed slot is still posted (straight away) by the next run up to
+# this long after its time, oldest first.
+CATCHUP = timedelta(hours=8)
 
 
 def quota_day(when=None):

@@ -285,8 +285,8 @@ def test_fast_lane_keeps_quota_for_scheduled_slots():
     late = datetime(2026, 12, 15, 22, 30, tzinfo=timezone.utc)         # 17:30 ET: 15:00 and 16:00 missed but still caught up
     assert slots.scheduled_left({"posted": []}, cfg, late) == 5
     # only once a slot is more than CATCHUP old does it stop holding quota back
-    later = datetime(2026, 12, 16, 0, 30, tzinfo=timezone.utc)         # 19:30 ET: 15:00 and 16:00 are over 3 h old
-    assert slots.scheduled_left({"posted": []}, cfg, later) == 3
+    later = datetime(2026, 12, 16, 4, 30, tzinfo=timezone.utc)         # 23:30 ET: 15:00 is over 8 h old
+    assert slots.scheduled_left({"posted": []}, cfg, later) == 4
     # all 5 scheduled already posted: the 6th (fast) fits only if no like ate its room
     full = {"posted": [post(i, 15 + i, False) for i in range(5)]}
     assert slots.fast_fits(full, cfg, late) is True        # 5 x 1,650 + 1,650 = 9,900
@@ -311,6 +311,10 @@ def test_missed_slot_is_caught_up():
     assert slots.due_slot(cfg, state, now).isoformat() == "2026-12-15T22:00:00+00:00"
     # a slot this run already tried (and couldn't fill) is skipped, so the run moves on
     assert slots.due_slot(cfg, state, now, skip=["2026-12-15T22:00:00+00:00"]).isoformat() == "2026-12-15T23:00:00+00:00"
-    # nothing due in the morning, and a slot over 3 hours old is given up
+    # nothing due in the morning, and a slot over 8 hours old is given up
     assert slots.due_slot(cfg, {"posted": []}, at("2026-12-15T12:00:00+00:00")) is None
-    assert slots.due_slot(cfg, {"posted": []}, at("2026-12-16T01:30:00+00:00")).isoformat() == "2026-12-15T23:00:00+00:00"
+    assert slots.due_slot(cfg, {"posted": []}, at("2026-12-16T05:30:00+00:00")).isoformat() == "2026-12-15T22:00:00+00:00"
+    # Dec 20 (Sunday): GitHub ran nothing from 13:15 to 18:18 UTC. The 10:00 ET
+    # slot (15:00 UTC) is 3 h 18 min old by then and must still be posted first.
+    cfg["post_times_weekend"] = ["10:00", "13:00", "16:00", "18:00", "21:00"]
+    assert slots.due_slot(cfg, {"posted": []}, at("2026-12-20T18:18:00+00:00")).isoformat() == "2026-12-20T15:00:00+00:00"
