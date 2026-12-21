@@ -363,6 +363,12 @@
     ],
     "2963591977": [
       9813.73
+    ],
+    "2963221088": [
+      7928.69
+    ],
+    "2964308233": [
+      7697.0
     ]
   },
   "posted": [
@@ -3986,6 +3992,60 @@
       "judged_by": "built-in judge",
       "written_by": "built-in",
       "liked": false
+    },
+    {
+      "streamer": "Jynxzi",
+      "moment": "2963221088",
+      "t": 7928.69,
+      "score": 5870,
+      "viral": 0.405,
+      "source": "clips",
+      "video_id": "9xBbxhLnsRw",
+      "title": "Jynxzi will never live this down \ud83d\udc80",
+      "clip_title": "Philippians 4:8",
+      "clip_ids": [
+        "CarelessCrackyDelicataKippa-imgAUtAIFRUHRZ_s"
+      ],
+      "day": "2026-12-21",
+      "at": "2026-12-21T20:00:02+00:00",
+      "slot": "2026-12-21T20:00:00+00:00",
+      "quota_day": "2026-12-21",
+      "layout": "split",
+      "hook": "IT ALL FELL APART",
+      "viral_score": null,
+      "factors": null,
+      "fallback": false,
+      "summary": "",
+      "judged_by": "built-in judge",
+      "written_by": "built-in",
+      "liked": true
+    },
+    {
+      "streamer": "TypicalGamer",
+      "moment": "2964308233",
+      "t": 7697.0,
+      "score": 431,
+      "viral": 0.2906,
+      "source": "clips",
+      "video_id": "X_hd7jpIBLM",
+      "title": "TypicalGamer saw the twist and froze \ud83d\ude33",
+      "clip_title": "iii",
+      "clip_ids": [
+        "BlazingEasySnakeKevinTurtle-7T_IddjSEEqc_bsr"
+      ],
+      "day": "2026-12-21",
+      "at": "2026-12-21T21:00:02+00:00",
+      "slot": "2026-12-21T21:00:00+00:00",
+      "quota_day": "2026-12-21",
+      "layout": "pip",
+      "hook": "HE FROZE ON CAMERA",
+      "viral_score": null,
+      "factors": null,
+      "fallback": false,
+      "summary": "",
+      "judged_by": "",
+      "written_by": "built-in",
+      "liked": false
     }
   ],
   "used_clips": [
@@ -4169,7 +4229,9 @@
     "TacitFlirtyJamBigBrother-g9Dzl_9D6_m628wp",
     "FuriousEagerPlumageTheThing-0miGYOhe5Xdec3gZ",
     "BlightedCooperativeFalconDansGame-_pCNm5djhh_Tcc5l",
-    "GlutenFreePoisedLegRitzMitz-zSf2NTuWvQSUvC8P"
+    "GlutenFreePoisedLegRitzMitz-zSf2NTuWvQSUvC8P",
+    "CarelessCrackyDelicataKippa-imgAUtAIFRUHRZ_s",
+    "BlazingEasySnakeKevinTurtle-7T_IddjSEEqc_bsr"
   ],
   "rejected": [
     {
