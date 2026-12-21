@@ -360,6 +360,9 @@
     ],
     "2944253931": [
       6281.0
+    ],
+    "2963591977": [
+      9813.73
     ]
   },
   "posted": [
@@ -3956,6 +3959,33 @@
       "judged_by": "built-in judge",
       "written_by": "built-in",
       "liked": false
+    },
+    {
+      "streamer": "Kai Cenat",
+      "moment": "2963591977",
+      "t": 9813.73,
+      "score": 5611,
+      "viral": 0.5915,
+      "source": "clips",
+      "video_id": "1viRVmlZ8KI",
+      "title": "Kai Cenat couldn't stop laughing at this \ud83d\ude02",
+      "clip_title": "???",
+      "clip_ids": [
+        "GlutenFreePoisedLegRitzMitz-zSf2NTuWvQSUvC8P"
+      ],
+      "day": "2026-12-21",
+      "at": "2026-12-21T02:05:59+00:00",
+      "slot": "2026-12-21T02:00:00+00:00",
+      "quota_day": "2026-12-20",
+      "layout": "split",
+      "hook": "CHAT SAW IT COMING, HE DIDN'T",
+      "viral_score": null,
+      "factors": null,
+      "fallback": false,
+      "summary": "",
+      "judged_by": "built-in judge",
+      "written_by": "built-in",
+      "liked": false
     }
   ],
   "used_clips": [
@@ -4138,7 +4168,8 @@
     "ElegantDistinctRavenSquadGoals-UtEtWi4VfR35qOmq",
     "TacitFlirtyJamBigBrother-g9Dzl_9D6_m628wp",
     "FuriousEagerPlumageTheThing-0miGYOhe5Xdec3gZ",
-    "BlightedCooperativeFalconDansGame-_pCNm5djhh_Tcc5l"
+    "BlightedCooperativeFalconDansGame-_pCNm5djhh_Tcc5l",
+    "GlutenFreePoisedLegRitzMitz-zSf2NTuWvQSUvC8P"
   ],
   "rejected": [
     {
