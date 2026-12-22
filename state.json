@@ -75,7 +75,8 @@
     "2933599748": [
       592.33,
       3160.27,
-      17367.02
+      17367.02,
+      35222.0
     ],
     "2937666104": [
       2604.0,
@@ -369,6 +370,12 @@
     ],
     "2964308233": [
       7697.0
+    ],
+    "2964622055": [
+      12812.07
+    ],
+    "2964358650": [
+      6583.35
     ]
   },
   "posted": [
@@ -4046,6 +4053,87 @@
       "judged_by": "",
       "written_by": "built-in",
       "liked": false
+    },
+    {
+      "streamer": "ohnepixel",
+      "moment": "2933599748",
+      "t": 35222.0,
+      "score": 646,
+      "viral": 0.3025,
+      "source": "clips",
+      "video_id": "H39TpQG0gpM",
+      "title": "The jump scare ohnepixel never saw coming",
+      "clip_title": "LOL",
+      "clip_ids": [
+        "DignifiedTameChickenJonCarnage-XHGrSoUL_Nn0Sew4"
+      ],
+      "day": "2026-12-22",
+      "at": "2026-12-22T01:27:32+00:00",
+      "slot": "2026-12-21T22:00:00+00:00",
+      "quota_day": "2026-12-21",
+      "layout": "split",
+      "hook": "THAT CAME OUT OF NOWHERE",
+      "viral_score": null,
+      "factors": null,
+      "fallback": false,
+      "summary": "",
+      "judged_by": "built-in judge",
+      "written_by": "built-in",
+      "liked": false
+    },
+    {
+      "streamer": "CaseOh",
+      "moment": "2964622055",
+      "t": 12812.07,
+      "score": 6249,
+      "viral": 0.4432,
+      "source": "clips",
+      "video_id": "4nXNxXsGSv0",
+      "title": "\ud83d\ude2dLMAOO?/ GOO GOO GAGA \ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02 (CaseOh)",
+      "clip_title": "\ud83d\ude2dLMAOO?/ GOO GOO GAGA \ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02",
+      "clip_ids": [
+        "ColdChillyCrowThisIsSparta-bWJ0G5_IWy--msdr"
+      ],
+      "day": "2026-12-22",
+      "at": "2026-12-22T01:32:22+00:00",
+      "slot": "2026-12-21T23:00:00+00:00",
+      "quota_day": "2026-12-21",
+      "layout": "game",
+      "hook": "\ud83d\ude2dLMAOO?/ GOO GOO GAGA \ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02",
+      "viral_score": null,
+      "factors": null,
+      "fallback": false,
+      "summary": "",
+      "judged_by": "built-in judge",
+      "written_by": "built-in",
+      "liked": false
+    },
+    {
+      "streamer": "Kai Cenat",
+      "moment": "2964358650",
+      "t": 6583.35,
+      "score": 4856,
+      "viral": 0.3772,
+      "source": "clips",
+      "video_id": "IE1zSa2PXoU",
+      "title": "Kai Cenat did NOT expect this \ud83d\ude33",
+      "clip_title": "LMAOO",
+      "clip_ids": [
+        "OutstandingEmpathicBulgogiUncleNox-3GOwub6swrVmt-Ym"
+      ],
+      "day": "2026-12-22",
+      "at": "2026-12-22T01:38:03+00:00",
+      "slot": "2026-12-22T00:00:00+00:00",
+      "quota_day": "2026-12-21",
+      "layout": "game",
+      "hook": "WAIT FOR THE LAST SECOND",
+      "viral_score": null,
+      "factors": null,
+      "fallback": false,
+      "summary": "",
+      "judged_by": "",
+      "written_by": "built-in",
+      "liked": false
     }
   ],
   "used_clips": [
@@ -4231,7 +4319,10 @@
     "BlightedCooperativeFalconDansGame-_pCNm5djhh_Tcc5l",
     "GlutenFreePoisedLegRitzMitz-zSf2NTuWvQSUvC8P",
     "CarelessCrackyDelicataKippa-imgAUtAIFRUHRZ_s",
-    "BlazingEasySnakeKevinTurtle-7T_IddjSEEqc_bsr"
+    "BlazingEasySnakeKevinTurtle-7T_IddjSEEqc_bsr",
+    "DignifiedTameChickenJonCarnage-XHGrSoUL_Nn0Sew4",
+    "ColdChillyCrowThisIsSparta-bWJ0G5_IWy--msdr",
+    "OutstandingEmpathicBulgogiUncleNox-3GOwub6swrVmt-Ym"
   ],
   "rejected": [
     {
