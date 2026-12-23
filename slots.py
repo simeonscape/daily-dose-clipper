@@ -73,6 +73,19 @@ def fast_today(state, cfg, when=None):
     return n
 
 
+def live_today(state, cfg, when=None):
+    """Shorts posted from live moments today, capped by live.max_per_day."""
+    today = local_day(cfg, when)
+    n = 0
+    for p in state["posted"]:
+        if p.get("video_id") and p.get("source") == "live" and not p.get("deleted") and p.get("at"):
+            try:
+                n += local_day(cfg, datetime.fromisoformat(p["at"])) == today
+            except ValueError:
+                pass
+    return n
+
+
 UPLOAD_UNITS = 1650      # upload 1,600 + first comment 50
 LIKE_UNITS = 50
 DAILY_UNITS = 10000

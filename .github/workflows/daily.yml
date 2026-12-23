@@ -2,7 +2,8 @@ name: Daily clips
 
 on:
   schedule:
-    # Every hour. The "check" job below only goes ahead when one of the
+    # Every hour, but GitHub often runs this only a few times a day, so the Live
+    # watcher also starts it for each posting time. The "check" job below only goes ahead when one of the
     # post_times in config.yaml is coming up, so most runs stop after a few seconds.
     - cron: "10 * * * *"
   workflow_dispatch:
@@ -21,6 +22,10 @@ on:
         description: "Make the video but don't upload it"
         type: boolean
         default: true
+      scheduled:
+        description: "Started by the Live watcher for a posting time (leave off)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write   # to save state.json (which moments were already posted)
@@ -47,7 +52,7 @@ jobs:
 
   clip:
     needs: check
-    if: github.event_name == 'workflow_dispatch' || needs.check.outputs.slot != ''
+    if: (github.event_name == 'workflow_dispatch' && !inputs.scheduled) || needs.check.outputs.slot != ''
     runs-on: ubuntu-latest
     timeout-minutes: 200
     steps:
@@ -121,7 +126,7 @@ jobs:
           TWITCHDOWNLOADER_CLI: ./TwitchDownloaderCLI
           PYTHONUNBUFFERED: "1"
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.scheduled }}" != "true" ]; then
             args="--clips ${{ inputs.clips }} --streamer ${{ inputs.streamer }}"
             [ "${{ inputs.dry_run }}" = "true" ] && args="$args --dry-run"
             python run.py $args

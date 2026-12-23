@@ -3,8 +3,8 @@
   ChatListener  - Twitch chat over IRC, read-only and anonymous (no login).
   Detector      - how far chat is above its own normal (robust z-score), with
                   the same weighting as the VOD chat spikes.
-  RateTrigger   - chat speed per 1,000 viewers; fires on a viral moment,
-                  but only when chat is reacting (LOL, CLIP IT, OMG, DAMN...).
+  RateTrigger   - chat speed per 1,000 viewers; fires when it jumps far above
+                  this stream's own normal, but only when chat is reacting (LOL, CLIP IT, OMG, DAMN...).
 
 watcher.py uses these to watch the streamers' chats around the clock and
 signal the clipper (the "Clip now" workflow) when one explodes.
@@ -163,20 +163,20 @@ class RateTrigger:
     """Chat speed per 1,000 viewers: messages a minute (measured over the last
     `window_s` seconds) divided by viewers / 1000.
 
-    A moment fires when the rate goes over `threshold` AND chat is clearly
-    faster than this stream's own normal (`min_z`), so a chat that's always
-    fast doesn't fire all day, AND chat is reacting: at least
-    `min_reaction_share` of the messages (and `min_reactions` of them) are
-    LOL / CLIP IT / OMG / DAMN-type messages, not hellos. That keeps out a
-    stream start where everybody says hello. It reports the peak once chat
-    slows down again.
+    A moment fires when the rate jumps to `jump` times this stream's own normal
+    (the median of the last hour) AND is statistically unusual (`min_z`), AND
+    chat is reacting: at least `min_reaction_share` of the messages (and
+    `min_reactions` of them) are LOL / CLIP IT / OMG / DAMN-type messages, not
+    hellos. A fixed number can't work: a 50,000-viewer chat normally runs at
+    about 8 messages a minute per 1,000 viewers, a small one many times that.
+    It reports the peak once chat slows down again.
     """
 
-    def __init__(self, threshold=100.0, window_s=20.0, min_z=3.0, cooldown_s=120.0,
-                 min_reaction_share=0.3, min_reactions=8):
-        self.threshold, self.window_s, self.min_z, self.cooldown_s = threshold, window_s, min_z, cooldown_s
+    def __init__(self, jump=3.0, window_s=20.0, min_z=3.0, cooldown_s=120.0,
+                 min_reaction_share=0.15, min_reactions=8, warmup_s=150.0):
+        self.jump, self.window_s, self.min_z, self.cooldown_s = jump, window_s, min_z, cooldown_s
         self.min_reaction_share, self.min_reactions = min_reaction_share, min_reactions
-        self.z = Detector(warmup_s=90, window_s=window_s)
+        self.z = Detector(warmup_s=warmup_s, window_s=window_s)     # warmup: learn the normal first
         self.open = None
         self.last = 0.0
         self.peak_rate = 0.0       # highest rate seen in this watch (for the logs)
@@ -208,19 +208,24 @@ class RateTrigger:
             if r > self.open["rate"]:
                 z, _ = self.z.z_now(messages, now)
                 self.open.update(t=now - self.window_s / 2, rate=r, z=max(z, self.open["z"]))
-            if r < 0.6 * self.threshold or now - self.open["t"] > 45:
+            if r < 0.6 * self.open["level"] or now - self.open["t"] > 45:
                 done, self.open = self.open, None
                 self.last = now
                 if done["z"] < self.min_z:
-                    return None
-                if done["reactions"] < self.min_reactions or done["reaction_share"] < self.min_reaction_share:
+                    done["skipped"] = "chat jumped, but not unusually so for this stream"
+                elif done["reactions"] < self.min_reactions or done["reaction_share"] < self.min_reaction_share:
                     done["skipped"] = "chat was fast but not reacting (no LOL / CLIP IT / OMG...)"
                 return done
-        elif warm and r >= self.threshold and now - self.last >= self.cooldown_s:
+        elif warm and r >= self.level() and now - self.last >= self.cooldown_s:
             z, _ = self.z.z_now(messages, now)
             n, share = self.reactions(messages, now)
-            self.open = {"t": now - self.window_s / 2, "rate": r, "z": z, "reactions": n, "reaction_share": share}
+            self.open = {"t": now - self.window_s / 2, "rate": r, "z": z, "reactions": n, "reaction_share": share,
+                         "level": self.level()}
         return None
+
+    def level(self):
+        """The rate that counts as a jump right now."""
+        return self.jump * max(1.0, self.typical())
 
     def typical(self):
         if not self.rates:
