@@ -276,7 +276,8 @@
       27103.0
     ],
     "2955484406": [
-      2592.99
+      2592.99,
+      17740.24
     ],
     "2956741889": [
       5274.0,
@@ -335,7 +336,8 @@
       9381.72
     ],
     "2960593112": [
-      5585.28
+      5585.28,
+      4892.0
     ],
     "2961819959": [
       1167.0
@@ -376,6 +378,15 @@
     ],
     "2964358650": [
       6583.35
+    ],
+    "2965434803": [
+      12718.27
+    ],
+    "2965527003": [
+      1835.95
+    ],
+    "2965099067": [
+      14546.98
     ]
   },
   "posted": [
@@ -4134,6 +4145,141 @@
       "judged_by": "",
       "written_by": "built-in",
       "liked": false
+    },
+    {
+      "streamer": "TypicalGamer",
+      "moment": "2965434803",
+      "t": 12718.27,
+      "score": 357,
+      "viral": 0.3603,
+      "source": "clips",
+      "video_id": "J9slgPwVaIw",
+      "title": "3 peter griffins, crazy (TypicalGamer) \ud83d\ude33",
+      "clip_title": "3 peter griffins, crazy",
+      "clip_ids": [
+        "PrettiestPleasantHamsterNinjaGrumpy-M6cmUIxNE8UEK8pa"
+      ],
+      "day": "2026-12-22",
+      "at": "2026-12-22T21:59:54+00:00",
+      "slot": "2026-12-22T20:00:00+00:00",
+      "quota_day": "2026-12-22",
+      "layout": "pip",
+      "hook": "3 PETER GRIFFINS, CRAZY",
+      "viral_score": null,
+      "factors": null,
+      "fallback": false,
+      "summary": "",
+      "judged_by": "",
+      "written_by": "built-in",
+      "liked": true
+    },
+    {
+      "streamer": "ohnepixel",
+      "moment": "2955484406",
+      "t": 17740.24,
+      "score": 481,
+      "viral": 0.2686,
+      "source": "clips",
+      "video_id": "jM61iQFD94U",
+      "title": "Krillion-zelda (ohnepixel) \ud83d\ude33",
+      "clip_title": "krillion-zelda",
+      "clip_ids": [
+        "BoringCrunchyNoodleFloof-b8yvyeoJRSM9a5a0"
+      ],
+      "day": "2026-12-22",
+      "at": "2026-12-22T22:03:03+00:00",
+      "slot": "2026-12-22T21:00:00+00:00",
+      "quota_day": "2026-12-22",
+      "layout": "split",
+      "hook": "KRILLION-ZELDA",
+      "viral_score": null,
+      "factors": null,
+      "fallback": false,
+      "summary": "",
+      "judged_by": "built-in judge",
+      "written_by": "built-in",
+      "liked": false
+    },
+    {
+      "streamer": "CaseOh",
+      "moment": "2965527003",
+      "t": 1835.95,
+      "score": 3030,
+      "viral": 0.3975,
+      "source": "clips",
+      "video_id": "T4y53lzY0mM",
+      "title": "Weird car accident (CaseOh) \ud83d\udc80",
+      "clip_title": "weird car accident",
+      "clip_ids": [
+        "TenuousPlayfulCasetteCeilingCat-mw5ntUYsEjSqr8-8"
+      ],
+      "day": "2026-12-22",
+      "at": "2026-12-22T22:06:46+00:00",
+      "slot": "2026-12-22T22:00:00+00:00",
+      "quota_day": "2026-12-22",
+      "layout": "split",
+      "hook": "WEIRD CAR ACCIDENT",
+      "viral_score": null,
+      "factors": null,
+      "fallback": false,
+      "summary": "",
+      "judged_by": "built-in judge",
+      "written_by": "built-in",
+      "liked": false
+    },
+    {
+      "streamer": "Jynxzi",
+      "moment": "2960593112",
+      "t": 4892.0,
+      "score": 3194,
+      "viral": 0.5588,
+      "source": "clips",
+      "video_id": "ysPRI-mVm3E",
+      "title": "The exact moment Jynxzi lost all dignity",
+      "clip_title": "madarjende",
+      "clip_ids": [
+        "PowerfulInspiringKiwiBrokeBack-90XANQNcmM3K7ZJI"
+      ],
+      "day": "2026-12-22",
+      "at": "2026-12-22T23:00:02+00:00",
+      "slot": "2026-12-22T23:00:00+00:00",
+      "quota_day": "2026-12-22",
+      "layout": "split",
+      "hook": "THIS GOT EVERYONE",
+      "viral_score": null,
+      "factors": null,
+      "fallback": false,
+      "summary": "",
+      "judged_by": "built-in judge",
+      "written_by": "built-in",
+      "liked": false
+    },
+    {
+      "streamer": "Kai Cenat",
+      "moment": "2965099067",
+      "t": 14546.98,
+      "score": 4886,
+      "viral": 0.3819,
+      "source": "clips",
+      "video_id": "r2m9xY-MWPA",
+      "title": "AMP GETS PULLED OVER (Kai Cenat) \ud83d\ude33",
+      "clip_title": "AMP GETS PULLED OVER",
+      "clip_ids": [
+        "DeadYummyKleeEleGiggle-Gzx9Y0AJfpdWq4Ic"
+      ],
+      "day": "2026-12-23",
+      "at": "2026-12-23T00:00:02+00:00",
+      "slot": "2026-12-23T00:00:00+00:00",
+      "quota_day": "2026-12-22",
+      "layout": "game",
+      "hook": "AMP GETS PULLED OVER",
+      "viral_score": null,
+      "factors": null,
+      "fallback": false,
+      "summary": "",
+      "judged_by": "",
+      "written_by": "built-in",
+      "liked": false
     }
   ],
   "used_clips": [
@@ -4322,7 +4468,12 @@
     "BlazingEasySnakeKevinTurtle-7T_IddjSEEqc_bsr",
     "DignifiedTameChickenJonCarnage-XHGrSoUL_Nn0Sew4",
     "ColdChillyCrowThisIsSparta-bWJ0G5_IWy--msdr",
-    "OutstandingEmpathicBulgogiUncleNox-3GOwub6swrVmt-Ym"
+    "OutstandingEmpathicBulgogiUncleNox-3GOwub6swrVmt-Ym",
+    "PrettiestPleasantHamsterNinjaGrumpy-M6cmUIxNE8UEK8pa",
+    "BoringCrunchyNoodleFloof-b8yvyeoJRSM9a5a0",
+    "TenuousPlayfulCasetteCeilingCat-mw5ntUYsEjSqr8-8",
+    "PowerfulInspiringKiwiBrokeBack-90XANQNcmM3K7ZJI",
+    "DeadYummyKleeEleGiggle-Gzx9Y0AJfpdWq4Ic"
   ],
   "rejected": [
     {
