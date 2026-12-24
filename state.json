@@ -277,7 +277,8 @@
     ],
     "2955484406": [
       2592.99,
-      17740.24
+      17740.24,
+      12309.55
     ],
     "2956741889": [
       5274.0,
@@ -386,7 +387,8 @@
     ],
     "2965527003": [
       1835.95,
-      9351.0
+      9351.0,
+      8652.0
     ],
     "2965099067": [
       14546.98
@@ -4425,6 +4427,60 @@
       "judged_by": "",
       "written_by": "built-in",
       "liked": false
+    },
+    {
+      "streamer": "ohnepixel",
+      "moment": "2955484406",
+      "t": 12309.55,
+      "score": 223,
+      "viral": 0.3312,
+      "source": "clips",
+      "video_id": "UpzorpSpCAo",
+      "title": "Nobody told ohnepixel the game was a comedy",
+      "clip_title": "lebron",
+      "clip_ids": [
+        "CoyBoredRadishMVGame-mq-42cmkyePzOhs1"
+      ],
+      "day": "2026-12-24",
+      "at": "2026-12-24T20:00:02+00:00",
+      "slot": "2026-12-24T20:00:00+00:00",
+      "quota_day": "2026-12-24",
+      "layout": "split",
+      "hook": "NO ONE WAS READY FOR THIS",
+      "viral_score": null,
+      "factors": null,
+      "fallback": false,
+      "summary": "",
+      "judged_by": "built-in judge",
+      "written_by": "built-in",
+      "liked": true
+    },
+    {
+      "streamer": "CaseOh",
+      "moment": "2965527003",
+      "t": 8652.0,
+      "score": 8092,
+      "viral": 0.3799,
+      "source": "clips",
+      "video_id": "aa0vzHlo46w",
+      "title": "CaseOh's biggest moment of the stream",
+      "clip_title": "cute",
+      "clip_ids": [
+        "BigFastCasetteShazBotstix-ogytDufWpas9p-0Y"
+      ],
+      "day": "2026-12-24",
+      "at": "2026-12-24T21:00:02+00:00",
+      "slot": "2026-12-24T21:00:00+00:00",
+      "quota_day": "2026-12-24",
+      "layout": "split",
+      "hook": "WATCH THIS",
+      "viral_score": null,
+      "factors": null,
+      "fallback": false,
+      "summary": "",
+      "judged_by": "built-in judge",
+      "written_by": "built-in",
+      "liked": false
     }
   ],
   "used_clips": [
@@ -4624,7 +4680,9 @@
     "CalmAbstemiousGrouseCoolCat-BCSXAjlqCXPsNlM2",
     "VibrantAnnoyingGrassSeemsGood-3PIerEU1KTrbjm-e",
     "DeterminedFurtiveEggplantNerfRedBlaster-X_lm5pyXD_cImjIt",
-    "PowerfulEndearingGuanacoLitty-fumB1J3uzWgpoCBM"
+    "PowerfulEndearingGuanacoLitty-fumB1J3uzWgpoCBM",
+    "CoyBoredRadishMVGame-mq-42cmkyePzOhs1",
+    "BigFastCasetteShazBotstix-ogytDufWpas9p-0Y"
   ],
   "rejected": [
     {
