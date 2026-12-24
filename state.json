@@ -312,7 +312,8 @@
       4481.0
     ],
     "2956458034": [
-      2463.96
+      2463.96,
+      8841.46
     ],
     "2959157269": [
       3603.35
@@ -340,7 +341,8 @@
       4892.0
     ],
     "2961819959": [
-      1167.0
+      1167.0,
+      18791.0
     ],
     "2961812377": [
       10015.0
@@ -383,10 +385,17 @@
       12718.27
     ],
     "2965527003": [
-      1835.95
+      1835.95,
+      9351.0
     ],
     "2965099067": [
       14546.98
+    ],
+    "2966105307": [
+      4833.0
+    ],
+    "2966107028": [
+      9183.0
     ]
   },
   "posted": [
@@ -4280,6 +4289,142 @@
       "judged_by": "",
       "written_by": "built-in",
       "liked": false
+    },
+    {
+      "streamer": "ohnepixel",
+      "moment": "2956458034",
+      "t": 8841.46,
+      "score": 400,
+      "viral": 0.2533,
+      "source": "clips",
+      "video_id": "xiJtPxm1RO8",
+      "title": "ohnepixel is different \ud83d\udc10",
+      "clip_title": "ace",
+      "clip_ids": [
+        "BetterThoughtfulHerdOhMyDog-fofeAX3Bb78MA8h0"
+      ],
+      "day": "2026-12-23",
+      "at": "2026-12-23T22:57:55+00:00",
+      "slot": "2026-12-23T20:00:00+00:00",
+      "quota_day": "2026-12-23",
+      "layout": "split",
+      "hook": "WATCH HIM LOCK IN",
+      "viral_score": null,
+      "factors": null,
+      "fallback": false,
+      "summary": "",
+      "judged_by": "built-in judge",
+      "written_by": "built-in",
+      "liked": true
+    },
+    {
+      "streamer": "CaseOh",
+      "moment": "2965527003",
+      "t": 9351.0,
+      "score": 3518,
+      "viral": 0.3946,
+      "source": "clips",
+      "video_id": "UTPZz4ylEdk",
+      "title": "Still man (CaseOh) \ud83d\ude33",
+      "clip_title": "still man",
+      "clip_ids": [
+        "FrailJoyousBananaDAESuppy-SEzgbKzeasMGxRzO",
+        "CalmAbstemiousGrouseCoolCat-BCSXAjlqCXPsNlM2"
+      ],
+      "day": "2026-12-23",
+      "at": "2026-12-23T23:02:49+00:00",
+      "slot": "2026-12-23T21:00:00+00:00",
+      "quota_day": "2026-12-23",
+      "layout": "pip",
+      "hook": "STILL MAN",
+      "viral_score": null,
+      "factors": null,
+      "fallback": false,
+      "summary": "",
+      "judged_by": "built-in judge",
+      "written_by": "built-in",
+      "liked": false
+    },
+    {
+      "streamer": "TypicalGamer",
+      "moment": "2961819959",
+      "t": 18791.0,
+      "score": 1398,
+      "viral": 0.2873,
+      "source": "clips",
+      "video_id": "BUI73tkqWnc",
+      "title": "Typical going for the 14 infinite run (TypicalGamer) \ud83d\ude33",
+      "clip_title": "typical going for the 14 infinite run",
+      "clip_ids": [
+        "VibrantAnnoyingGrassSeemsGood-3PIerEU1KTrbjm-e"
+      ],
+      "day": "2026-12-23",
+      "at": "2026-12-23T23:12:01+00:00",
+      "slot": "2026-12-23T22:00:00+00:00",
+      "quota_day": "2026-12-23",
+      "layout": "pip",
+      "hook": "TYPICAL GOING FOR THE 14 INFINITE RUN",
+      "viral_score": null,
+      "factors": null,
+      "fallback": false,
+      "summary": "",
+      "judged_by": "",
+      "written_by": "built-in",
+      "liked": false
+    },
+    {
+      "streamer": "Jynxzi",
+      "moment": "2966105307",
+      "t": 4833.0,
+      "score": 2044,
+      "viral": 0.4207,
+      "source": "clips",
+      "video_id": "-UWeV0Q8jqU",
+      "title": "Jynxzi cooks at chess \ud83d\ude02",
+      "clip_title": "jynxzi cooks at chess",
+      "clip_ids": [
+        "DeterminedFurtiveEggplantNerfRedBlaster-X_lm5pyXD_cImjIt"
+      ],
+      "day": "2026-12-23",
+      "at": "2026-12-23T23:17:08+00:00",
+      "slot": "2026-12-23T23:00:00+00:00",
+      "quota_day": "2026-12-23",
+      "layout": "split",
+      "hook": "JYNXZI COOKS AT CHESS",
+      "viral_score": null,
+      "factors": null,
+      "fallback": false,
+      "summary": "",
+      "judged_by": "built-in judge",
+      "written_by": "built-in",
+      "liked": false
+    },
+    {
+      "streamer": "Kai Cenat",
+      "moment": "2966107028",
+      "t": 9183.0,
+      "score": 3680,
+      "viral": 0.446,
+      "source": "clips",
+      "video_id": "7lCRA6Y75YU",
+      "title": "Walmart shopping with kai and agent (Kai Cenat) \ud83d\ude33",
+      "clip_title": "walmart shopping with kai and agent",
+      "clip_ids": [
+        "PowerfulEndearingGuanacoLitty-fumB1J3uzWgpoCBM"
+      ],
+      "day": "2026-12-24",
+      "at": "2026-12-24T00:00:02+00:00",
+      "slot": "2026-12-24T00:00:00+00:00",
+      "quota_day": "2026-12-23",
+      "layout": "game",
+      "hook": "WALMART SHOPPING WITH KAI AND AGENT",
+      "viral_score": null,
+      "factors": null,
+      "fallback": false,
+      "summary": "",
+      "judged_by": "",
+      "written_by": "built-in",
+      "liked": false
     }
   ],
   "used_clips": [
@@ -4473,7 +4618,13 @@
     "BoringCrunchyNoodleFloof-b8yvyeoJRSM9a5a0",
     "TenuousPlayfulCasetteCeilingCat-mw5ntUYsEjSqr8-8",
     "PowerfulInspiringKiwiBrokeBack-90XANQNcmM3K7ZJI",
-    "DeadYummyKleeEleGiggle-Gzx9Y0AJfpdWq4Ic"
+    "DeadYummyKleeEleGiggle-Gzx9Y0AJfpdWq4Ic",
+    "BetterThoughtfulHerdOhMyDog-fofeAX3Bb78MA8h0",
+    "FrailJoyousBananaDAESuppy-SEzgbKzeasMGxRzO",
+    "CalmAbstemiousGrouseCoolCat-BCSXAjlqCXPsNlM2",
+    "VibrantAnnoyingGrassSeemsGood-3PIerEU1KTrbjm-e",
+    "DeterminedFurtiveEggplantNerfRedBlaster-X_lm5pyXD_cImjIt",
+    "PowerfulEndearingGuanacoLitty-fumB1J3uzWgpoCBM"
   ],
   "rejected": [
     {
