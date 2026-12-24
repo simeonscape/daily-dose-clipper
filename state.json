@@ -398,6 +398,12 @@
     ],
     "2966107028": [
       9183.0
+    ],
+    "2967164326": [
+      11349.0
+    ],
+    "2965210245": [
+      10897.85
     ]
   },
   "posted": [
@@ -4481,6 +4487,60 @@
       "judged_by": "built-in judge",
       "written_by": "built-in",
       "liked": false
+    },
+    {
+      "streamer": "TypicalGamer",
+      "moment": "2967164326",
+      "t": 11349.0,
+      "score": 251,
+      "viral": 0.2662,
+      "source": "clips",
+      "video_id": "dmdGSNUUxyM",
+      "title": "TG BABY YOOO!!! (TypicalGamer) \ud83d\ude33",
+      "clip_title": "TG BABY YOOO!!!",
+      "clip_ids": [
+        "ObliqueDirtyMuleKappaPride-I-AvkmR9gZqsXgDM"
+      ],
+      "day": "2026-12-24",
+      "at": "2026-12-24T22:00:02+00:00",
+      "slot": "2026-12-24T22:00:00+00:00",
+      "quota_day": "2026-12-24",
+      "layout": "split",
+      "hook": "TG BABY YOOO!!!",
+      "viral_score": null,
+      "factors": null,
+      "fallback": false,
+      "summary": "",
+      "judged_by": "",
+      "written_by": "built-in",
+      "liked": false
+    },
+    {
+      "streamer": "Jynxzi",
+      "moment": "2965210245",
+      "t": 10897.85,
+      "score": 6851,
+      "viral": 0.4164,
+      "source": "clips",
+      "video_id": "FtDqU5Y7UO8",
+      "title": "Thats my what??? (Jynxzi) \ud83d\udc80",
+      "clip_title": "thats my what???",
+      "clip_ids": [
+        "RenownedSourLocustFailFish-CIYJWnf2mur6Qxoy"
+      ],
+      "day": "2026-12-24",
+      "at": "2026-12-24T23:00:02+00:00",
+      "slot": "2026-12-24T23:00:00+00:00",
+      "quota_day": "2026-12-24",
+      "layout": "split",
+      "hook": "THATS MY WHAT???",
+      "viral_score": null,
+      "factors": null,
+      "fallback": false,
+      "summary": "",
+      "judged_by": "built-in judge",
+      "written_by": "built-in",
+      "liked": false
     }
   ],
   "used_clips": [
@@ -4682,7 +4742,9 @@
     "DeterminedFurtiveEggplantNerfRedBlaster-X_lm5pyXD_cImjIt",
     "PowerfulEndearingGuanacoLitty-fumB1J3uzWgpoCBM",
     "CoyBoredRadishMVGame-mq-42cmkyePzOhs1",
-    "BigFastCasetteShazBotstix-ogytDufWpas9p-0Y"
+    "BigFastCasetteShazBotstix-ogytDufWpas9p-0Y",
+    "ObliqueDirtyMuleKappaPride-I-AvkmR9gZqsXgDM",
+    "RenownedSourLocustFailFish-CIYJWnf2mur6Qxoy"
   ],
   "rejected": [
     {
