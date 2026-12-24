@@ -12,8 +12,8 @@ What it does, all the time:
   - Every minute: which of the streamers are live, and how many viewers.
   - Reads every live streamer's chat as it comes in (read-only, anonymous).
   - Every second: chat speed per 1,000 viewers = messages a minute /
-    (viewers / 1000), over the last 20 s. Over `live.chat_per_1000`, clearly above that stream's
-    own normal, AND chat is reacting (enough LOL / CLIP IT / OMG / DAMN-type
+    (viewers / 1000), over the last 20 s. `live.jump` times that stream's own
+    normal (its median over the last hour) AND chat is reacting (enough LOL / CLIP IT / OMG / DAMN-type
     messages, hellos don't count; the first `live.skip_start_min` minutes of
     a stream are skipped): a viral moment. It sends a signal to the "Clip now" workflow
     (streamer, which VOD, the second it happened), which cuts the moment
@@ -22,6 +22,11 @@ What it does, all the time:
     scheduled) is checked off and gets no more signals that day, unless
     `live.fast_lane` is on: then strong moments still go out within the hour
     (Claude must rate them `live.fast_min_score`+, up to `live.fast_max_per_day`).
+    At most `live.max_per_day` live Shorts are posted a day in all, and Clip now
+    is started at most `live.max_signals_per_day` times.
+  - It also starts the scheduled Shorts: GitHub runs the hourly "Daily clips"
+    schedule only a few times a day, so when a posting time is coming up (or was
+    missed) the watcher starts that workflow itself.
   - Every minute (while someone is live) it logs each stream's chat speed
     now, normal and peak per 1,000 viewers, so the threshold can be tuned
     from real numbers. These log lines are only a summary: chat is checked
@@ -34,7 +39,7 @@ import os
 import subprocess
 import sys
 import time
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 import requests
 import yaml
@@ -43,13 +48,17 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "engine"))
 import live, twitch  # noqa: E402
 import state as st  # noqa: E402
-from slots import done_today, enabled_streamers, fast_today, local_day  # noqa: E402
+from slots import done_today, due_slot, enabled_streamers, fast_today, live_today, local_day  # noqa: E402
 
-DEFAULTS = {"enabled": True, "chat_per_1000": 100, "min_chat_z": 3.0, "rate_window_s": 20,
-            "min_reaction_share": 0.3, "min_reactions": 8, "skip_start_min": 5,
+DEFAULTS = {"enabled": True, "jump": 3.0, "min_chat_z": 3.0, "rate_window_s": 20,
+            "min_reaction_share": 0.15, "min_reactions": 8, "min_viewers": 500, "skip_start_min": 5,
+            "max_per_day": 2, "max_signals_per_day": 6,
             "run_hours": 5.75, "retry_after_min": 30}
 HANDOVER_WARM_S = 150      # a new run is warmed up (knows each chat's normal) after this long
 HANDOVER_MAX_S = 8 * 60    # the old run stops by then, warmed up or not
+SLOT_LEAD = timedelta(minutes=55)     # start a scheduled Short this long before its time
+SLOT_RETRY_S = 20 * 60                # a slot still empty after its run ended is tried again this much later
+SLOT_TRIES = 2
 
 
 def gh(method, path, **kw):
@@ -91,6 +100,56 @@ def start_replacement():
             json={"ref": "main", "inputs": {"handover": "true"}}) is not None
     print("Started the next watcher run; handing over once it's warmed up" if ok
           else "Couldn't start the next watcher run; the 15-minute safety net will")
+    return ok
+
+
+def clip_runs(cfg):
+    """Today's "Clip now" runs as [(login, seconds ago, finished)]. Empty when
+    it can't be checked. Counted on GitHub, so restarts don't reset the caps."""
+    data = gh("GET", "actions/workflows/clip-now.yml/runs", params={"per_page": 30}) or {}
+    today, out = local_day(cfg), []
+    for run in data.get("workflow_runs", []):
+        made = datetime.fromisoformat(run["created_at"].replace("Z", "+00:00"))
+        if local_day(cfg, made) != today:
+            continue
+        words = (run.get("display_title") or "").split()
+        login = words[2].lower() if len(words) > 2 else ""          # "Clip now: <login> (...)"
+        out.append((login, time.time() - made.timestamp(), run.get("status") == "completed"))
+    return out
+
+
+def live_blocked(lcfg, state, cfg, runs, login):
+    """Why a live moment of `login` shouldn't be signaled now, or None."""
+    making = sum(1 for _, _, finished in runs if not finished)
+    if live_today(state, cfg) + making >= int(lcfg["max_per_day"]):
+        return "today's live Shorts (live.max_per_day) are used up or being made"
+    if len(runs) >= int(lcfg["max_signals_per_day"]):
+        return "Clip now was already started live.max_signals_per_day times today"
+    if any(who == login.lower() and ago < 60 * lcfg["retry_after_min"] for who, ago, _ in runs):
+        return "a Short is already being made"
+    return None
+
+
+def start_slot(cfg, tried, now=None, dry_run=False):
+    """Start "Daily clips" when a posting time is coming up or was missed and no
+    run of it is going. `tried` remembers {slot: [times started]}."""
+    now = now or datetime.now(timezone.utc)
+    skip = [k for k, v in tried.items() if len(v) >= SLOT_TRIES]
+    t = due_slot(cfg, fresh_state(), now, skip=skip)
+    if not t or t - now > SLOT_LEAD:
+        return False
+    before = tried.get(t.isoformat(), [])
+    if before and now.timestamp() - before[-1] < SLOT_RETRY_S:
+        return False
+    data = gh("GET", "actions/workflows/daily.yml/runs", params={"per_page": 10})
+    if data is None or any(r.get("status") != "completed" for r in data.get("workflow_runs", [])):
+        return False             # a run is going: it fills this slot, or we look again after it
+    print(f">>> Posting time {t:%H:%M} UTC: starting Daily clips")
+    if dry_run:
+        return False
+    ok = gh("POST", "actions/workflows/daily.yml/dispatches",
+            json={"ref": "main", "inputs": {"scheduled": "true"}}) is not None
+    tried.setdefault(t.isoformat(), []).append(now.timestamp())
     return ok
 
 
@@ -148,7 +207,7 @@ class Watch:
         self.viewers = stream.get("viewer_count", 0)
         self.started = datetime.fromisoformat(stream["started_at"].replace("Z", "+00:00")).timestamp()
         self.chat = live.ChatListener(s["login"], keep_s=400)
-        self.trig = live.RateTrigger(threshold=float(lcfg["chat_per_1000"]), window_s=float(lcfg["rate_window_s"]),
+        self.trig = live.RateTrigger(jump=float(lcfg["jump"]), window_s=float(lcfg["rate_window_s"]),
                                      min_z=float(lcfg["min_chat_z"]),
                                      min_reaction_share=float(lcfg["min_reaction_share"]),
                                      min_reactions=int(lcfg["min_reactions"]))
@@ -186,14 +245,14 @@ def main():
             return
     streamers = enabled_streamers(cfg)
     delay = cfg.get("chat_delay_s", 6)
-    print(f"Watching {', '.join(s['name'] for s in streamers)} for chat over "
-          f"{lcfg['chat_per_1000']}/min per 1,000 viewers with chat reacting (LOL, CLIP IT, OMG...), "
-          f"checked every second.")
+    print(f"Watching {', '.join(s['name'] for s in streamers)} for chat jumping to {lcfg['jump']}x its normal "
+          f"with chat reacting (LOL, CLIP IT, OMG...), checked every second.")
 
     started_at = time.time()
     watches = {}
     signaled = {}                     # streamer -> (day, time of last signal)
     state, next_state = None, 0.0
+    slot_tries = {}
     next_check = next_log = 0.0
     end = time.time() + 3600 * (args.hours or lcfg["run_hours"])
     hard_end = end + HANDOVER_MAX_S
@@ -217,6 +276,10 @@ def main():
                         print("Previous run has stopped: this run is now the one sending signals.")
                 else:
                     if not replacement:
+                        # a newer watcher that is already warmed up takes over (two chains become one)
+                        if any(HANDOVER_WARM_S <= age < now - started_at for _, age in other_watchers() or []):
+                            replacement = True
+                            continue
                         replacement = start_replacement()
                         if not replacement:
                             end = hard_end      # keep going to the limit; the cron safety net follows
@@ -235,6 +298,8 @@ def main():
             done = done_today(state, cfg)
             if now >= next_check:
                 next_check = now + 60
+                if on_github and sending:
+                    start_slot(cfg, slot_tries, dry_run=args.dry_run)
                 try:
                     streams = twitch.live_streams([s["login"] for s in streamers])
                 except Exception as e:
@@ -267,7 +332,7 @@ def main():
                           + (", done today" if w.s["name"] in done else "")
                           + ("" if w.chat.connected else " (chat reconnecting)"))
             for w in watches.values():
-                if w.viewers <= 0:          # Twitch shows 0 for the first minutes; per-1,000 means nothing yet
+                if w.viewers < lcfg["min_viewers"]:    # tiny or just-started streams: chat per 1,000 means nothing
                     continue
                 hit = w.trig.update(w.chat.window(now - 320, now), now, w.viewers)
                 if not hit:
@@ -284,12 +349,17 @@ def main():
                 if not sending:
                     print(f"[{name}] chat at {hit['rate']:.0f}/min per 1,000 (the previous run handles it)")
                     continue
+                login = w.s["login"]
                 last = signaled.get(name)
                 if name in done and not fast_ok(lcfg, state, cfg):
                     print(f"[{name}] chat at {hit['rate']:.0f}/min per 1,000, but {name} already has a Short today")
                     continue
                 if last and last[0] == day and now - last[1] < 60 * lcfg["retry_after_min"]:
                     print(f"[{name}] chat at {hit['rate']:.0f}/min per 1,000, a Short is already being made")
+                    continue
+                blocked = live_blocked(lcfg, state, cfg, clip_runs(cfg), login)
+                if blocked:
+                    print(f"[{name}] chat at {hit['rate']:.0f}/min per 1,000, but {blocked}")
                     continue
                 t = hit["t"] - delay - w.started
                 if signal(w.s, w.stream, w.find_vod(), t, hit["rate"], hit["z"], w.viewers, args.dry_run):

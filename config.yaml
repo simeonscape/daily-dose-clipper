@@ -215,11 +215,14 @@ layout:
   duo: true             # two-person moments (call, collab, raid): the two cams stacked
 
 # Live: the "Live watcher" workflow is always on. It reads the streamers'
-# live chats, and when a stream's chat goes over chat_per_1000 messages a
-# minute per 1,000 viewers (and well above its own normal), it signals the
-# "Clip now" workflow, which cuts that moment from the live VOD and posts it.
+# live chats, and when a stream's chat jumps to `jump` times its own normal
+# (and chat is reacting) it signals the "Clip now" workflow, which cuts that
+# moment from the live VOD and posts it.
 # Each streamer gets ONE Short a day (post_timezone): once they have one,
 # live or scheduled, they're checked off and the scheduled times skip them.
+# It also starts "Daily clips" for each posting time, because GitHub runs
+# that workflow's hourly schedule only a few times a day (so live.enabled:
+# false leaves the scheduled Shorts to GitHub's schedule alone).
 # The watcher's log shows each stream's normal and peak chat speed every
 # 10 minutes, so you can tune the threshold.
 # `post: false` makes the videos (download them from the Clip now run) without uploading.
@@ -228,11 +231,14 @@ layout:
 live:
   enabled: true          # false turns the watcher off
   post: claude           # posts only moments Claude watched and rated well (false = never, true = always)
-  chat_per_1000: 100     # messages a minute per 1,000 viewers that counts as viral
-  min_chat_z: 3          # and chat must be this far above the stream's own normal
+  jump: 3                # chat must be this many times the stream's normal (median of the last hour)
+  min_chat_z: 3          # and statistically unusual for this stream
   rate_window_s: 20      # chat speed is measured over this many seconds
-  min_reaction_share: 0.3  # and this share of chat must be reactions (LOL, CLIP IT, LMAO, OMG, DAMN, 💀...), not hellos
+  min_reaction_share: 0.15 # and this share of chat must be reactions (LOL, CLIP IT, LMAO, OMG, DAMN, 💀...), not hellos
   min_reactions: 8       # and at least this many reaction messages
+  min_viewers: 500       # smaller streams are ignored
+  max_per_day: 2         # at most this many live Shorts posted a day
+  max_signals_per_day: 6 # and Clip now is started at most this often (each try uses a Claude call)
   skip_start_min: 5      # ignore the first minutes of a stream (everybody saying hello)
   # Fast lane: a live moment always goes out within the hour, but until now a
   # streamer who already had a Short today was skipped. With fast_lane: true,

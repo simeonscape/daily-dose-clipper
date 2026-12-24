@@ -48,7 +48,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "engine"))
 import ai, judge, moments, pipeline, safety, spikes, twitch  # noqa: E402
 import state as st  # noqa: E402
-from slots import done_today, enabled_streamers, fast_fits, fast_today, like_fits, posted_today, quota_day  # noqa: E402
+from slots import done_today, enabled_streamers, fast_fits, fast_today, like_fits, live_today, posted_today, quota_day  # noqa: E402
 
 WORK = os.path.join(HERE, "work")
 OUT = os.path.join(HERE, "output")
@@ -223,6 +223,9 @@ def clip_live(args, cfg, state):
     if need_claude and post and not ai.available(cfg, "edit"):
         print("live.post is 'claude' but Claude isn't available right now: making the video without posting.")
         post = False
+    if post and live_today(state, cfg) >= int(lcfg.get("max_per_day", 2)):
+        print("Today's live Shorts (live.max_per_day) are used up. Nothing to do.")
+        return
     fast = bool(lcfg.get("fast_lane", False))
     extra_min = None
     if post and s["name"] in done_today(state, cfg):
