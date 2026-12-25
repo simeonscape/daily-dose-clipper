@@ -404,6 +404,9 @@
     ],
     "2965210245": [
       10897.85
+    ],
+    "2967135881": [
+      6171.12
     ]
   },
   "posted": [
@@ -4541,6 +4544,33 @@
       "judged_by": "built-in judge",
       "written_by": "built-in",
       "liked": false
+    },
+    {
+      "streamer": "Kai Cenat",
+      "moment": "2967135881",
+      "t": 6171.12,
+      "score": 714,
+      "viral": 0.3472,
+      "source": "clips",
+      "video_id": "c-7Luyx4lEY",
+      "title": "\ud83c\udf85\ud83c\udffdTHROWING THE BIGGEST CHRISTMAS PARTY EVER\ud83c\udf85\ud83c\udffdDAY 6/7\ud83c\udf85\ud83c\udffd (Kai Cenat)",
+      "clip_title": "\ud83c\udf85\ud83c\udffdTHROWING THE BIGGEST CHRISTMAS PARTY EVER\ud83c\udf85\ud83c\udffdDAY 6/7\ud83c\udf85\ud83c\udffd",
+      "clip_ids": [
+        "FantasticCharmingSquirrelJKanStyle-lSzmtcQe7vx27hi3"
+      ],
+      "day": "2026-12-25",
+      "at": "2026-12-25T00:00:02+00:00",
+      "slot": "2026-12-25T00:00:00+00:00",
+      "quota_day": "2026-12-24",
+      "layout": "game",
+      "hook": "DID THAT JUST HAPPEN?",
+      "viral_score": null,
+      "factors": null,
+      "fallback": false,
+      "summary": "",
+      "judged_by": "",
+      "written_by": "built-in",
+      "liked": false
     }
   ],
   "used_clips": [
@@ -4744,7 +4774,8 @@
     "CoyBoredRadishMVGame-mq-42cmkyePzOhs1",
     "BigFastCasetteShazBotstix-ogytDufWpas9p-0Y",
     "ObliqueDirtyMuleKappaPride-I-AvkmR9gZqsXgDM",
-    "RenownedSourLocustFailFish-CIYJWnf2mur6Qxoy"
+    "RenownedSourLocustFailFish-CIYJWnf2mur6Qxoy",
+    "FantasticCharmingSquirrelJKanStyle-lSzmtcQe7vx27hi3"
   ],
   "rejected": [
     {
