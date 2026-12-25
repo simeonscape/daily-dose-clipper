@@ -2348,7 +2348,7 @@
   "learned": "Short (under 30 s), context-free clips with a big face reaction from Jynxzi or Kai Cenat get many times more views than long or niche clips, and 45-60 s clips and TypicalGamer clips almost always flo…"
  },
  "auth_error": {
-  "at": "2026-12-25T01:27:41+00:00",
+  "at": "2026-12-25T20:00:06+00:00",
   "error": "Failed to authenticate: OAuth token revoked. Set CLAUDE_CODE_OAUTH_TOKEN to a new token from `claude setup-token`, or unset it and run `claude auth login`."
  },
  "auth_ok": "2026-12-17T23:06:43+00:00"

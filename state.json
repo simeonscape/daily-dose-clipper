@@ -234,7 +234,8 @@
     ],
     "2952001871": [
       961.96,
-      3864.0
+      3864.0,
+      537.55
     ],
     "2953417616": [
       44.7,
@@ -377,7 +378,8 @@
       7697.0
     ],
     "2964622055": [
-      12812.07
+      12812.07,
+      14533.85
     ],
     "2964358650": [
       6583.35
@@ -4571,6 +4573,60 @@
       "judged_by": "",
       "written_by": "built-in",
       "liked": false
+    },
+    {
+      "streamer": "ohnepixel",
+      "moment": "2952001871",
+      "t": 537.55,
+      "score": 507,
+      "viral": 0.2658,
+      "source": "clips",
+      "video_id": "VNH9HdYk0W8",
+      "title": "Dfp gooner twitch emote (ohnepixel) \ud83d\ude33",
+      "clip_title": "dfp gooner twitch emote",
+      "clip_ids": [
+        "PlainSparklyMuleOMGScoots-_pQ9UZ6u7wGlfhJx"
+      ],
+      "day": "2026-12-25",
+      "at": "2026-12-25T20:00:02+00:00",
+      "slot": "2026-12-25T20:00:00+00:00",
+      "quota_day": "2026-12-25",
+      "layout": "split",
+      "hook": "DFP GOONER TWITCH EMOTE",
+      "viral_score": null,
+      "factors": null,
+      "fallback": false,
+      "summary": "",
+      "judged_by": "built-in judge",
+      "written_by": "built-in",
+      "liked": true
+    },
+    {
+      "streamer": "CaseOh",
+      "moment": "2964622055",
+      "t": 14533.85,
+      "score": 5695,
+      "viral": 0.3487,
+      "source": "clips",
+      "video_id": "bNnXGQU9ydY",
+      "title": "W DEVS CASEOH CAMEO IN GAME\ud83d\udd25\ud83d\ude02\ud83d\ude02",
+      "clip_title": "W DEVS CASEOH CAMEO IN GAME\ud83d\udd25\ud83d\ude02\ud83d\ude02",
+      "clip_ids": [
+        "TawdryMushyPangolinDoggo-KRban3hX1wvYUaMQ"
+      ],
+      "day": "2026-12-25",
+      "at": "2026-12-25T21:00:02+00:00",
+      "slot": "2026-12-25T21:00:00+00:00",
+      "quota_day": "2026-12-25",
+      "layout": "split",
+      "hook": "W DEVS CASEOH CAMEO IN GAME\ud83d\udd25\ud83d\ude02\ud83d\ude02",
+      "viral_score": null,
+      "factors": null,
+      "fallback": false,
+      "summary": "",
+      "judged_by": "built-in judge",
+      "written_by": "built-in",
+      "liked": false
     }
   ],
   "used_clips": [
@@ -4775,7 +4831,9 @@
     "BigFastCasetteShazBotstix-ogytDufWpas9p-0Y",
     "ObliqueDirtyMuleKappaPride-I-AvkmR9gZqsXgDM",
     "RenownedSourLocustFailFish-CIYJWnf2mur6Qxoy",
-    "FantasticCharmingSquirrelJKanStyle-lSzmtcQe7vx27hi3"
+    "FantasticCharmingSquirrelJKanStyle-lSzmtcQe7vx27hi3",
+    "PlainSparklyMuleOMGScoots-_pQ9UZ6u7wGlfhJx",
+    "TawdryMushyPangolinDoggo-KRban3hX1wvYUaMQ"
   ],
   "rejected": [
     {
