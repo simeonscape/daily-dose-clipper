@@ -409,6 +409,12 @@
     ],
     "2967135881": [
       6171.12
+    ],
+    "2968030472": [
+      2536.19
+    ],
+    "2968015945": [
+      7035.18
     ]
   },
   "posted": [
@@ -4627,6 +4633,61 @@
       "judged_by": "built-in judge",
       "written_by": "built-in",
       "liked": false
+    },
+    {
+      "streamer": "TypicalGamer",
+      "moment": "2968030472",
+      "t": 2536.19,
+      "score": 403,
+      "viral": 0.3115,
+      "source": "clips",
+      "video_id": "xRYpLEzncdc",
+      "title": "TypicalGamer went quiet for the first time ever",
+      "clip_title": "what",
+      "clip_ids": [
+        "RelievedOutstandingVelociraptorAMPTropPunch-BBzxuEssOjXUKYMt"
+      ],
+      "day": "2026-12-25",
+      "at": "2026-12-25T22:00:02+00:00",
+      "slot": "2026-12-25T22:00:00+00:00",
+      "quota_day": "2026-12-25",
+      "layout": "split",
+      "hook": "THE TWIST NO ONE PREDICTED",
+      "viral_score": null,
+      "factors": null,
+      "fallback": false,
+      "summary": "",
+      "judged_by": "",
+      "written_by": "built-in",
+      "liked": false
+    },
+    {
+      "streamer": "Jynxzi",
+      "moment": "2968015945",
+      "t": 7035.18,
+      "score": 1677,
+      "viral": 0.4031,
+      "source": "clips",
+      "video_id": "URWsQwtDdhg",
+      "title": "Junko you are ignorant sack of shit\u2764\ufe0f (Jynxzi)",
+      "clip_title": "junko you are ignorant sack of shit\u2764\ufe0f",
+      "clip_ids": [
+        "SaltyHungryElephantYouDontSay-6OSUYXnJwn4sKf9W",
+        "CorrectBlatantEggKeepo-P5DMdny0N5AL7jHG"
+      ],
+      "day": "2026-12-25",
+      "at": "2026-12-25T23:00:01+00:00",
+      "slot": "2026-12-25T23:00:00+00:00",
+      "quota_day": "2026-12-25",
+      "layout": "game",
+      "hook": "JUNKO YOU ARE IGNORANT SACK OF SHIT\u2764\ufe0f",
+      "viral_score": null,
+      "factors": null,
+      "fallback": false,
+      "summary": "",
+      "judged_by": "built-in judge",
+      "written_by": "built-in",
+      "liked": false
     }
   ],
   "used_clips": [
@@ -4833,7 +4894,10 @@
     "RenownedSourLocustFailFish-CIYJWnf2mur6Qxoy",
     "FantasticCharmingSquirrelJKanStyle-lSzmtcQe7vx27hi3",
     "PlainSparklyMuleOMGScoots-_pQ9UZ6u7wGlfhJx",
-    "TawdryMushyPangolinDoggo-KRban3hX1wvYUaMQ"
+    "TawdryMushyPangolinDoggo-KRban3hX1wvYUaMQ",
+    "RelievedOutstandingVelociraptorAMPTropPunch-BBzxuEssOjXUKYMt",
+    "SaltyHungryElephantYouDontSay-6OSUYXnJwn4sKf9W",
+    "CorrectBlatantEggKeepo-P5DMdny0N5AL7jHG"
   ],
   "rejected": [
     {
