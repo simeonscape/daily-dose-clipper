@@ -364,7 +364,8 @@
       11575.06
     ],
     "2963389952": [
-      118.0
+      118.0,
+      5881.0
     ],
     "2944253931": [
       6281.0
@@ -4775,6 +4776,33 @@
       "judged_by": "built-in judge",
       "written_by": "built-in",
       "liked": false
+    },
+    {
+      "streamer": "TypicalGamer",
+      "moment": "2963389952",
+      "t": 5881.0,
+      "score": 549,
+      "viral": 0.296,
+      "source": "clips",
+      "video_id": "Ts95f7jPMpE",
+      "title": "The jump scare TypicalGamer never saw coming",
+      "clip_title": "??",
+      "clip_ids": [
+        "ShySlipperyStapleNomNom-LyfwCgat_nXJqfZR"
+      ],
+      "day": "2026-12-26",
+      "at": "2026-12-26T21:00:02+00:00",
+      "slot": "2026-12-26T21:00:00+00:00",
+      "quota_day": "2026-12-26",
+      "layout": "split",
+      "hook": "CHAT WENT SILENT FOR ONCE",
+      "viral_score": null,
+      "factors": null,
+      "fallback": false,
+      "summary": "",
+      "judged_by": "",
+      "written_by": "built-in",
+      "liked": false
     }
   ],
   "used_clips": [
@@ -4988,7 +5016,8 @@
     "DeliciousCrepuscularBeeTebowing-IJJ31PkIAoDkV5HI",
     "DifficultOptimisticScallionTheRinger-SYiJ2mI0fpv22ECy",
     "SullenPuzzledTarsierPlanking-LkTyNNpt1SnhpTCM",
-    "BlazingMagnificentJellyfishPMSTwin-o5r9OeDFoPtGsXDa"
+    "BlazingMagnificentJellyfishPMSTwin-o5r9OeDFoPtGsXDa",
+    "ShySlipperyStapleNomNom-LyfwCgat_nXJqfZR"
   ],
   "rejected": [
     {
