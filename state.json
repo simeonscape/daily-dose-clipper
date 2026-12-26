@@ -293,7 +293,8 @@
       774.44,
       4035.51,
       17524.12,
-      11810.34
+      11810.34,
+      5297.16
     ],
     "2952581724": [
       2515.37
@@ -4719,6 +4720,33 @@
       "judged_by": "",
       "written_by": "built-in",
       "liked": false
+    },
+    {
+      "streamer": "ohnepixel",
+      "moment": "2957503924",
+      "t": 5297.16,
+      "score": 240,
+      "viral": 0.2233,
+      "source": "clips",
+      "video_id": "jpJXRIHQpdw",
+      "title": "ohnepixel went quiet for the first time ever",
+      "clip_title": "gsgshe",
+      "clip_ids": [
+        "SullenPuzzledTarsierPlanking-LkTyNNpt1SnhpTCM"
+      ],
+      "day": "2026-12-26",
+      "at": "2026-12-26T15:00:02+00:00",
+      "slot": "2026-12-26T15:00:00+00:00",
+      "quota_day": "2026-12-26",
+      "layout": "split",
+      "hook": "NO WAY THIS IS REAL",
+      "viral_score": null,
+      "factors": null,
+      "fallback": false,
+      "summary": "",
+      "judged_by": "built-in judge",
+      "written_by": "built-in",
+      "liked": true
     }
   ],
   "used_clips": [
@@ -4930,7 +4958,8 @@
     "SaltyHungryElephantYouDontSay-6OSUYXnJwn4sKf9W",
     "CorrectBlatantEggKeepo-P5DMdny0N5AL7jHG",
     "DeliciousCrepuscularBeeTebowing-IJJ31PkIAoDkV5HI",
-    "DifficultOptimisticScallionTheRinger-SYiJ2mI0fpv22ECy"
+    "DifficultOptimisticScallionTheRinger-SYiJ2mI0fpv22ECy",
+    "SullenPuzzledTarsierPlanking-LkTyNNpt1SnhpTCM"
   ],
   "rejected": [
     {
