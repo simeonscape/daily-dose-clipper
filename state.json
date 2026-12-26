@@ -371,7 +371,8 @@
       6281.0
     ],
     "2963591977": [
-      9813.73
+      9813.73,
+      9916.35
     ],
     "2963221088": [
       7928.69
@@ -4803,6 +4804,33 @@
       "judged_by": "",
       "written_by": "built-in",
       "liked": false
+    },
+    {
+      "streamer": "Kai Cenat",
+      "moment": "2963591977",
+      "t": 9916.35,
+      "score": 6371,
+      "viral": 0.3384,
+      "source": "clips",
+      "video_id": "dp2E9VaTCE0",
+      "title": "Ron mail (Kai Cenat) \ud83d\ude33",
+      "clip_title": "ron mail",
+      "clip_ids": [
+        "SourRenownedHumanRlyTho-x7kZkXPpw8aSH0V_"
+      ],
+      "day": "2026-12-26",
+      "at": "2026-12-26T23:00:02+00:00",
+      "slot": "2026-12-26T23:00:00+00:00",
+      "quota_day": "2026-12-26",
+      "layout": "cam",
+      "hook": "RON MAIL",
+      "viral_score": null,
+      "factors": null,
+      "fallback": false,
+      "summary": "",
+      "judged_by": "",
+      "written_by": "built-in",
+      "liked": false
     }
   ],
   "used_clips": [
@@ -5017,7 +5045,8 @@
     "DifficultOptimisticScallionTheRinger-SYiJ2mI0fpv22ECy",
     "SullenPuzzledTarsierPlanking-LkTyNNpt1SnhpTCM",
     "BlazingMagnificentJellyfishPMSTwin-o5r9OeDFoPtGsXDa",
-    "ShySlipperyStapleNomNom-LyfwCgat_nXJqfZR"
+    "ShySlipperyStapleNomNom-LyfwCgat_nXJqfZR",
+    "SourRenownedHumanRlyTho-x7kZkXPpw8aSH0V_"
   ],
   "rejected": [
     {
