@@ -415,6 +415,9 @@
     ],
     "2968015945": [
       7035.18
+    ],
+    "2967878539": [
+      8193.17
     ]
   },
   "posted": [
@@ -4688,6 +4691,34 @@
       "judged_by": "built-in judge",
       "written_by": "built-in",
       "liked": false
+    },
+    {
+      "streamer": "Kai Cenat",
+      "moment": "2967878539",
+      "t": 8193.17,
+      "score": 1299,
+      "viral": 0.4664,
+      "source": "clips",
+      "video_id": "gcDCgtzPKfE",
+      "title": "GUN EXPLODES ON KAI (Kai Cenat) \ud83d\ude33",
+      "clip_title": "GUN EXPLODES ON KAI",
+      "clip_ids": [
+        "DeliciousCrepuscularBeeTebowing-IJJ31PkIAoDkV5HI",
+        "DifficultOptimisticScallionTheRinger-SYiJ2mI0fpv22ECy"
+      ],
+      "day": "2026-12-26",
+      "at": "2026-12-26T00:00:02+00:00",
+      "slot": "2026-12-26T00:00:00+00:00",
+      "quota_day": "2026-12-25",
+      "layout": "game",
+      "hook": "GUN EXPLODES ON KAI",
+      "viral_score": null,
+      "factors": null,
+      "fallback": false,
+      "summary": "",
+      "judged_by": "",
+      "written_by": "built-in",
+      "liked": false
     }
   ],
   "used_clips": [
@@ -4897,7 +4928,9 @@
     "TawdryMushyPangolinDoggo-KRban3hX1wvYUaMQ",
     "RelievedOutstandingVelociraptorAMPTropPunch-BBzxuEssOjXUKYMt",
     "SaltyHungryElephantYouDontSay-6OSUYXnJwn4sKf9W",
-    "CorrectBlatantEggKeepo-P5DMdny0N5AL7jHG"
+    "CorrectBlatantEggKeepo-P5DMdny0N5AL7jHG",
+    "DeliciousCrepuscularBeeTebowing-IJJ31PkIAoDkV5HI",
+    "DifficultOptimisticScallionTheRinger-SYiJ2mI0fpv22ECy"
   ],
   "rejected": [
     {
