@@ -380,7 +380,8 @@
     ],
     "2964622055": [
       12812.07,
-      14533.85
+      14533.85,
+      11954.0
     ],
     "2964358650": [
       6583.35
@@ -4747,6 +4748,33 @@
       "judged_by": "built-in judge",
       "written_by": "built-in",
       "liked": true
+    },
+    {
+      "streamer": "CaseOh",
+      "moment": "2964622055",
+      "t": 11954.0,
+      "score": 3104,
+      "viral": 0.3386,
+      "source": "clips",
+      "video_id": "kQqPgu2Yn2w",
+      "title": "\ud83c\udfb5\ud83e\udd20W VOCALS/ W BARS\ud83d\udd25\ud83c\udfa4 (CaseOh)",
+      "clip_title": "\ud83c\udfb5\ud83e\udd20W VOCALS/ W BARS\ud83d\udd25\ud83c\udfa4",
+      "clip_ids": [
+        "BlazingMagnificentJellyfishPMSTwin-o5r9OeDFoPtGsXDa"
+      ],
+      "day": "2026-12-26",
+      "at": "2026-12-26T18:00:02+00:00",
+      "slot": "2026-12-26T18:00:00+00:00",
+      "quota_day": "2026-12-26",
+      "layout": "pip",
+      "hook": "\ud83c\udfb5\ud83e\udd20W VOCALS/ W BARS\ud83d\udd25\ud83c\udfa4",
+      "viral_score": null,
+      "factors": null,
+      "fallback": false,
+      "summary": "",
+      "judged_by": "built-in judge",
+      "written_by": "built-in",
+      "liked": false
     }
   ],
   "used_clips": [
@@ -4959,7 +4987,8 @@
     "CorrectBlatantEggKeepo-P5DMdny0N5AL7jHG",
     "DeliciousCrepuscularBeeTebowing-IJJ31PkIAoDkV5HI",
     "DifficultOptimisticScallionTheRinger-SYiJ2mI0fpv22ECy",
-    "SullenPuzzledTarsierPlanking-LkTyNNpt1SnhpTCM"
+    "SullenPuzzledTarsierPlanking-LkTyNNpt1SnhpTCM",
+    "BlazingMagnificentJellyfishPMSTwin-o5r9OeDFoPtGsXDa"
   ],
   "rejected": [
     {
