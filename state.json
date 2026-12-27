@@ -422,6 +422,9 @@
     ],
     "2967878539": [
       8193.17
+    ],
+    "2969510108": [
+      10321.43
     ]
   },
   "posted": [
@@ -4831,6 +4834,33 @@
       "judged_by": "",
       "written_by": "built-in",
       "liked": false
+    },
+    {
+      "streamer": "Jynxzi",
+      "moment": "2969510108",
+      "t": 10321.43,
+      "score": 1704,
+      "viral": 0.6422,
+      "source": "clips",
+      "video_id": "Lahksw82tX4",
+      "title": "Hikaru blundermura (Jynxzi) \ud83d\ude02",
+      "clip_title": "hikaru blundermura",
+      "clip_ids": [
+        "HeadstrongBoxyCasettePermaSmug-W7H6I7tQuF8freOS"
+      ],
+      "day": "2026-12-27",
+      "at": "2026-12-27T02:00:02+00:00",
+      "slot": "2026-12-27T02:00:00+00:00",
+      "quota_day": "2026-12-26",
+      "layout": "split",
+      "hook": "HIKARU BLUNDERMURA",
+      "viral_score": null,
+      "factors": null,
+      "fallback": false,
+      "summary": "",
+      "judged_by": "built-in judge",
+      "written_by": "built-in",
+      "liked": false
     }
   ],
   "used_clips": [
@@ -5046,7 +5076,8 @@
     "SullenPuzzledTarsierPlanking-LkTyNNpt1SnhpTCM",
     "BlazingMagnificentJellyfishPMSTwin-o5r9OeDFoPtGsXDa",
     "ShySlipperyStapleNomNom-LyfwCgat_nXJqfZR",
-    "SourRenownedHumanRlyTho-x7kZkXPpw8aSH0V_"
+    "SourRenownedHumanRlyTho-x7kZkXPpw8aSH0V_",
+    "HeadstrongBoxyCasettePermaSmug-W7H6I7tQuF8freOS"
   ],
   "rejected": [
     {
