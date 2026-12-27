@@ -423,7 +423,8 @@
       7035.18
     ],
     "2967878539": [
-      8193.17
+      8193.17,
+      677.0
     ],
     "2969510108": [
       10321.43
@@ -4948,6 +4949,33 @@
       "judged_by": "",
       "written_by": "built-in",
       "liked": false
+    },
+    {
+      "streamer": "Kai Cenat",
+      "moment": "2967878539",
+      "t": 677.0,
+      "score": 5827,
+      "viral": 0.3317,
+      "source": "clips",
+      "video_id": "cPUyDYZT1C4",
+      "title": "Kai got scared (Kai Cenat) \ud83d\ude33",
+      "clip_title": "kai got scared",
+      "clip_ids": [
+        "AgreeableThirstyHamsterRickroll-2FLvV0xh2_7re9pb"
+      ],
+      "day": "2026-12-27",
+      "at": "2026-12-27T23:00:02+00:00",
+      "slot": "2026-12-27T23:00:00+00:00",
+      "quota_day": "2026-12-27",
+      "layout": "game",
+      "hook": "KAI GOT SCARED",
+      "viral_score": null,
+      "factors": null,
+      "fallback": false,
+      "summary": "",
+      "judged_by": "",
+      "written_by": "built-in",
+      "liked": false
     }
   ],
   "used_clips": [
@@ -5168,7 +5196,8 @@
     "AuspiciousDarlingOysterChefFrank-uYjoE4mvMcVPPbkl",
     "BovineTubularSrirachaFrankerZ-rb80bZrd1uWbnSuN",
     "IcyScrumptiousZebraUnSane-57rhYbBxXC6nB2Z6",
-    "HedonisticFunnyPorcupineStoneLightning-xL3fr8fve6zQ1CxS"
+    "HedonisticFunnyPorcupineStoneLightning-xL3fr8fve6zQ1CxS",
+    "AgreeableThirstyHamsterRickroll-2FLvV0xh2_7re9pb"
   ],
   "rejected": [
     {
