@@ -426,6 +426,9 @@
     ],
     "2969510108": [
       10321.43
+    ],
+    "2966444449": [
+      7439.0
     ]
   },
   "posted": [
@@ -4890,6 +4893,33 @@
       "judged_by": "built-in judge",
       "written_by": "built-in",
       "liked": true
+    },
+    {
+      "streamer": "CaseOh",
+      "moment": "2966444449",
+      "t": 7439.0,
+      "score": 1765,
+      "viral": 0.3396,
+      "source": "clips",
+      "video_id": "-qW4gcg6yQQ",
+      "title": "BRO WHAT (CaseOh) \ud83d\ude02",
+      "clip_title": "BRO WHAT",
+      "clip_ids": [
+        "IcyScrumptiousZebraUnSane-57rhYbBxXC6nB2Z6"
+      ],
+      "day": "2026-12-27",
+      "at": "2026-12-27T18:00:02+00:00",
+      "slot": "2026-12-27T18:00:00+00:00",
+      "quota_day": "2026-12-27",
+      "layout": "cam",
+      "hook": "BRO WHAT",
+      "viral_score": null,
+      "factors": null,
+      "fallback": false,
+      "summary": "",
+      "judged_by": "built-in judge",
+      "written_by": "built-in",
+      "liked": false
     }
   ],
   "used_clips": [
@@ -5108,7 +5138,8 @@
     "SourRenownedHumanRlyTho-x7kZkXPpw8aSH0V_",
     "HeadstrongBoxyCasettePermaSmug-W7H6I7tQuF8freOS",
     "AuspiciousDarlingOysterChefFrank-uYjoE4mvMcVPPbkl",
-    "BovineTubularSrirachaFrankerZ-rb80bZrd1uWbnSuN"
+    "BovineTubularSrirachaFrankerZ-rb80bZrd1uWbnSuN",
+    "IcyScrumptiousZebraUnSane-57rhYbBxXC6nB2Z6"
   ],
   "rejected": [
     {
