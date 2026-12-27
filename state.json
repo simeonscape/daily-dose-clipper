@@ -379,7 +379,8 @@
       7928.69
     ],
     "2964308233": [
-      7697.0
+      7697.0,
+      2832.0
     ],
     "2964622055": [
       12812.07,
@@ -4920,6 +4921,33 @@
       "judged_by": "built-in judge",
       "written_by": "built-in",
       "liked": false
+    },
+    {
+      "streamer": "TypicalGamer",
+      "moment": "2964308233",
+      "t": 2832.0,
+      "score": 1466,
+      "viral": 0.2806,
+      "source": "clips",
+      "video_id": "rLipxGHAfXo",
+      "title": "TypicalGamer's chat couldn't believe it",
+      "clip_title": "Nooo!",
+      "clip_ids": [
+        "HedonisticFunnyPorcupineStoneLightning-xL3fr8fve6zQ1CxS"
+      ],
+      "day": "2026-12-27",
+      "at": "2026-12-27T21:00:02+00:00",
+      "slot": "2026-12-27T21:00:00+00:00",
+      "quota_day": "2026-12-27",
+      "layout": "pip",
+      "hook": "WAIT FOR THE LAST SECOND",
+      "viral_score": null,
+      "factors": null,
+      "fallback": false,
+      "summary": "",
+      "judged_by": "",
+      "written_by": "built-in",
+      "liked": false
     }
   ],
   "used_clips": [
@@ -5139,7 +5167,8 @@
     "HeadstrongBoxyCasettePermaSmug-W7H6I7tQuF8freOS",
     "AuspiciousDarlingOysterChefFrank-uYjoE4mvMcVPPbkl",
     "BovineTubularSrirachaFrankerZ-rb80bZrd1uWbnSuN",
-    "IcyScrumptiousZebraUnSane-57rhYbBxXC6nB2Z6"
+    "IcyScrumptiousZebraUnSane-57rhYbBxXC6nB2Z6",
+    "HedonisticFunnyPorcupineStoneLightning-xL3fr8fve6zQ1CxS"
   ],
   "rejected": [
     {
