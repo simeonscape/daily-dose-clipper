@@ -113,7 +113,8 @@
       6828.13
     ],
     "2934862154": [
-      32938.0
+      32938.0,
+      11625.61
     ],
     "2940589417": [
       4363.42
@@ -4861,6 +4862,34 @@
       "judged_by": "built-in judge",
       "written_by": "built-in",
       "liked": false
+    },
+    {
+      "streamer": "ohnepixel",
+      "moment": "2934862154",
+      "t": 11625.61,
+      "score": 906,
+      "viral": 0.3464,
+      "source": "clips",
+      "video_id": "RXBNvozFmHI",
+      "title": "ohnepixel's chat couldn't believe it",
+      "clip_title": "asafdasfa",
+      "clip_ids": [
+        "AuspiciousDarlingOysterChefFrank-uYjoE4mvMcVPPbkl",
+        "BovineTubularSrirachaFrankerZ-rb80bZrd1uWbnSuN"
+      ],
+      "day": "2026-12-27",
+      "at": "2026-12-27T15:00:02+00:00",
+      "slot": "2026-12-27T15:00:00+00:00",
+      "quota_day": "2026-12-27",
+      "layout": "split",
+      "hook": "HE DIDN'T EXPECT THIS",
+      "viral_score": null,
+      "factors": null,
+      "fallback": false,
+      "summary": "",
+      "judged_by": "built-in judge",
+      "written_by": "built-in",
+      "liked": true
     }
   ],
   "used_clips": [
@@ -5077,7 +5106,9 @@
     "BlazingMagnificentJellyfishPMSTwin-o5r9OeDFoPtGsXDa",
     "ShySlipperyStapleNomNom-LyfwCgat_nXJqfZR",
     "SourRenownedHumanRlyTho-x7kZkXPpw8aSH0V_",
-    "HeadstrongBoxyCasettePermaSmug-W7H6I7tQuF8freOS"
+    "HeadstrongBoxyCasettePermaSmug-W7H6I7tQuF8freOS",
+    "AuspiciousDarlingOysterChefFrank-uYjoE4mvMcVPPbkl",
+    "BovineTubularSrirachaFrankerZ-rb80bZrd1uWbnSuN"
   ],
   "rejected": [
     {
