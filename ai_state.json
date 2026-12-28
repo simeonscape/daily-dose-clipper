@@ -32,7 +32,7 @@
   "2026-12-25": 0,
   "2026-12-26": 0,
   "2026-12-27": 0,
-  "2026-12-28": 8
+  "2026-12-28": 9
  },
  "cache": {
   "7e3d454baa45af0e073e": {
@@ -2606,6 +2606,38 @@
     "duo": false,
     "guest": ""
    }
+  },
+  "1c645c6e13bdd250c0b5": {
+   "day": "2026-12-28",
+   "task": "edit",
+   "result": {
+    "start": 25,
+    "end": 49,
+    "peak": 41,
+    "what_happened": "Jynxzi says gg to his opponent in a lost chess game, then misclicks on top of it and rage resigns.",
+    "confidence": 0.62,
+    "factors": {
+     "hook": 5,
+     "reaction": 6,
+     "clarity": 6,
+     "emotion": 6,
+     "share": 4
+    },
+    "why_score": "Clear surrender, misclick and resign; reaction is moderate.",
+    "title": "Jynxzi was already losing, then he misclicked 💀",
+    "hook": "HE'S ALREADY SAYING GG",
+    "about": "Jynxzi concedes his chess game, then a misclick finishes him off.",
+    "first_comment": "Was that really a misclick, or is he coping? 🤔",
+    "key_words": [
+     "miss",
+     "click",
+     "resign"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "split"
+   }
   }
  },
  "templates": {
@@ -2732,5 +2764,5 @@
   "text": "- Pick a moment nameable in one concrete sentence: who did what, with what consequence. Skip generic clutches, jump scares, freezes or \"cooked\" moments.\n- Top priority: a self-contradiction, instant regret, denial after being called out, or ill-timed crash or fail.\n- Favor moments viewers will argue about: picking sides, hot takes, money dilemmas. These drive comments.\n- A recognizable name or big franchise involved (pro player, game creator, Marvel) is a plus only if something clearly happens. A costume or cameo alone is weak.\n- Jynxzi chess blunders, overconfidence and comebacks are strong candidates: show the boast or move, then the realization.\n- Judge all streamers on the moment; TypicalGamer and ohnepixel need no extra bar. Calm reactions can win when the subject is specific and recognizable.\n- Cut 18-29 s. Go over 30 s only if setup is essential; never over 45 s.\n- Open within 1 s on the claim, countdown or problem that sets up the payoff. No greetings or warm-up.\n- Prefer full-cam or split with a large face; pip needs a stronger moment; avoid gameplay-only.\n- End 1-3 s after the payoff. A stranger must understand it without context.",
   "learned": "Specific, instantly explainable events, like TypicalGamer denying the side he just picked (18,588 views), far outperform generic loud reactions."
  },
- "auth_ok": "2026-12-28T22:05:46+00:00"
+ "auth_ok": "2026-12-28T22:39:16+00:00"
 }
