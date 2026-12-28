@@ -32,7 +32,7 @@
   "2026-12-25": 0,
   "2026-12-26": 0,
   "2026-12-27": 0,
-  "2026-12-28": 9
+  "2026-12-28": 12
  },
  "cache": {
   "7e3d454baa45af0e073e": {
@@ -2637,6 +2637,190 @@
     "duo": false,
     "guest": "",
     "layout": "split"
+   }
+  },
+  "d3daf25c5b0be1254b99": {
+   "day": "2026-12-28",
+   "task": "edit",
+   "result": {
+    "start": 31.8,
+    "end": 52,
+    "peak": 40,
+    "what_happened": "TypicalGamer asks opponents to stop hating on his squad, then yells a string of no's as the fight turns on him.",
+    "confidence": 0.3,
+    "factors": {
+     "hook": 4,
+     "reaction": 4,
+     "clarity": 3,
+     "emotion": 3,
+     "share": 2
+    },
+    "why_score": "Scattered fight chatter, mild panic, no clear payoff.",
+    "title": "TypicalGamer begs them to stop, and it gets worse",
+    "hook": "PLEASE STOP HATING ON US",
+    "about": "TypicalGamer pleads with the enemy team, then panics mid-fight.",
+    "first_comment": "Would begging the other team to stop ever work on you?",
+    "key_words": [
+     "stop",
+     "hating"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "split"
+   }
+  },
+  "174fdad66871886d732a": {
+   "day": "2026-12-28",
+   "task": "edit",
+   "result": {
+    "start": 0,
+    "end": 20,
+    "peak": 11,
+    "what_happened": "TypicalGamer records a dramatic voice line, including the Dune fear quote, to generate his game character's voice.",
+    "confidence": 0.4,
+    "factors": {
+     "hook": 3,
+     "reaction": 3,
+     "clarity": 5,
+     "emotion": 3,
+     "share": 3
+    },
+    "why_score": "Fun voice performance, but generated result never plays",
+    "title": "TypicalGamer quotes Dune to give his character a voice",
+    "hook": "HIS SERIOUS VOICE ACTOR MODE",
+    "about": "TypicalGamer performs a dramatic line to create his character's in-game voice.",
+    "first_comment": "Rate TG's voice acting out of 10?",
+    "key_words": [
+     "mind",
+     "killer"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "split"
+   }
+  },
+  "4406d034c4bc9e777297": {
+   "day": "2026-12-28",
+   "task": "edit",
+   "result": {
+    "start": 1.0,
+    "end": 29.0,
+    "peak": 25.0,
+    "what_happened": "TypicalGamer, with a woman beside him on cam, counts down from 10 to open a Fortnite chest and reveals a baby announcement.",
+    "confidence": 0.75,
+    "factors": {
+     "hook": 6,
+     "reaction": 5,
+     "clarity": 7,
+     "emotion": 7,
+     "share": 6
+    },
+    "why_score": "Clear countdown to a real baby reveal, but slow middle.",
+    "title": "TypicalGamer counts down to the biggest news of his life",
+    "hook": "THIS CHEST HOLDS HUGE NEWS",
+    "about": "TypicalGamer uses a Fortnite chest countdown to announce a baby.",
+    "first_comment": "Boy or girl, what's your guess? 👀",
+    "key_words": [
+     "one"
+    ],
+    "message": null,
+    "duo": true,
+    "guest": "",
+    "layout": "split"
+   }
+  },
+  "37b8ffefb6b8835222e2": {
+   "day": "2026-12-28",
+   "task": "edit",
+   "result": {
+    "start": 39,
+    "end": 59,
+    "peak": 55,
+    "what_happened": "Kai Cenat, in a Santa hat, walks up to a giant lit Christmas tree and begs it to help him find people for his party.",
+    "confidence": 0.35,
+    "factors": {
+     "hook": 3,
+     "reaction": 4,
+     "clarity": 5,
+     "emotion": 4,
+     "share": 3
+    },
+    "why_score": "Funny tree plea, but slow walking buildup and mild reaction.",
+    "title": "Kai Cenat begs a Christmas tree for party guests 🎄",
+    "hook": "HE NEEDS A CHRISTMAS MIRACLE",
+    "about": "Kai pleads with a giant Christmas tree to find people for his party.",
+    "first_comment": "Would you go if Kai invited you to this party?",
+    "key_words": [
+     "please",
+     "party"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": ""
+   }
+  },
+  "95ab4cfbce3a1dbb7aee": {
+   "day": "2026-12-28",
+   "task": "edit",
+   "result": {
+    "start": 7,
+    "end": 27,
+    "peak": 13,
+    "what_happened": "During a group call with a soundboard open, something is apparently triggered by mistake and Kai Cenat and friends shout and burst out laughing.",
+    "confidence": 0.35,
+    "factors": {
+     "hook": 4,
+     "reaction": 6,
+     "clarity": 3,
+     "emotion": 5,
+     "share": 3
+    },
+    "why_score": "Big group laughter, but the cause is unclear to strangers.",
+    "title": "One wrong button broke Kai Cenat's whole call 😂",
+    "hook": "WHO PRESSED THAT BUTTON?!",
+    "about": "Kai Cenat's group call erupts after an apparent soundboard slip.",
+    "first_comment": "Who had the best reaction on this call? 😂",
+    "key_words": [
+     "No",
+     "bigger",
+     "Yo"
+    ],
+    "message": null,
+    "duo": true,
+    "guest": "",
+    "layout": "split"
+   }
+  },
+  "c4d13fe4c7adff47a927": {
+   "day": "2026-12-28",
+   "task": "edit",
+   "result": {
+    "start": 14,
+    "end": 36,
+    "peak": 28,
+    "what_happened": "A chaotic backyard basketball game has wild shots and yelling, then ends with players laughing and someone down on the court.",
+    "confidence": 0.3,
+    "factors": {
+     "hook": 4,
+     "reaction": 4,
+     "clarity": 4,
+     "emotion": 3,
+     "share": 2
+    },
+    "why_score": "Messy pickup game, little dialogue, no clear single payoff.",
+    "title": "Kai Cenat's backyard basketball game got ugly fast",
+    "hook": "IS THIS REAL BASKETBALL?",
+    "about": "Kai Cenat and friends play a chaotic pickup game in the backyard.",
+    "first_comment": "Who's getting picked last on this court?",
+    "key_words": [
+     "God",
+     "damn"
+    ],
+    "message": null,
+    "duo": true,
+    "guest": ""
    }
   }
  },

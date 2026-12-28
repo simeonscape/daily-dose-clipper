@@ -409,13 +409,15 @@
       9183.0
     ],
     "2967164326": [
-      11349.0
+      11349.0,
+      11127.0
     ],
     "2965210245": [
       10897.85
     ],
     "2967135881": [
-      6171.12
+      6171.12,
+      5204.0
     ],
     "2968030472": [
       2536.19
@@ -5109,6 +5111,73 @@
       "written_by": "claude",
       "liked": false,
       "fast": true
+    },
+    {
+      "streamer": "TypicalGamer",
+      "moment": "2967164326",
+      "t": 11127.0,
+      "score": 501,
+      "viral": 0.2825,
+      "source": "clips",
+      "video_id": "rd7M8ubgLKk",
+      "title": "TypicalGamer counts down to the biggest news of his life",
+      "clip_title": "Typical Gamer IS HAVING A BABY",
+      "clip_ids": [
+        "VivaciousAgileTrollMVGame-1xpTMtA8D8lXgnc0",
+        "CallousTawdryChickenNerfRedBlaster-999CtKBaQfIHPDn6"
+      ],
+      "day": "2026-12-28",
+      "at": "2026-12-28T22:00:02+00:00",
+      "slot": "2026-12-28T22:00:00+00:00",
+      "quota_day": "2026-12-28",
+      "layout": "split",
+      "hook": "THIS CHEST HOLDS HUGE NEWS",
+      "viral_score": 6.2,
+      "factors": {
+        "hook": 6,
+        "reaction": 5,
+        "clarity": 7,
+        "emotion": 7,
+        "share": 6
+      },
+      "fallback": false,
+      "summary": "TypicalGamer, with a woman beside him on cam, counts down from 10 to open a Fortnite chest and reveals a baby announcement.",
+      "judged_by": "Claude (viral 6.2/10 = hook 6, reaction 5, clarity 7, emotion 7, share 6, confidence 0.75)",
+      "written_by": "claude",
+      "liked": false
+    },
+    {
+      "streamer": "Kai Cenat",
+      "moment": "2967135881",
+      "t": 5204.0,
+      "score": 5612,
+      "viral": 0.3602,
+      "source": "clips",
+      "video_id": "BBU3oWjp8Qs",
+      "title": "Kai Cenat begs a Christmas tree for party guests \ud83c\udf84",
+      "clip_title": "he not lil uzi vert\ud83d\ude2d\u270c\ud83c\udffd",
+      "clip_ids": [
+        "PricklyViscousFiddleheadsNerfRedBlaster-tvDudSvdTcSpwQ9m"
+      ],
+      "day": "2026-12-28",
+      "at": "2026-12-28T23:00:02+00:00",
+      "slot": "2026-12-28T23:00:00+00:00",
+      "quota_day": "2026-12-28",
+      "layout": "game",
+      "hook": "HE NEEDS A CHRISTMAS MIRACLE",
+      "viral_score": 3.8,
+      "factors": {
+        "hook": 3,
+        "reaction": 4,
+        "clarity": 5,
+        "emotion": 4,
+        "share": 3
+      },
+      "fallback": true,
+      "summary": "Kai Cenat, in a Santa hat, walks up to a giant lit Christmas tree and begs it to help him find people for his party.",
+      "judged_by": "Claude (viral 3.8/10 = hook 3, reaction 4, clarity 5, emotion 4, share 3, confidence 0.35)",
+      "written_by": "claude",
+      "liked": false
     }
   ],
   "used_clips": [
@@ -5333,7 +5402,10 @@
     "AgreeableThirstyHamsterRickroll-2FLvV0xh2_7re9pb",
     "BlushingCuriousCardPeteZaroll-AXu2Ptd-aXUW89rl",
     "ProudSmoggyHedgehogHotPokket-gBcxYu9KJ2x3L1X7",
-    "HeartlessAliveJellyfishKappaWealth-GFMO2DH05tQNtjsL"
+    "HeartlessAliveJellyfishKappaWealth-GFMO2DH05tQNtjsL",
+    "VivaciousAgileTrollMVGame-1xpTMtA8D8lXgnc0",
+    "CallousTawdryChickenNerfRedBlaster-999CtKBaQfIHPDn6",
+    "PricklyViscousFiddleheadsNerfRedBlaster-tvDudSvdTcSpwQ9m"
   ],
   "rejected": [
     {
@@ -5811,6 +5883,42 @@
       "score": 5.4,
       "why": "Clear surrender, misclick and resign; reaction is moderate.",
       "clip_title": "",
+      "day": "2026-12-28"
+    },
+    {
+      "streamer": "TypicalGamer",
+      "moment": "2970901886",
+      "t": 15476.28,
+      "score": 3.4,
+      "why": "Fun voice performance, but generated result never plays",
+      "clip_title": "TG PLAYS THE BEST VOICE ACTOR!!",
+      "day": "2026-12-28"
+    },
+    {
+      "streamer": "TypicalGamer",
+      "moment": "2966401455",
+      "t": 8109.66,
+      "score": 3.2,
+      "why": "Scattered fight chatter, mild panic, no clear payoff.",
+      "clip_title": "cooking",
+      "day": "2026-12-28"
+    },
+    {
+      "streamer": "Kai Cenat",
+      "moment": "2966107028",
+      "t": 15236.16,
+      "score": 4.2,
+      "why": "Big group laughter, but the cause is unclear to strangers.",
+      "clip_title": "BRO HIT THE WRONG BUTTON\ud83d\ude02",
+      "day": "2026-12-28"
+    },
+    {
+      "streamer": "Kai Cenat",
+      "moment": "2966107028",
+      "t": 5323.09,
+      "score": 3.4,
+      "why": "Messy pickup game, little dialogue, no clear single payoff.",
+      "clip_title": "THIS YOUR COMP LMFAO",
       "day": "2026-12-28"
     }
   ]
