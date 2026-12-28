@@ -436,6 +436,9 @@
     ],
     "2970871707": [
       7884.0
+    ],
+    "2971388893": [
+      12465.0
     ]
   },
   "posted": [
@@ -5074,6 +5077,38 @@
       "judged_by": "Claude (viral 3.8/10 = hook 4, reaction 4, clarity 4, emotion 4, share 3, confidence 0.4)",
       "written_by": "claude",
       "liked": false
+    },
+    {
+      "streamer": "Jynxzi",
+      "moment": "2971388893",
+      "t": 12465.0,
+      "score": 0.0,
+      "viral": 0.0,
+      "source": "live",
+      "video_id": "wCDpDHfZxzg",
+      "title": "Jynxzi swore checkmate was impossible... it was not \ud83d\udc80",
+      "clip_title": "",
+      "clip_ids": [],
+      "day": "2026-12-28",
+      "at": "2026-12-28T22:07:23+00:00",
+      "slot": null,
+      "quota_day": "2026-12-28",
+      "layout": "split",
+      "hook": "HE CAN'T CHECKMATE ME",
+      "viral_score": 7.0,
+      "factors": {
+        "hook": 7,
+        "reaction": 6,
+        "clarity": 8,
+        "emotion": 7,
+        "share": 7
+      },
+      "fallback": false,
+      "summary": "Jynxzi insists it's impossible for his opponent to checkmate him, credits Hikaru for teaching him, then gets checkmated.",
+      "judged_by": "Claude (viral 7.0/10 = hook 7, reaction 6, clarity 8, emotion 7, share 7, confidence 0.82)",
+      "written_by": "claude",
+      "liked": false,
+      "fast": true
     }
   ],
   "used_clips": [
