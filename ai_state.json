@@ -32,7 +32,7 @@
   "2026-12-25": 0,
   "2026-12-26": 0,
   "2026-12-27": 0,
-  "2026-12-28": 2
+  "2026-12-28": 6
  },
  "cache": {
   "7e3d454baa45af0e073e": {
@@ -2293,127 +2293,383 @@
     "duo": false,
     "guest": ""
    }
+  },
+  "165d168da9da21ccb43d": {
+   "day": "2026-12-28",
+   "task": "templates",
+   "result": {
+    "funny": {
+     "titles": [
+      "{s} tried to be serious for 5 seconds. Failed.",
+      "{s} asked chat for ideas. Chat delivered chaos",
+      "{s} read the chat's roast out loud, big mistake",
+      "The dumbest thing {s} has said on stream 😂",
+      "Why {s} is now banned from the kitchen",
+      "{s} vs. a sandwich. Guess who lost 🥪"
+     ],
+     "hooks": [
+      "HE TRIED TO BE SERIOUS",
+      "CHAT DID NOT HOLD BACK",
+      "THE MIC PICKED UP EVERYTHING",
+      "I CANNOT BELIEVE THIS HAPPENED",
+      "NOBODY WAS READY FOR THAT",
+      "HE SAID IT WITH CONFIDENCE"
+     ],
+     "comments": [
+      "What's the funniest thing chat has ever made you do?",
+      "Would you have laughed or muted the stream?",
+      "Who's the mod that would have banned this?"
+     ]
+    },
+    "hype": {
+     "titles": [
+      "{s} turned it around in the final ten seconds 🏆",
+      "The comeback {s} didn't think was possible",
+      "{s} hit the clutch and the chat lost it 🙌",
+      "Full send energy from {s} right here",
+      "{s} proving the critics wrong, one round at a time",
+      "This is why you never count {s} out"
+     ],
+     "hooks": [
+      "NOBODY THOUGHT HE COULD DO IT",
+      "THE COMEBACK OF THE YEAR",
+      "HE HIT IT AND SCREAMED",
+      "CHAT WENT FULL SEND MODE",
+      "THAT WAS PURE CONFIDENCE",
+      "THE CLUTCH NOBODY SAW COMING"
+     ],
+     "comments": [
+      "Who else would have taken that risk?",
+      "What's the best clutch you've ever watched live?",
+      "Did you think he had it at the end?"
+     ]
+    },
+    "shock": {
+     "titles": [
+      "{s} saw something on the screen and froze",
+      "The moment {s}'s stream went silent 😳",
+      "{s} got a message nobody was ready for",
+      "Wait for the reaction. {s} did not see that",
+      "Not the stream {s} planned for tonight",
+      "{s} screamed so loud the neighbors called"
+     ],
+     "hooks": [
+      "HE LITERALLY FROZE ON CAMERA",
+      "WAIT FOR HIS FACE",
+      "THE SCREEN SAID WHAT?",
+      "THIS CAME OUT OF NOWHERE",
+      "NO WARNING, NO WAY OUT",
+      "CHAT SAW IT BEFORE HE DID"
+     ],
+     "comments": [
+      "Would you have screamed or stayed quiet?",
+      "What's the scariest thing that's ever popped up on your screen?",
+      "Did you see it coming or were you caught off guard?"
+     ]
+    },
+    "fail": {
+     "titles": [
+      "{s} fell off the ledge at the worst time",
+      "One wrong click and {s} lost everything 😬",
+      "{s} confidently walked straight into the trap",
+      "The exact moment {s} realized it was over",
+      "Overconfidence speedrun by {s} 💀",
+      "{s} rage-quit the lobby, then came back apologizing"
+     ],
+     "hooks": [
+      "HE WAS SURE THIS WORKED",
+      "THE FALL WAS SLOW AND PAINFUL",
+      "ONE CLICK WAS ALL IT TOOK",
+      "HIS FACE SAYS EVERYTHING",
+      "THE CONFIDENCE LASTED ONE SECOND",
+      "IT WAS OVER BEFORE HE REACTED"
+     ],
+     "comments": [
+      "Have you ever lost a game in the most embarrassing way?",
+      "Was that a bad read or bad luck?",
+      "What's the dumbest mistake you've made on stream?"
+     ]
+    },
+    "rage": {
+     "titles": [
+      "Ten lobbies in a row and {s} finally snapped",
+      "The controller almost didn't survive this one 😡",
+      "{s} lost it when the game glitched out",
+      "{s} threw the mouse so hard it bounced 😤",
+      "The rage that ended {s}'s stream early",
+      "{s} hit his limit and the desk paid for it"
+     ],
+     "hooks": [
+      "HE SNAPPED AND THREW THE CONTROLLER",
+      "THE REAL RAGE STARTS NOW",
+      "ANOTHER DEATH, ANOTHER MELTDOWN",
+      "THE KEYBOARD TOOK THE HIT",
+      "HE WAS DONE WITH THIS GAME",
+      "THE TABLE WASN'T SAFE EITHER"
+     ],
+     "comments": [
+      "What's the game that's made you rage quit the most?",
+      "Should streamers take a break when they hit that point?",
+      "Have you ever broken something over a game?"
+     ]
+    }
+   }
+  },
+  "59cbb96506d03d7b9890": {
+   "day": "2026-12-28",
+   "task": "rubric",
+   "result": {
+    "rubric": "- Pick a moment nameable in one concrete sentence: who did what, with what consequence. Skip generic clutches, jump scares, freezes or \"cooked\" moments.\n- Top priority: a self-contradiction, instant regret, denial after being called out, or ill-timed crash or fail.\n- Favor moments viewers will argue about: picking sides, hot takes, money dilemmas. These drive comments.\n- A recognizable name or big franchise involved (pro player, game creator, Marvel) is a plus only if something clearly happens. A costume or cameo alone is weak.\n- Jynxzi chess blunders, overconfidence and comebacks are strong candidates: show the boast or move, then the realization.\n- Judge all streamers on the moment; TypicalGamer and ohnepixel need no extra bar. Calm reactions can win when the subject is specific and recognizable.\n- Cut 18-29 s. Go over 30 s only if setup is essential; never over 45 s.\n- Open within 1 s on the claim, countdown or problem that sets up the payoff. No greetings or warm-up.\n- Prefer full-cam or split with a large face; pip needs a stronger moment; avoid gameplay-only.\n- End 1-3 s after the payoff. A stranger must understand it without context.",
+    "learned": "Specific, instantly explainable events, like TypicalGamer denying the side he just picked (18,588 views), far outperform generic loud reactions."
+   }
+  },
+  "744319d0e375ba4a23d4": {
+   "day": "2026-12-28",
+   "task": "edit",
+   "result": {
+    "start": 36,
+    "end": 58,
+    "peak": 48,
+    "what_happened": "ohnepixel is caught off guard by GTA 6's shower scene and hurriedly pleads \"No, no, no, YouTube\" as it plays on screen.",
+    "confidence": 0.6,
+    "factors": {
+     "hook": 6,
+     "reaction": 5,
+     "clarity": 7,
+     "emotion": 6,
+     "share": 5
+    },
+    "why_score": "Recognizable GTA 6 surprise, but reaction is fairly restrained",
+    "title": "ohnepixel did not expect GTA 6 to show this",
+    "hook": "WAIT, WHAT DID I SEE?",
+    "about": "ohnepixel gets nervous about YouTube during GTA 6's shower scene.",
+    "first_comment": "Did you expect GTA 6 to go this far with the details?",
+    "key_words": [
+     "YouTube"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "split"
+   }
+  },
+  "65a7429c2027b6d50aa4": {
+   "day": "2026-12-28",
+   "task": "edit",
+   "result": {
+    "start": 60,
+    "end": 81,
+    "peak": 68,
+    "what_happened": "After taking a Christmas tree, CaseOh hypes the angry Forester's title screen as gaming's biggest moment, admits he has explaining to do, then unpauses to face him.",
+    "confidence": 0.4,
+    "factors": {
+     "hook": 4,
+     "reaction": 4,
+     "clarity": 4,
+     "emotion": 4,
+     "share": 3
+    },
+    "why_score": "Funny mock hype, but calm, paused screen and thin payoff.",
+    "title": "CaseOh took a Christmas tree and now the Forester wants a word",
+    "hook": "HE TOOK THE WRONG TREE",
+    "about": "CaseOh treats meeting the angry Forester like the biggest moment in gaming.",
+    "first_comment": "What's your excuse when the Forester catches you with his tree? 🎄",
+    "key_words": [
+     "history",
+     "explaining"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "split"
+   }
+  },
+  "baa03bc0b0c0f5f1f396": {
+   "day": "2026-12-28",
+   "task": "edit",
+   "result": {
+    "start": 87,
+    "end": 111,
+    "peak": 98,
+    "what_happened": "CaseOh can't bring himself to shoot, so Granny and Santa draw guns on each other and he ends up in the Christmas tree asking who won.",
+    "confidence": 0.5,
+    "factors": {
+     "hook": 6,
+     "reaction": 4,
+     "clarity": 5,
+     "emotion": 6,
+     "share": 5
+    },
+    "why_score": "Wild Granny-Santa standoff, but a mild, hard-to-hear reaction",
+    "title": "CaseOh couldn't shoot, so Granny and Santa drew guns 💀",
+    "hook": "GRANNY VS SANTA GOT SERIOUS",
+    "about": "CaseOh refuses to pick between Granny and Santa, and their standoff ends in chaos.",
+    "first_comment": "Who are you shooting: Granny or Santa?",
+    "key_words": [
+     "Who",
+     "won?"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "pip"
+   }
+  },
+  "4ff27ca99070b8383111": {
+   "day": "2026-12-28",
+   "task": "edit",
+   "result": {
+    "start": 86,
+    "end": 116,
+    "peak": 112,
+    "what_happened": "CaseOh finds a tiny orange kitten on the bed, it insults him as an old fart, and he decides he doesn't like it after thinking it was cute.",
+    "confidence": 0.6,
+    "factors": {
+     "hook": 6,
+     "reaction": 4,
+     "clarity": 7,
+     "emotion": 5,
+     "share": 5
+    },
+    "why_score": "Clear cute-to-rude turn, but CaseOh's reaction stays mild",
+    "title": "CaseOh meets a tiny kitten with a nasty attitude",
+    "hook": "HE THOUGHT IT WAS CUTE",
+    "about": "A tiny kitten insults CaseOh and he quickly changes his mind about it.",
+    "first_comment": "Are you feeding this kitten or starting the fight? 🐱",
+    "key_words": [
+     "old fart",
+     "don't like you"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "split"
+   }
   }
  },
  "templates": {
-  "made": "2026-12-12",
+  "made": "2026-12-28",
   "moods": {
    "funny": {
     "titles": [
-     "{s} tried to keep a straight face and failed 🤣",
-     "The exact moment {s} lost all dignity",
-     "{s}'s reaction to that is pure chaos 😭",
-     "Nobody told {s} the game was a comedy",
-     "{s} read chat out loud and regretted it"
+     "{s} tried to be serious for 5 seconds. Failed.",
+     "{s} asked chat for ideas. Chat delivered chaos",
+     "{s} read the chat's roast out loud, big mistake",
+     "The dumbest thing {s} has said on stream 😂",
+     "Why {s} is now banned from the kitchen",
+     "{s} vs. a sandwich. Guess who lost 🥪"
     ],
     "hooks": [
-     "WAIT FOR HIS FACE",
-     "HE SAID IT WITH HIS CHEST",
-     "CHAT SAW IT COMING, HE DIDN'T",
-     "THE SOUND HE MADE TOO",
-     "NO ONE WAS READY FOR THIS",
-     "HIS FACE SAYS EVERYTHING"
+     "HE TRIED TO BE SERIOUS",
+     "CHAT DID NOT HOLD BACK",
+     "THE MIC PICKED UP EVERYTHING",
+     "I CANNOT BELIEVE THIS HAPPENED",
+     "NOBODY WAS READY FOR THAT",
+     "HE SAID IT WITH CONFIDENCE"
     ],
     "comments": [
-     "Who here has done this exact thing?",
-     "Would you have kept a straight face?",
-     "What's the funniest chat message you've seen?"
+     "What's the funniest thing chat has ever made you do?",
+     "Would you have laughed or muted the stream?",
+     "Who's the mod that would have banned this?"
     ]
    },
    "hype": {
     "titles": [
-     "{s} came back and absolutely cooked 🔥",
-     "This clutch from {s} is unreal",
-     "{s} just proved the doubters wrong 🔥",
-     "Ten seconds of {s} locked in",
-     "{s} hit that and the chat exploded",
-     "The comeback {s} had to see 🔥"
+     "{s} turned it around in the final ten seconds 🏆",
+     "The comeback {s} didn't think was possible",
+     "{s} hit the clutch and the chat lost it 🙌",
+     "Full send energy from {s} right here",
+     "{s} proving the critics wrong, one round at a time",
+     "This is why you never count {s} out"
     ],
     "hooks": [
-     "HE WAS NOT SUPPOSED TO HIT THAT",
-     "THE DOUBTERS GOT SILENCED",
-     "WATCH HIM LOCK IN",
-     "ONE SHOT CHANGED EVERYTHING",
-     "THIS IS WHY HE'S GOOD",
-     "THE ROOM WENT SILENT"
+     "NOBODY THOUGHT HE COULD DO IT",
+     "THE COMEBACK OF THE YEAR",
+     "HE HIT IT AND SCREAMED",
+     "CHAT WENT FULL SEND MODE",
+     "THAT WAS PURE CONFIDENCE",
+     "THE CLUTCH NOBODY SAW COMING"
     ],
     "comments": [
-     "Clutch or lucky, what do you think?",
-     "Who else called this play before it happened?",
-     "Best moment of the stream for you?"
+     "Who else would have taken that risk?",
+     "What's the best clutch you've ever watched live?",
+     "Did you think he had it at the end?"
     ]
    },
    "shock": {
     "titles": [
-     "{s} stopped mid-sentence when this happened 😳",
-     "{s} saw the twist and froze 😳",
-     "The jump scare {s} never saw coming",
-     "{s} went quiet for the first time ever",
-     "Nobody warned {s} about this 😱"
+     "{s} saw something on the screen and froze",
+     "The moment {s}'s stream went silent 😳",
+     "{s} got a message nobody was ready for",
+     "Wait for the reaction. {s} did not see that",
+     "Not the stream {s} planned for tonight",
+     "{s} screamed so loud the neighbors called"
     ],
     "hooks": [
-     "HE FROZE ON CAMERA",
-     "THAT CAME OUT OF NOWHERE",
-     "THE TWIST NO ONE PREDICTED",
-     "HIS BRAIN JUST BLUE-SCREENED",
-     "WAIT FOR THE LAST SECOND",
-     "CHAT WENT SILENT FOR ONCE"
+     "HE LITERALLY FROZE ON CAMERA",
+     "WAIT FOR HIS FACE",
+     "THE SCREEN SAID WHAT?",
+     "THIS CAME OUT OF NOWHERE",
+     "NO WARNING, NO WAY OUT",
+     "CHAT SAW IT BEFORE HE DID"
     ],
     "comments": [
-     "Would you have jumped too?",
-     "Did you see the twist coming?",
-     "Scariest moment you've seen on stream?"
+     "Would you have screamed or stayed quiet?",
+     "What's the scariest thing that's ever popped up on your screen?",
+     "Did you see it coming or were you caught off guard?"
     ]
    },
    "fail": {
     "titles": [
-     "{s} thought it would work. It did not 💀",
-     "{s} confidently messed this up",
-     "{s} fumbles the exact moment that mattered"
+     "{s} fell off the ledge at the worst time",
+     "One wrong click and {s} lost everything 😬",
+     "{s} confidently walked straight into the trap",
+     "The exact moment {s} realized it was over",
+     "Overconfidence speedrun by {s} 💀",
+     "{s} rage-quit the lobby, then came back apologizing"
     ],
     "hooks": [
-     "HE SAID WATCH THIS",
-     "CONFIDENCE WAS HIGH, SKILL WAS NOT",
-     "THE PLAN LASTED FIVE SECONDS",
-     "NOBODY SAVED HIM THIS TIME",
-     "HE WALKED RIGHT INTO IT",
-     "THE CLIP THAT ENDED HIS PLANS"
+     "HE WAS SURE THIS WORKED",
+     "THE FALL WAS SLOW AND PAINFUL",
+     "ONE CLICK WAS ALL IT TOOK",
+     "HIS FACE SAYS EVERYTHING",
+     "THE CONFIDENCE LASTED ONE SECOND",
+     "IT WAS OVER BEFORE HE REACTED"
     ],
     "comments": [
-     "Have you ever failed this badly live?",
-     "Who called this disaster in chat?",
-     "What would you have done differently?"
+     "Have you ever lost a game in the most embarrassing way?",
+     "Was that a bad read or bad luck?",
+     "What's the dumbest mistake you've made on stream?"
     ]
    },
    "rage": {
     "titles": [
-     "{s} snapped and the whole chat felt it 😡",
-     "{s} hit his limit and it showed 😡",
-     "The exact second {s} lost his temper",
-     "Chat's trolling finally broke {s} 😡",
-     "{s} yelled at the screen. Chat yelled back",
-     "This lobby made {s} throw the controller"
+     "Ten lobbies in a row and {s} finally snapped",
+     "{s} lost it when the game glitched out",
+     "{s} threw the mouse so hard it bounced 😤",
+     "The rage that ended {s}'s stream early",
+     "{s} hit his limit and the desk paid for it"
     ],
     "hooks": [
-     "NOT THE CONTROLLER AGAIN",
-     "THE LOBBY PUSHED HIM OVER",
-     "HE TOOK A DEEP BREATH, THEN",
-     "THE VOICE CHANGED MID-SENTENCE",
-     "CALM LASTED ABOUT THREE SECONDS",
-     "THAT TEAM DESERVED THAT REACTION"
+     "HE SNAPPED AND THREW THE CONTROLLER",
+     "THE REAL RAGE STARTS NOW",
+     "ANOTHER DEATH, ANOTHER MELTDOWN",
+     "THE KEYBOARD TOOK THE HIT",
+     "HE WAS DONE WITH THIS GAME",
+     "THE TABLE WASN'T SAFE EITHER"
     ],
     "comments": [
-     "Ragequit or push through, what would you do?",
-     "Who has thrown a controller at their screen?",
-     "Was he justified or too far?"
+     "What's the game that's made you rage quit the most?",
+     "Should streamers take a break when they hit that point?",
+     "Have you ever broken something over a game?"
     ]
    }
   }
  },
  "rubric": {
-  "made": "2026-12-12",
-  "text": "- Second 1 has sound or action: a scream, shocked line, or visible chaos. Cut all greetings and warm-up; start on the line or just before it.\n- Target 20-40 s, ideally 24-30 s. Never go over 45 s: 45-60 s Shorts average 55 views.\n- One clear payoff with the streamer's face visible reacting. Prefer full-cam or split layouts with the face large; avoid tiny face-cam pip or gameplay-only.\n- Real-life surprises win: a fail, someone barging in, a big announcement, a hotel/door incident, a meltdown, a prank.\n- A stranger must get it with zero context. Skip inside jokes, chat drama, skin/case/trading talk, and game-knowledge moments.\n- Quotable, bold lines and big emotion (rage, shock, crying laughing) score high. Mumbled or vague moments like 'Wwww', 'best output' or 'double dih' score low.\n- Prefer Jynxzi and Kai Cenat moments; for TypicalGamer, ohnepixel and CaseOh require a clearly stronger moment than usual.\n- End 2-3 s after the reaction peaks. No trailing silence or chat reading.\n- Loud chat alone is a 4. Sexual, hateful, violent-for-shock or copyrighted-music moments score low.\n- Prefer clips whose payoff is understandable from the title alone, e.g. 'Kid tries to get in Jynxzi's hotel room'.",
-  "learned": "Short (under 30 s), context-free clips with a big face reaction from Jynxzi or Kai Cenat get many times more views than long or niche clips, and 45-60 s clips and TypicalGamer clips almost always flo…"
+  "made": "2026-12-28",
+  "text": "- Pick a moment nameable in one concrete sentence: who did what, with what consequence. Skip generic clutches, jump scares, freezes or \"cooked\" moments.\n- Top priority: a self-contradiction, instant regret, denial after being called out, or ill-timed crash or fail.\n- Favor moments viewers will argue about: picking sides, hot takes, money dilemmas. These drive comments.\n- A recognizable name or big franchise involved (pro player, game creator, Marvel) is a plus only if something clearly happens. A costume or cameo alone is weak.\n- Jynxzi chess blunders, overconfidence and comebacks are strong candidates: show the boast or move, then the realization.\n- Judge all streamers on the moment; TypicalGamer and ohnepixel need no extra bar. Calm reactions can win when the subject is specific and recognizable.\n- Cut 18-29 s. Go over 30 s only if setup is essential; never over 45 s.\n- Open within 1 s on the claim, countdown or problem that sets up the payoff. No greetings or warm-up.\n- Prefer full-cam or split with a large face; pip needs a stronger moment; avoid gameplay-only.\n- End 1-3 s after the payoff. A stranger must understand it without context.",
+  "learned": "Specific, instantly explainable events, like TypicalGamer denying the side he just picked (18,588 views), far outperform generic loud reactions."
  },
  "auth_ok": "2026-12-28T20:54:22+00:00"
 }

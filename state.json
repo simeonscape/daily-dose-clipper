@@ -140,7 +140,8 @@
     ],
     "2943252066": [
       7812.0,
-      14207.01
+      14207.01,
+      19850.3
     ],
     "2942559633": [
       1853.0
@@ -432,6 +433,9 @@
     ],
     "2966444449": [
       7439.0
+    ],
+    "2970871707": [
+      7884.0
     ]
   },
   "posted": [
@@ -5004,6 +5008,72 @@
       "judged_by": "built-in judge",
       "written_by": "built-in",
       "liked": false
+    },
+    {
+      "streamer": "ohnepixel",
+      "moment": "2943252066",
+      "t": 19850.3,
+      "score": 200,
+      "viral": 0.2857,
+      "source": "clips",
+      "video_id": "j21wlVPzIYQ",
+      "title": "ohnepixel did not expect GTA 6 to show this",
+      "clip_title": "jumpscare",
+      "clip_ids": [
+        "ProudSmoggyHedgehogHotPokket-gBcxYu9KJ2x3L1X7"
+      ],
+      "day": "2026-12-28",
+      "at": "2026-12-28T20:00:03+00:00",
+      "slot": "2026-12-28T20:00:00+00:00",
+      "quota_day": "2026-12-28",
+      "layout": "split",
+      "hook": "WAIT, WHAT DID I SEE?",
+      "viral_score": 5.8,
+      "factors": {
+        "hook": 6,
+        "reaction": 5,
+        "clarity": 7,
+        "emotion": 6,
+        "share": 5
+      },
+      "fallback": true,
+      "summary": "ohnepixel is caught off guard by GTA 6's shower scene and hurriedly pleads \"No, no, no, YouTube\" as it plays on screen.",
+      "judged_by": "Claude (viral 5.8/10 = hook 6, reaction 5, clarity 7, emotion 6, share 5, confidence 0.6)",
+      "written_by": "claude",
+      "liked": true
+    },
+    {
+      "streamer": "CaseOh",
+      "moment": "2970871707",
+      "t": 7884.0,
+      "score": 1191,
+      "viral": 0.3763,
+      "source": "clips",
+      "video_id": "wbty6GVqp2w",
+      "title": "CaseOh took a Christmas tree and now the Forester wants a word",
+      "clip_title": "forester",
+      "clip_ids": [
+        "HeartlessAliveJellyfishKappaWealth-GFMO2DH05tQNtjsL"
+      ],
+      "day": "2026-12-28",
+      "at": "2026-12-28T21:00:01+00:00",
+      "slot": "2026-12-28T21:00:00+00:00",
+      "quota_day": "2026-12-28",
+      "layout": "split",
+      "hook": "HE TOOK THE WRONG TREE",
+      "viral_score": 3.8,
+      "factors": {
+        "hook": 4,
+        "reaction": 4,
+        "clarity": 4,
+        "emotion": 4,
+        "share": 3
+      },
+      "fallback": true,
+      "summary": "After taking a Christmas tree, CaseOh hypes the angry Forester's title screen as gaming's biggest moment, admits he has explaining to do, then unpauses to face him.",
+      "judged_by": "Claude (viral 3.8/10 = hook 4, reaction 4, clarity 4, emotion 4, share 3, confidence 0.4)",
+      "written_by": "claude",
+      "liked": false
     }
   ],
   "used_clips": [
@@ -5226,7 +5296,9 @@
     "IcyScrumptiousZebraUnSane-57rhYbBxXC6nB2Z6",
     "HedonisticFunnyPorcupineStoneLightning-xL3fr8fve6zQ1CxS",
     "AgreeableThirstyHamsterRickroll-2FLvV0xh2_7re9pb",
-    "BlushingCuriousCardPeteZaroll-AXu2Ptd-aXUW89rl"
+    "BlushingCuriousCardPeteZaroll-AXu2Ptd-aXUW89rl",
+    "ProudSmoggyHedgehogHotPokket-gBcxYu9KJ2x3L1X7",
+    "HeartlessAliveJellyfishKappaWealth-GFMO2DH05tQNtjsL"
   ],
   "rejected": [
     {
@@ -5668,6 +5740,24 @@
       "score": 5.0,
       "why": "Wholesome, clear coach bit, but moderate energy and slow middle.",
       "clip_title": "",
+      "day": "2026-12-28"
+    },
+    {
+      "streamer": "CaseOh",
+      "moment": "2970871707",
+      "t": 11400.0,
+      "score": 5.2,
+      "why": "Wild Granny-Santa standoff, but a mild, hard-to-hear reaction",
+      "clip_title": "run",
+      "day": "2026-12-28"
+    },
+    {
+      "streamer": "CaseOh",
+      "moment": "2970871707",
+      "t": 6907.0,
+      "score": 5.4,
+      "why": "Clear cute-to-rude turn, but CaseOh's reaction stays mild",
+      "clip_title": "I guess we just cool with it",
       "day": "2026-12-28"
     }
   ]
