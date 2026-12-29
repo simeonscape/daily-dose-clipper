@@ -33,7 +33,7 @@
   "2026-12-26": 0,
   "2026-12-27": 0,
   "2026-12-28": 12,
-  "2026-12-29": 6
+  "2026-12-29": 14
  },
  "cache": {
   "7e3d454baa45af0e073e": {
@@ -3011,6 +3011,253 @@
     "duo": false,
     "guest": ""
    }
+  },
+  "e66eebbede1255aa2367": {
+   "day": "2026-12-29",
+   "task": "edit",
+   "result": {
+    "start": 2,
+    "end": 16,
+    "peak": 9,
+    "what_happened": "TypicalGamer lands a Victory Royale, asks chat about bounties, then greets viewers by name.",
+    "confidence": 0.2,
+    "factors": {
+     "hook": 3,
+     "reaction": 2,
+     "clarity": 3,
+     "emotion": 2,
+     "share": 1
+    },
+    "why_score": "Calm shoutouts after a win; no clear payoff for strangers.",
+    "title": "TypicalGamer wins, then starts saying viewers' names",
+    "hook": "HOW MANY BOUNTIES WAS THAT?",
+    "about": "TypicalGamer gets a Victory Royale and shouts out viewers in chat.",
+    "first_comment": "Has a streamer ever said your name?",
+    "key_words": [
+     "Hotboy",
+     "legacy"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "split"
+   }
+  },
+  "81c0e75134451bbd3f16": {
+   "day": "2026-12-29",
+   "task": "edit",
+   "result": {
+    "start": 9,
+    "end": 29,
+    "peak": 25,
+    "what_happened": "TypicalGamer watches a Gran Turismo Power Pack promo, asks if he's hearing Christmas music, then says whoa as the intro plays.",
+    "confidence": 0.2,
+    "factors": {
+     "hook": 2,
+     "reaction": 2,
+     "clarity": 3,
+     "emotion": 2,
+     "share": 1
+    },
+    "why_score": "Sponsored-looking game promo with mild reaction and no payoff.",
+    "title": "TypicalGamer swears this racing game is playing Christmas music",
+    "hook": "IS THAT CHRISTMAS MUSIC?",
+    "about": "TypicalGamer checks out the Gran Turismo Power Pack and questions the music.",
+    "first_comment": "Christmas music in a racing game: yes or no?",
+    "key_words": [
+     "Christmas",
+     "music"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "split"
+   }
+  },
+  "ddd68280301f051e364a": {
+   "day": "2026-12-29",
+   "task": "edit",
+   "result": {
+    "start": 21.0,
+    "end": 41.0,
+    "peak": 36.0,
+    "what_happened": "On TypicalGamer's Christmas cooking stream, the cook explains that Charlie is lying beside the big bowl of cheese, hoping some falls.",
+    "confidence": 0.3,
+    "factors": {
+     "hook": 3,
+     "reaction": 3,
+     "clarity": 6,
+     "emotion": 3,
+     "share": 2
+    },
+    "why_score": "Calm, cute dog story; Charlie unseen, no real payoff",
+    "title": "TypicalGamer's kitchen has a very patient cheese thief",
+    "hook": "SOMEONE IS WAITING FOR THE CHEESE",
+    "about": "Charlie camps beside the cheese bowl during the Christmas cooking stream.",
+    "first_comment": "Does your pet wait under the counter for food to drop?",
+    "key_words": [
+     "cheese",
+     "fall"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "Samara"
+   }
+  },
+  "2e5d1e71af2195c55f47": {
+   "day": "2026-12-29",
+   "task": "edit",
+   "result": {
+    "start": 3.0,
+    "end": 27.5,
+    "peak": 6.5,
+    "what_happened": "In an office game, Kai Cenat creeps up behind Fanum's character at his desk while suggestive 'are you sure you want to see it' lines play out.",
+    "confidence": 0.3,
+    "factors": {
+     "hook": 5,
+     "reaction": 4,
+     "clarity": 3,
+     "emotion": 4,
+     "share": 3
+    },
+    "why_score": "Suggestive line opens well, but payoff is vague without context.",
+    "title": "Kai Cenat sneaks up on Fanum with something to show him",
+    "hook": "ARE YOU SURE ABOUT THIS?",
+    "about": "Kai creeps up on Fanum at his in-game desk and teases what he wants to show.",
+    "first_comment": "Would you turn around if Kai said this behind you? 👀",
+    "key_words": [
+     "big",
+     "girthy"
+    ],
+    "message": null,
+    "duo": true,
+    "guest": "Fanum",
+    "layout": "pip"
+   }
+  },
+  "bb31df8a3b22cfc6cfd0": {
+   "day": "2026-12-29",
+   "task": "edit",
+   "result": {
+    "start": 3,
+    "end": 23,
+    "peak": 14,
+    "what_happened": "Kai Cenat opens a gift he says a 'Sugar Mama' sent and pulls out red lingerie, stunned.",
+    "confidence": 0.75,
+    "factors": {
+     "hook": 5,
+     "reaction": 6,
+     "clarity": 7,
+     "emotion": 6,
+     "share": 5
+    },
+    "why_score": "Clear awkward gift reveal, but slow unwrapping and moderate reaction.",
+    "title": "Kai Cenat opens a gift from a \"Sugar Mama\" on stream 😳",
+    "hook": "LOOK WHAT SHE SENT HIM",
+    "about": "Kai unwraps a Christmas gift and pulls out red lingerie.",
+    "first_comment": "Would you open this live or save it for later? 😭",
+    "key_words": [
+     "Sugar",
+     "Mama",
+     "what?"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "cam"
+   }
+  },
+  "5c973e01ab2ead09dc02": {
+   "day": "2026-12-29",
+   "task": "edit",
+   "result": {
+    "start": 9,
+    "end": 29,
+    "peak": 23,
+    "what_happened": "In a jewelry store, Kai Cenat says it feels different after playing GTA 6 and denies he's thinking about robbing it.",
+    "confidence": 0.6,
+    "factors": {
+     "hook": 4,
+     "reaction": 4,
+     "clarity": 6,
+     "emotion": 5,
+     "share": 5
+    },
+    "why_score": "Relatable GTA 6 joke, but calm delivery and slow opening.",
+    "title": "Kai Cenat played GTA 6, then walked into a jewelry store",
+    "hook": "GTA 6 GOT IN HIS HEAD",
+    "about": "Kai Cenat says a jewelry store hits different after playing GTA 6.",
+    "first_comment": "Be honest, has GTA 6 made you look at stores differently? 👀",
+    "key_words": [
+     "GTA",
+     "crazy"
+    ],
+    "message": null,
+    "duo": true,
+    "guest": ""
+   }
+  },
+  "597ea8dbc91d132660f4": {
+   "day": "2026-12-29",
+   "task": "edit",
+   "result": {
+    "start": 54,
+    "end": 75,
+    "peak": 62,
+    "what_happened": "Jynxzi insists his opponent can't take, then a bishop captures his knight and he screams.",
+    "confidence": 0.6,
+    "factors": {
+     "hook": 5,
+     "reaction": 7,
+     "clarity": 5,
+     "emotion": 6,
+     "share": 4
+    },
+    "why_score": "Big scream at blunder, but needs some chess reading.",
+    "title": "Jynxzi was certain his knight was safe 💀",
+    "hook": "HE SWEARS IT CAN'T BE TAKEN",
+    "about": "Jynxzi says his opponent can't take, then loses the knight and screams.",
+    "first_comment": "Did you see that bishop before he did? 👀",
+    "key_words": [
+     "can't",
+     "take"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "split"
+   }
+  },
+  "14450170414b498cacb0": {
+   "day": "2026-12-29",
+   "task": "edit",
+   "result": {
+    "start": 47.8,
+    "end": 82,
+    "peak": 66,
+    "what_happened": "Jynxzi brags that his opponent is getting destroyed, then gets checkmated and can't believe a 700-rated player beat him.",
+    "confidence": 0.85,
+    "factors": {
+     "hook": 6,
+     "reaction": 6,
+     "clarity": 7,
+     "emotion": 6,
+     "share": 5
+    },
+    "why_score": "Clear boast-to-checkmate reversal, but the reaction is moderate.",
+    "title": "Jynxzi bragged one move too soon against a 700 💀",
+    "hook": "HE CALLED IT WAY TOO EARLY",
+    "about": "Jynxzi says his opponent is getting shrekt, then gets checkmated.",
+    "first_comment": "Did he throw that, or did the 700 actually cook him?",
+    "key_words": [
+     "shrekt",
+     "cheating"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "split"
+   }
   }
  },
  "templates": {
@@ -3137,5 +3384,5 @@
   "text": "- Pick a moment nameable in one concrete sentence: who did what, with what consequence. Skip generic clutches, jump scares, freezes or \"cooked\" moments.\n- Top priority: a self-contradiction, instant regret, denial after being called out, or ill-timed crash or fail.\n- Favor moments viewers will argue about: picking sides, hot takes, money dilemmas. These drive comments.\n- A recognizable name or big franchise involved (pro player, game creator, Marvel) is a plus only if something clearly happens. A costume or cameo alone is weak.\n- Jynxzi chess blunders, overconfidence and comebacks are strong candidates: show the boast or move, then the realization.\n- Judge all streamers on the moment; TypicalGamer and ohnepixel need no extra bar. Calm reactions can win when the subject is specific and recognizable.\n- Cut 18-29 s. Go over 30 s only if setup is essential; never over 45 s.\n- Open within 1 s on the claim, countdown or problem that sets up the payoff. No greetings or warm-up.\n- Prefer full-cam or split with a large face; pip needs a stronger moment; avoid gameplay-only.\n- End 1-3 s after the payoff. A stranger must understand it without context.",
   "learned": "Specific, instantly explainable events, like TypicalGamer denying the side he just picked (18,588 views), far outperform generic loud reactions."
  },
- "auth_ok": "2026-12-29T20:09:31+00:00"
+ "auth_ok": "2026-12-29T22:05:03+00:00"
 }

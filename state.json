@@ -406,7 +406,8 @@
       4833.0
     ],
     "2966107028": [
-      9183.0
+      9183.0,
+      19290.92
     ],
     "2967164326": [
       11349.0,
@@ -447,6 +448,9 @@
     ],
     "2971825540": [
       2987.0
+    ],
+    "2970590878": [
+      7904.0
     ]
   },
   "posted": [
@@ -5250,6 +5254,72 @@
       "judged_by": "Claude (viral 6.0/10 = hook 6, reaction 5, clarity 7, emotion 6, share 6, confidence 0.8)",
       "written_by": "claude",
       "liked": false
+    },
+    {
+      "streamer": "Kai Cenat",
+      "moment": "2966107028",
+      "t": 19290.92,
+      "score": 4228,
+      "viral": 0.3315,
+      "source": "clips",
+      "video_id": "JQrF2ZT4920",
+      "title": "Kai Cenat sneaks up on Fanum with something to show him",
+      "clip_title": "KAI CAUGHT FANUM LACKIN",
+      "clip_ids": [
+        "ManlyFrozenTroutPermaSmug-R8R_V_26ixlUaMpr"
+      ],
+      "day": "2026-12-29",
+      "at": "2026-12-29T22:00:01+00:00",
+      "slot": "2026-12-29T22:00:00+00:00",
+      "quota_day": "2026-12-29",
+      "layout": "pip",
+      "hook": "ARE YOU SURE ABOUT THIS?",
+      "viral_score": 3.8,
+      "factors": {
+        "hook": 5,
+        "reaction": 4,
+        "clarity": 3,
+        "emotion": 4,
+        "share": 3
+      },
+      "fallback": true,
+      "summary": "In an office game, Kai Cenat creeps up behind Fanum's character at his desk while suggestive 'are you sure you want to see it' lines play out.",
+      "judged_by": "Claude (viral 3.8/10 = hook 5, reaction 4, clarity 3, emotion 4, share 3, confidence 0.3)",
+      "written_by": "claude",
+      "liked": false
+    },
+    {
+      "streamer": "Jynxzi",
+      "moment": "2970590878",
+      "t": 7904.0,
+      "score": 7014,
+      "viral": 0.6015,
+      "source": "clips",
+      "video_id": "0LckZOn3yaQ",
+      "title": "Jynxzi bragged one move too soon against a 700 \ud83d\udc80",
+      "clip_title": "oops",
+      "clip_ids": [
+        "AggressiveAffluentMarrowTebowing-YiX1uTm5_87FvyWe"
+      ],
+      "day": "2026-12-29",
+      "at": "2026-12-29T23:00:02+00:00",
+      "slot": "2026-12-29T23:00:00+00:00",
+      "quota_day": "2026-12-29",
+      "layout": "split",
+      "hook": "HE CALLED IT WAY TOO EARLY",
+      "viral_score": 6.0,
+      "factors": {
+        "hook": 6,
+        "reaction": 6,
+        "clarity": 7,
+        "emotion": 6,
+        "share": 5
+      },
+      "fallback": false,
+      "summary": "Jynxzi brags that his opponent is getting destroyed, then gets checkmated and can't believe a 700-rated player beat him.",
+      "judged_by": "Claude (viral 6.0/10 = hook 6, reaction 6, clarity 7, emotion 6, share 5, confidence 0.85)",
+      "written_by": "claude",
+      "liked": false
     }
   ],
   "used_clips": [
@@ -5479,7 +5549,9 @@
     "CallousTawdryChickenNerfRedBlaster-999CtKBaQfIHPDn6",
     "PricklyViscousFiddleheadsNerfRedBlaster-tvDudSvdTcSpwQ9m",
     "AntediluvianWimpySpindleHotPokket-gAg1yeRZu7ExOjIm",
-    "CrispySolidAntTheRinger-7iC_ZeW1c1r0gLX_"
+    "CrispySolidAntTheRinger-7iC_ZeW1c1r0gLX_",
+    "ManlyFrozenTroutPermaSmug-R8R_V_26ixlUaMpr",
+    "AggressiveAffluentMarrowTebowing-YiX1uTm5_87FvyWe"
   ],
   "rejected": [
     {
@@ -6029,6 +6101,60 @@
       "score": 5.2,
       "why": "Quotable ogre line, but static kitchen shot with no face",
       "clip_title": "Case said a BEEP",
+      "day": "2026-12-29"
+    },
+    {
+      "streamer": "TypicalGamer",
+      "moment": "2966401455",
+      "t": 23757.0,
+      "score": 2.0,
+      "why": "Sponsored-looking game promo with mild reaction and no payoff.",
+      "clip_title": "coool",
+      "day": "2026-12-29"
+    },
+    {
+      "streamer": "TypicalGamer",
+      "moment": "2968030472",
+      "t": 4850.0,
+      "score": 3.4,
+      "why": "Calm, cute dog story; Charlie unseen, no real payoff",
+      "clip_title": "\ud83d\udd34 IRL CHRISTMAS COOKING STREAM! \ud83d\udd34",
+      "day": "2026-12-29"
+    },
+    {
+      "streamer": "TypicalGamer",
+      "moment": "2971690491",
+      "t": 3307.11,
+      "score": 2.2,
+      "why": "Calm shoutouts after a win; no clear payoff for strangers.",
+      "clip_title": "said my name",
+      "day": "2026-12-29"
+    },
+    {
+      "streamer": "Kai Cenat",
+      "moment": "2967878539",
+      "t": 9297.24,
+      "score": 5.8,
+      "why": "Clear awkward gift reveal, but slow unwrapping and moderate reaction.",
+      "clip_title": "panties",
+      "day": "2026-12-29"
+    },
+    {
+      "streamer": "Kai Cenat",
+      "moment": "2967878539",
+      "t": 2434.93,
+      "score": 4.8,
+      "why": "Relatable GTA 6 joke, but calm delivery and slow opening.",
+      "clip_title": "kai play gta to much lol",
+      "day": "2026-12-29"
+    },
+    {
+      "streamer": "Jynxzi",
+      "moment": "2971388893",
+      "t": 13460.66,
+      "score": 5.4,
+      "why": "Big scream at blunder, but needs some chess reading.",
+      "clip_title": "Jynxzi high elo play",
       "day": "2026-12-29"
     }
   ]
