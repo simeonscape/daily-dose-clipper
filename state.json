@@ -441,6 +441,12 @@
     ],
     "2971388893": [
       12465.0
+    ],
+    "2936064102": [
+      3843.6
+    ],
+    "2971825540": [
+      2987.0
     ]
   },
   "posted": [
@@ -5178,6 +5184,72 @@
       "judged_by": "Claude (viral 3.8/10 = hook 3, reaction 4, clarity 5, emotion 4, share 3, confidence 0.35)",
       "written_by": "claude",
       "liked": false
+    },
+    {
+      "streamer": "ohnepixel",
+      "moment": "2936064102",
+      "t": 3843.6,
+      "score": 206,
+      "viral": 0.2932,
+      "source": "clips",
+      "video_id": "rFMHmE82vS8",
+      "title": "ohnepixel's GTA 6 road rage ends with \"She started it",
+      "clip_title": "Im gonna f you up",
+      "clip_ids": [
+        "AntediluvianWimpySpindleHotPokket-gAg1yeRZu7ExOjIm"
+      ],
+      "day": "2026-12-29",
+      "at": "2026-12-29T20:00:02+00:00",
+      "slot": "2026-12-29T20:00:00+00:00",
+      "quota_day": "2026-12-29",
+      "layout": "split",
+      "hook": "ONE FENDER BENDER LATER",
+      "viral_score": 5.6,
+      "factors": {
+        "hook": 7,
+        "reaction": 4,
+        "clarity": 6,
+        "emotion": 6,
+        "share": 5
+      },
+      "fallback": true,
+      "summary": "In GTA 6, ohnepixel's crash turns into a roadside fight, he insists \"She started it\", wishes the officer a nice day and drives off into more trouble.",
+      "judged_by": "Claude (viral 5.6/10 = hook 7, reaction 4, clarity 6, emotion 6, share 5, confidence 0.55)",
+      "written_by": "claude",
+      "liked": true
+    },
+    {
+      "streamer": "CaseOh",
+      "moment": "2971825540",
+      "t": 2987.0,
+      "score": 2347,
+      "viral": 0.3607,
+      "source": "clips",
+      "video_id": "P-RBSDuhmYg",
+      "title": "CaseOh starts beef with his own fridge",
+      "clip_title": "case fridge insedint",
+      "clip_ids": [
+        "CrispySolidAntTheRinger-7iC_ZeW1c1r0gLX_"
+      ],
+      "day": "2026-12-29",
+      "at": "2026-12-29T21:00:02+00:00",
+      "slot": "2026-12-29T21:00:00+00:00",
+      "quota_day": "2026-12-29",
+      "layout": "game",
+      "hook": "HIS FRIDGE WOULD NOT STOP",
+      "viral_score": 6.0,
+      "factors": {
+        "hook": 6,
+        "reaction": 5,
+        "clarity": 7,
+        "emotion": 6,
+        "share": 6
+      },
+      "fallback": false,
+      "summary": "CaseOh argues with his beeping fridge, telling it he pays the electricity bill and to stop complaining during his fridge tour.",
+      "judged_by": "Claude (viral 6.0/10 = hook 6, reaction 5, clarity 7, emotion 6, share 6, confidence 0.8)",
+      "written_by": "claude",
+      "liked": false
     }
   ],
   "used_clips": [
@@ -5405,7 +5477,9 @@
     "HeartlessAliveJellyfishKappaWealth-GFMO2DH05tQNtjsL",
     "VivaciousAgileTrollMVGame-1xpTMtA8D8lXgnc0",
     "CallousTawdryChickenNerfRedBlaster-999CtKBaQfIHPDn6",
-    "PricklyViscousFiddleheadsNerfRedBlaster-tvDudSvdTcSpwQ9m"
+    "PricklyViscousFiddleheadsNerfRedBlaster-tvDudSvdTcSpwQ9m",
+    "AntediluvianWimpySpindleHotPokket-gAg1yeRZu7ExOjIm",
+    "CrispySolidAntTheRinger-7iC_ZeW1c1r0gLX_"
   ],
   "rejected": [
     {
@@ -5920,6 +5994,42 @@
       "why": "Messy pickup game, little dialogue, no clear single payoff.",
       "clip_title": "THIS YOUR COMP LMFAO",
       "day": "2026-12-28"
+    },
+    {
+      "streamer": "ohnepixel",
+      "moment": "2947078955",
+      "t": 20995.09,
+      "score": 5.2,
+      "why": "Clear, arguable GTA 6 dilemma, but calm reaction and pauses.",
+      "clip_title": "ccc",
+      "day": "2026-12-29"
+    },
+    {
+      "streamer": "ohnepixel",
+      "moment": "2921146793",
+      "t": 6309.39,
+      "score": 5.4,
+      "why": "Debatable answer and funny defence, but modest reaction.",
+      "clip_title": "power",
+      "day": "2026-12-29"
+    },
+    {
+      "streamer": "CaseOh",
+      "moment": "2971825540",
+      "t": 2760.0,
+      "score": 3.6,
+      "why": "Calm freezer tour; vegan steak reveal is mild but debatable.",
+      "clip_title": "tweaking",
+      "day": "2026-12-29"
+    },
+    {
+      "streamer": "CaseOh",
+      "moment": "2971825540",
+      "t": 3781.5,
+      "score": 5.2,
+      "why": "Quotable ogre line, but static kitchen shot with no face",
+      "clip_title": "Case said a BEEP",
+      "day": "2026-12-29"
     }
   ]
 }

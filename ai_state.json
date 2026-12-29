@@ -32,7 +32,8 @@
   "2026-12-25": 0,
   "2026-12-26": 0,
   "2026-12-27": 0,
-  "2026-12-28": 12
+  "2026-12-28": 12,
+  "2026-12-29": 6
  },
  "cache": {
   "7e3d454baa45af0e073e": {
@@ -2822,6 +2823,194 @@
     "duo": true,
     "guest": ""
    }
+  },
+  "9a28fd4234c56170c592": {
+   "day": "2026-12-29",
+   "task": "edit",
+   "result": {
+    "start": 38.4,
+    "end": 67,
+    "peak": 58,
+    "what_happened": "In GTA 6, ohnepixel's crash turns into a roadside fight, he insists \"She started it\", wishes the officer a nice day and drives off into more trouble.",
+    "confidence": 0.55,
+    "factors": {
+     "hook": 7,
+     "reaction": 4,
+     "clarity": 6,
+     "emotion": 6,
+     "share": 5
+    },
+    "why_score": "Clear road rage and police payoff, but facecam stays calm",
+    "title": "ohnepixel's GTA 6 road rage ends with \"She started it\"",
+    "hook": "ONE FENDER BENDER LATER",
+    "about": "A GTA 6 crash turns into a roadside fight and a quick excuse to the officer.",
+    "first_comment": "Be honest, who actually started it? 👀",
+    "key_words": [
+     "started",
+     "officer"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "split"
+   }
+  },
+  "85707098f674e97d532a": {
+   "day": "2026-12-29",
+   "task": "edit",
+   "result": {
+    "start": 40,
+    "end": 73,
+    "peak": 67.5,
+    "what_happened": "With his whole chat spamming shoot in GTA 6, ohnepixel says that in real life he would accept the deal because otherwise they couldn't make it out.",
+    "confidence": 0.72,
+    "factors": {
+     "hook": 6,
+     "reaction": 4,
+     "clarity": 6,
+     "emotion": 4,
+     "share": 6
+    },
+    "why_score": "Clear, arguable GTA 6 dilemma, but calm reaction and pauses.",
+    "title": "Chat tells ohnepixel to shoot, but he'd take the GTA 6 deal",
+    "hook": "CHAT SAYS SHOOT. WOULD YOU?",
+    "about": "ohnepixel weighs shooting Méndez or taking his deal while chat demands blood.",
+    "first_comment": "Are you shooting him or taking the deal?",
+    "key_words": [
+     "shoot",
+     "nuts",
+     "accept"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "split"
+   }
+  },
+  "c9343341975690d57a76": {
+   "day": "2026-12-29",
+   "task": "edit",
+   "result": {
+    "start": 21.4,
+    "end": 41.8,
+    "peak": 33.5,
+    "what_happened": "ohnepixel answers 'power shovel' to a digging-tool prompt, scores a Deep Cut, and dares chat to call him a cheater.",
+    "confidence": 0.6,
+    "factors": {
+     "hook": 5,
+     "reaction": 6,
+     "clarity": 6,
+     "emotion": 5,
+     "share": 5
+    },
+    "why_score": "Debatable answer and funny defence, but modest reaction.",
+    "title": "ohnepixel says 'power shovel' counts. Is he cheating?",
+    "hook": "IS THIS ANSWER CHEATING?",
+    "about": "ohnepixel defends his 'power shovel' answer with power fans and power flashlights.",
+    "first_comment": "Does 'power shovel' count, or is that cheating? 🤔",
+    "key_words": [
+     "cheater",
+     "power"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "split"
+   }
+  },
+  "d9a4562c51e4ff9fdf77": {
+   "day": "2026-12-29",
+   "task": "edit",
+   "result": {
+    "start": 60.0,
+    "end": 79.5,
+    "peak": 68,
+    "what_happened": "CaseOh scoffs at a warning that raw pasta will hurt his tummy, saying he's an ogre who could eat a live deer.",
+    "confidence": 0.8,
+    "factors": {
+     "hook": 5,
+     "reaction": 4,
+     "clarity": 7,
+     "emotion": 5,
+     "share": 5
+    },
+    "why_score": "Quotable ogre line, but static kitchen shot with no face",
+    "title": "CaseOh got warned about raw pasta and took it personally",
+    "hook": "THEY WORRIED ABOUT HIS TUM-TUM",
+    "about": "CaseOh insists raw pasta can't hurt him because he's an ogre.",
+    "first_comment": "Be honest, have you ever eaten raw pasta?",
+    "key_words": [
+     "ogre",
+     "deer"
+    ],
+    "message": {
+     "text": "don't eat raw pasta, it'll make you sick and hurt your tummy",
+     "t": 50
+    },
+    "duo": false,
+    "guest": ""
+   }
+  },
+  "48452554ebaec42fd0ec": {
+   "day": "2026-12-29",
+   "task": "edit",
+   "result": {
+    "start": 56,
+    "end": 77,
+    "peak": 65,
+    "what_happened": "CaseOh, going through his freezer, shows off bags of Beyond Steak plant-based tips that he says chat was tweaking about, and chat reacts with disgust and jokes.",
+    "confidence": 0.35,
+    "factors": {
+     "hook": 4,
+     "reaction": 3,
+     "clarity": 5,
+     "emotion": 3,
+     "share": 3
+    },
+    "why_score": "Calm freezer tour; vegan steak reveal is mild but debatable.",
+    "title": "CaseOh's freezer has something chat was NOT ready for",
+    "hook": "CHAT WAS TWEAKING OVER THESE",
+    "about": "CaseOh reveals the plant-based steak in his freezer.",
+    "first_comment": "Would you actually eat plant-based steak, yes or no?",
+    "key_words": [
+     "started",
+     "tweaking"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": ""
+   }
+  },
+  "c9d5d1c8d4cc239e0012": {
+   "day": "2026-12-29",
+   "task": "edit",
+   "result": {
+    "start": 50.0,
+    "end": 71.0,
+    "peak": 64.0,
+    "what_happened": "CaseOh argues with his beeping fridge, telling it he pays the electricity bill and to stop complaining during his fridge tour.",
+    "confidence": 0.8,
+    "factors": {
+     "hook": 6,
+     "reaction": 5,
+     "clarity": 7,
+     "emotion": 6,
+     "share": 6
+    },
+    "why_score": "Relatable fridge rant, but his back faces the camera.",
+    "title": "CaseOh starts beef with his own fridge",
+    "hook": "HIS FRIDGE WOULD NOT STOP",
+    "about": "CaseOh tells his beeping fridge who pays the electricity bill.",
+    "first_comment": "Who's winning this argument, CaseOh or the fridge? 😂",
+    "key_words": [
+     "beeping",
+     "electricity",
+     "crying"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": ""
+   }
   }
  },
  "templates": {
@@ -2948,5 +3137,5 @@
   "text": "- Pick a moment nameable in one concrete sentence: who did what, with what consequence. Skip generic clutches, jump scares, freezes or \"cooked\" moments.\n- Top priority: a self-contradiction, instant regret, denial after being called out, or ill-timed crash or fail.\n- Favor moments viewers will argue about: picking sides, hot takes, money dilemmas. These drive comments.\n- A recognizable name or big franchise involved (pro player, game creator, Marvel) is a plus only if something clearly happens. A costume or cameo alone is weak.\n- Jynxzi chess blunders, overconfidence and comebacks are strong candidates: show the boast or move, then the realization.\n- Judge all streamers on the moment; TypicalGamer and ohnepixel need no extra bar. Calm reactions can win when the subject is specific and recognizable.\n- Cut 18-29 s. Go over 30 s only if setup is essential; never over 45 s.\n- Open within 1 s on the claim, countdown or problem that sets up the payoff. No greetings or warm-up.\n- Prefer full-cam or split with a large face; pip needs a stronger moment; avoid gameplay-only.\n- End 1-3 s after the payoff. A stranger must understand it without context.",
   "learned": "Specific, instantly explainable events, like TypicalGamer denying the side he just picked (18,588 views), far outperform generic loud reactions."
  },
- "auth_ok": "2026-12-28T22:39:16+00:00"
+ "auth_ok": "2026-12-29T20:09:31+00:00"
 }
