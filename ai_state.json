@@ -33,7 +33,8 @@
   "2026-12-26": 0,
   "2026-12-27": 0,
   "2026-12-28": 12,
-  "2026-12-29": 17
+  "2026-12-29": 17,
+  "2026-12-30": 1
  },
  "cache": {
   "7e3d454baa45af0e073e": {
@@ -3383,6 +3384,37 @@
     "guest": "",
     "layout": "split"
    }
+  },
+  "ba15e90d507dae8bd8d4": {
+   "day": "2026-12-30",
+   "task": "edit",
+   "result": {
+    "start": 61.5,
+    "end": 86.5,
+    "peak": 83,
+    "what_happened": "Jynxzi says he pulled a Magnus Carlsen by giving his opponent a time advantage, then declares himself up material and predicts a cinema endgame.",
+    "confidence": 0.5,
+    "factors": {
+     "hook": 5,
+     "reaction": 4,
+     "clarity": 5,
+     "emotion": 4,
+     "share": 3
+    },
+    "why_score": "Fun chess boast, but no blunder or payoff follows.",
+    "title": "Jynxzi says he just pulled a Magnus Carlsen ♟️",
+    "hook": "HE THINKS HE'S MAGNUS NOW",
+    "about": "Jynxzi hypes himself up and calls a cinema endgame mid-game.",
+    "first_comment": "Is Jynxzi actually winning this, or is it pure confidence? 👀",
+    "key_words": [
+     "Carlson",
+     "cinema"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "split"
+   }
   }
  },
  "templates": {
@@ -3509,5 +3541,5 @@
   "text": "- Pick a moment nameable in one concrete sentence: who did what, with what consequence. Skip generic clutches, jump scares, freezes or \"cooked\" moments.\n- Top priority: a self-contradiction, instant regret, denial after being called out, or ill-timed crash or fail.\n- Favor moments viewers will argue about: picking sides, hot takes, money dilemmas. These drive comments.\n- A recognizable name or big franchise involved (pro player, game creator, Marvel) is a plus only if something clearly happens. A costume or cameo alone is weak.\n- Jynxzi chess blunders, overconfidence and comebacks are strong candidates: show the boast or move, then the realization.\n- Judge all streamers on the moment; TypicalGamer and ohnepixel need no extra bar. Calm reactions can win when the subject is specific and recognizable.\n- Cut 18-29 s. Go over 30 s only if setup is essential; never over 45 s.\n- Open within 1 s on the claim, countdown or problem that sets up the payoff. No greetings or warm-up.\n- Prefer full-cam or split with a large face; pip needs a stronger moment; avoid gameplay-only.\n- End 1-3 s after the payoff. A stranger must understand it without context.",
   "learned": "Specific, instantly explainable events, like TypicalGamer denying the side he just picked (18,588 views), far outperform generic loud reactions."
  },
- "auth_ok": "2026-12-29T23:48:11+00:00"
+ "auth_ok": "2026-12-30T00:29:00+00:00"
 }
