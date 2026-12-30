@@ -141,7 +141,8 @@
     "2943252066": [
       7812.0,
       14207.01,
-      19850.3
+      19850.3,
+      4052.0
     ],
     "2942559633": [
       1853.0
@@ -452,6 +453,9 @@
     ],
     "2970590878": [
       7904.0
+    ],
+    "2972785726": [
+      11872.0
     ]
   },
   "posted": [
@@ -5354,6 +5358,72 @@
       "judged_by": "Claude (viral 4.4/10 = hook 5, reaction 4, clarity 5, emotion 5, share 3, confidence 0.5)",
       "written_by": "claude",
       "liked": false
+    },
+    {
+      "streamer": "ohnepixel",
+      "moment": "2943252066",
+      "t": 4052.0,
+      "score": 220,
+      "viral": 0.2213,
+      "source": "clips",
+      "video_id": "rdKQi9K91KU",
+      "title": "ohnepixel fights a trivia game over his Nintendo DS",
+      "clip_title": "silent k",
+      "clip_ids": [
+        "BloodyGiftedPenguinTheThing-zzAHaVI02P3zcdAa"
+      ],
+      "day": "2026-12-30",
+      "at": "2026-12-30T20:00:02+00:00",
+      "slot": "2026-12-30T20:00:00+00:00",
+      "quota_day": "2026-12-30",
+      "layout": "split",
+      "hook": "IS A NINTENDO DS A CLOCK?",
+      "viral_score": 5.4,
+      "factors": {
+        "hook": 5,
+        "reaction": 5,
+        "clarity": 7,
+        "emotion": 5,
+        "share": 5
+      },
+      "fallback": true,
+      "summary": "ohnepixel answers \"Nintendo DS\" when a trivia game asks for a device that tells time, then rages when it isn't accepted.",
+      "judged_by": "Claude (viral 5.4/10 = hook 5, reaction 5, clarity 7, emotion 5, share 5, confidence 0.7)",
+      "written_by": "claude",
+      "liked": true
+    },
+    {
+      "streamer": "CaseOh",
+      "moment": "2972785726",
+      "t": 11872.0,
+      "score": 1503,
+      "viral": 0.4267,
+      "source": "clips",
+      "video_id": "V0D3yTimvqA",
+      "title": "CaseOh blames her for the elevator door. Chat saw the replay",
+      "clip_title": "woman elevator",
+      "clip_ids": [
+        "YawningProductiveWallabyCopyThis-jmhGID1E0B2JQvOu"
+      ],
+      "day": "2026-12-30",
+      "at": "2026-12-30T21:00:02+00:00",
+      "slot": "2026-12-30T21:00:00+00:00",
+      "quota_day": "2026-12-30",
+      "layout": "split",
+      "hook": "WHOSE FAULT WAS THIS?",
+      "viral_score": 6.8,
+      "factors": {
+        "hook": 6,
+        "reaction": 7,
+        "clarity": 7,
+        "emotion": 7,
+        "share": 7
+      },
+      "fallback": false,
+      "summary": "CaseOh replays shutting the elevator on a woman, blames her, then threatens chat with a lawyer for saying he pushed her.",
+      "judged_by": "Claude (viral 6.8/10 = hook 6, reaction 7, clarity 7, emotion 7, share 7, confidence 0.82)",
+      "written_by": "claude",
+      "liked": false
     }
   ],
   "used_clips": [
@@ -5586,7 +5656,9 @@
     "CrispySolidAntTheRinger-7iC_ZeW1c1r0gLX_",
     "ManlyFrozenTroutPermaSmug-R8R_V_26ixlUaMpr",
     "AggressiveAffluentMarrowTebowing-YiX1uTm5_87FvyWe",
-    "FunJoyousLobsterNinjaGrumpy-cc52BzbOoOzjYMYc"
+    "FunJoyousLobsterNinjaGrumpy-cc52BzbOoOzjYMYc",
+    "BloodyGiftedPenguinTheThing-zzAHaVI02P3zcdAa",
+    "YawningProductiveWallabyCopyThis-jmhGID1E0B2JQvOu"
   ],
   "rejected": [
     {
