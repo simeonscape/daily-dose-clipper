@@ -33,7 +33,7 @@
   "2026-12-26": 0,
   "2026-12-27": 0,
   "2026-12-28": 12,
-  "2026-12-29": 16
+  "2026-12-29": 17
  },
  "cache": {
   "7e3d454baa45af0e073e": {
@@ -3314,6 +3314,69 @@
     "key_words": [
      "miss",
      "clicked"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "split"
+   }
+  },
+  "64caa41a396c4413d967": {
+   "day": "2026-12-29",
+   "task": "edit",
+   "result": {
+    "start": 3,
+    "end": 17,
+    "peak": 11,
+    "what_happened": "TypicalGamer, with pregnant Samara beside him, says it was her idea for him to enter dressed as Santa for the baby reveal, and calls it crazy.",
+    "confidence": 0.5,
+    "factors": {
+     "hook": 5,
+     "reaction": 4,
+     "clarity": 5,
+     "emotion": 5,
+     "share": 3
+    },
+    "why_score": "Sweet baby news, but mostly explaining with little payoff.",
+    "title": "TypicalGamer explains the Santa surprise behind his baby news",
+    "hook": "SANTA BROUGHT BABY NEWS",
+    "about": "TypicalGamer says the Santa costume for the baby reveal was Samara's idea.",
+    "first_comment": "Baby name guesses? Drop yours 👇",
+    "key_words": [
+     "Santa",
+     "crazy"
+    ],
+    "message": null,
+    "duo": true,
+    "guest": "Samara",
+    "layout": "cam"
+   }
+  },
+  "ecb0e80f7453f5c9f636": {
+   "day": "2026-12-29",
+   "task": "edit",
+   "result": {
+    "start": 10,
+    "end": 30.5,
+    "peak": 27.5,
+    "what_happened": "TypicalGamer brags that he just smoked an enemy, gets no reaction, asks if anyone can hear him, then repeats the brag.",
+    "confidence": 0.5,
+    "factors": {
+     "hook": 4,
+     "reaction": 4,
+     "clarity": 5,
+     "emotion": 4,
+     "share": 3
+    },
+    "why_score": "Relatable unheard brag, but mild reaction and gaming slang.",
+    "title": "TypicalGamer brags, but did anyone even hear him?",
+    "hook": "NOBODY HEARD HIS BIG PLAY",
+    "about": "TypicalGamer keeps repeating his brag until his teammates finally hear it.",
+    "first_comment": "How many times would you repeat your brag before giving up?",
+    "key_words": [
+     "smoked",
+     "glizzy",
+     "hear"
     ],
     "message": null,
     "duo": false,

@@ -411,7 +411,8 @@
     ],
     "2967164326": [
       11349.0,
-      11127.0
+      11127.0,
+      11760.04
     ],
     "2965210245": [
       10897.85
@@ -5320,6 +5321,39 @@
       "judged_by": "Claude (viral 6.0/10 = hook 6, reaction 6, clarity 7, emotion 6, share 5, confidence 0.85)",
       "written_by": "claude",
       "liked": false
+    },
+    {
+      "streamer": "TypicalGamer",
+      "moment": "2967164326",
+      "t": 11760.04,
+      "score": 206,
+      "viral": 0.2265,
+      "source": "clips",
+      "video_id": "QdvPokdgiUw",
+      "title": "TypicalGamer explains the Santa surprise behind his baby news",
+      "clip_title": "Samera is Santa",
+      "clip_ids": [
+        "FunJoyousLobsterNinjaGrumpy-cc52BzbOoOzjYMYc"
+      ],
+      "day": "2026-12-30",
+      "at": "2026-12-30T00:00:02+00:00",
+      "slot": "2026-12-30T00:00:00+00:00",
+      "quota_day": "2026-12-29",
+      "layout": "cam",
+      "hook": "SANTA BROUGHT BABY NEWS",
+      "viral_score": 4.4,
+      "factors": {
+        "hook": 5,
+        "reaction": 4,
+        "clarity": 5,
+        "emotion": 5,
+        "share": 3
+      },
+      "fallback": true,
+      "summary": "TypicalGamer, with pregnant Samara beside him, says it was her idea for him to enter dressed as Santa for the baby reveal, and calls it crazy.",
+      "judged_by": "Claude (viral 4.4/10 = hook 5, reaction 4, clarity 5, emotion 5, share 3, confidence 0.5)",
+      "written_by": "claude",
+      "liked": false
     }
   ],
   "used_clips": [
@@ -5551,7 +5585,8 @@
     "AntediluvianWimpySpindleHotPokket-gAg1yeRZu7ExOjIm",
     "CrispySolidAntTheRinger-7iC_ZeW1c1r0gLX_",
     "ManlyFrozenTroutPermaSmug-R8R_V_26ixlUaMpr",
-    "AggressiveAffluentMarrowTebowing-YiX1uTm5_87FvyWe"
+    "AggressiveAffluentMarrowTebowing-YiX1uTm5_87FvyWe",
+    "FunJoyousLobsterNinjaGrumpy-cc52BzbOoOzjYMYc"
   ],
   "rejected": [
     {
@@ -6164,6 +6199,15 @@
       "score": 5.8,
       "why": "Quotable bishop rant, chat laughing, but little visual payoff",
       "clip_title": "",
+      "day": "2026-12-29"
+    },
+    {
+      "streamer": "TypicalGamer",
+      "moment": "2966401455",
+      "t": 290.0,
+      "score": 4.0,
+      "why": "Relatable unheard brag, but mild reaction and gaming slang.",
+      "clip_title": "(!DROPS ON) \ud83d\udd34 WATCH FOR 45 MINUTES \ud83d\udd34 INFINITE x25+ WIN STREAK! \ud83d\udd34",
       "day": "2026-12-29"
     }
   ]
