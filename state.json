@@ -456,6 +456,12 @@
     ],
     "2972785726": [
       11872.0
+    ],
+    "2820831944": [
+      12906.34
+    ],
+    "2972459424": [
+      2663.88
     ]
   },
   "posted": [
@@ -5424,6 +5430,73 @@
       "judged_by": "Claude (viral 6.8/10 = hook 6, reaction 7, clarity 7, emotion 7, share 7, confidence 0.82)",
       "written_by": "claude",
       "liked": false
+    },
+    {
+      "streamer": "Kai Cenat",
+      "moment": "2820831944",
+      "t": 12906.34,
+      "score": 1269,
+      "viral": 0.4121,
+      "source": "clips",
+      "video_id": "m9JYTxM-aIE",
+      "title": "Kai Cenat offers to pay him to snitch and it works instantly",
+      "clip_title": "bro as soon as the teacher calls him out",
+      "clip_ids": [
+        "ExpensiveThoughtfulSalamanderJebaited-cWA3Pm0Zq9cil6vQ"
+      ],
+      "day": "2026-12-30",
+      "at": "2026-12-30T22:00:02+00:00",
+      "slot": "2026-12-30T22:00:00+00:00",
+      "quota_day": "2026-12-30",
+      "layout": "game",
+      "hook": "WOULD YOU SNITCH FOR MONEY?",
+      "viral_score": 5.8,
+      "factors": {
+        "hook": 5,
+        "reaction": 5,
+        "clarity": 7,
+        "emotion": 6,
+        "share": 6
+      },
+      "fallback": true,
+      "summary": "Max claims he doesn't know what weed is, then, offered pay to snitch, immediately reports that Sookie has weed.",
+      "judged_by": "Claude (viral 5.8/10 = hook 5, reaction 5, clarity 7, emotion 6, share 6, confidence 0.7)",
+      "written_by": "claude",
+      "liked": false
+    },
+    {
+      "streamer": "Jynxzi",
+      "moment": "2972459424",
+      "t": 2663.88,
+      "score": 3942,
+      "viral": 0.4868,
+      "source": "clips",
+      "video_id": "T13aFTb-59o",
+      "title": "Jynxzi typed the dumbest answer and the game accepted it \ud83d\udc80",
+      "clip_title": "Penis acid",
+      "clip_ids": [
+        "BovineBeautifulPenguinBuddhaBar-v2-Giof6PYkP_iCM",
+        "FunnyWimpyTireEleGiggle-sFTJ7YTJSCEp0E3b"
+      ],
+      "day": "2026-12-30",
+      "at": "2026-12-30T23:00:02+00:00",
+      "slot": "2026-12-30T23:00:00+00:00",
+      "quota_day": "2026-12-30",
+      "layout": "split",
+      "hook": "NO WAY HE TYPED THAT",
+      "viral_score": 8.0,
+      "factors": {
+        "hook": 7,
+        "reaction": 9,
+        "clarity": 8,
+        "emotion": 8,
+        "share": 8
+      },
+      "fallback": false,
+      "summary": "Asked to name an acid, Jynxzi types \"penis\" as a joke, the game turns it into a real acid, and he screams as it scores a Deep Cut.",
+      "judged_by": "Claude (viral 8.0/10 = hook 7, reaction 9, clarity 8, emotion 8, share 8, confidence 0.88)",
+      "written_by": "claude",
+      "liked": false
     }
   ],
   "used_clips": [
@@ -5658,7 +5731,10 @@
     "AggressiveAffluentMarrowTebowing-YiX1uTm5_87FvyWe",
     "FunJoyousLobsterNinjaGrumpy-cc52BzbOoOzjYMYc",
     "BloodyGiftedPenguinTheThing-zzAHaVI02P3zcdAa",
-    "YawningProductiveWallabyCopyThis-jmhGID1E0B2JQvOu"
+    "YawningProductiveWallabyCopyThis-jmhGID1E0B2JQvOu",
+    "ExpensiveThoughtfulSalamanderJebaited-cWA3Pm0Zq9cil6vQ",
+    "BovineBeautifulPenguinBuddhaBar-v2-Giof6PYkP_iCM",
+    "FunnyWimpyTireEleGiggle-sFTJ7YTJSCEp0E3b"
   ],
   "rejected": [
     {
@@ -6298,6 +6374,24 @@
       "score": 5.6,
       "why": "Clear bold-then-backtrack with Magnus, but it opens on talking.",
       "clip_title": "",
+      "day": "2026-12-30"
+    },
+    {
+      "streamer": "Kai Cenat",
+      "moment": "2967135881",
+      "t": 4356.82,
+      "score": 4.2,
+      "why": "Big laugh, but speakers and rejection are unclear.",
+      "clip_title": "ikic",
+      "day": "2026-12-30"
+    },
+    {
+      "streamer": "Kai Cenat",
+      "moment": "2967135881",
+      "t": 901.26,
+      "score": 4.6,
+      "why": "Funny hot dog visual, but audio trouble gives weak payoff",
+      "clip_title": "i was in kai cenats stream",
       "day": "2026-12-30"
     }
   ]

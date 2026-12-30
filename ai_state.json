@@ -34,7 +34,7 @@
   "2026-12-27": 0,
   "2026-12-28": 12,
   "2026-12-29": 17,
-  "2026-12-30": 5
+  "2026-12-30": 8
  },
  "cache": {
   "7e3d454baa45af0e073e": {
@@ -3539,6 +3539,128 @@
     "guest": "GothamChess",
     "layout": "cam"
    }
+  },
+  "2b8f545ef4b5d4551be2": {
+   "day": "2026-12-30",
+   "task": "edit",
+   "result": {
+    "start": 28,
+    "end": 53.2,
+    "peak": 46,
+    "what_happened": "Max claims he doesn't know what weed is, then, offered pay to snitch, immediately reports that Sookie has weed.",
+    "confidence": 0.7,
+    "factors": {
+     "hook": 5,
+     "reaction": 5,
+     "clarity": 7,
+     "emotion": 6,
+     "share": 6
+    },
+    "why_score": "Clear instant self-contradiction, but delivery is fairly calm",
+    "title": "Kai Cenat offers to pay him to snitch and it works instantly",
+    "hook": "WOULD YOU SNITCH FOR MONEY?",
+    "about": "Max goes from not knowing what weed is to snitching on Sookie in seconds.",
+    "first_comment": "Would you snitch on your friends if the school paid you? 👀",
+    "key_words": [
+     "snitch",
+     "weed"
+    ],
+    "message": null,
+    "duo": true,
+    "guest": "Max"
+   }
+  },
+  "9d1093ee204812b390d9": {
+   "day": "2026-12-30",
+   "task": "edit",
+   "result": {
+    "start": 23.0,
+    "end": 45.5,
+    "peak": 27.5,
+    "what_happened": "A man with a folder asks passersby if they're busy, gets turned down, and loud laughter follows before they argue about it.",
+    "confidence": 0.35,
+    "factors": {
+     "hook": 4,
+     "reaction": 6,
+     "clarity": 4,
+     "emotion": 4,
+     "share": 3
+    },
+    "why_score": "Big laugh, but speakers and rejection are unclear.",
+    "title": "One rejection had Kai Cenat's stream in tears of laughter 😭",
+    "hook": "ASKING STRANGERS GOES WRONG",
+    "about": "A street approach gets turned down and the laughing starts.",
+    "first_comment": "What's the worst way you've ever been turned down?",
+    "key_words": [
+     "busy"
+    ],
+    "message": null,
+    "duo": true,
+    "guest": ""
+   }
+  },
+  "eaa33a9a5173357c851d": {
+   "day": "2026-12-30",
+   "task": "edit",
+   "result": {
+    "start": 8,
+    "end": 28,
+    "peak": 22.5,
+    "what_happened": "Kai Cenat matches with a guy in a hot dog outfit on a video chat, but they can't hear each other and Kai scrambles to fix it.",
+    "confidence": 0.45,
+    "factors": {
+     "hook": 5,
+     "reaction": 5,
+     "clarity": 6,
+     "emotion": 4,
+     "share": 3
+    },
+    "why_score": "Funny hot dog visual, but audio trouble gives weak payoff",
+    "title": "Kai Cenat meets a hot dog guy and can't hear a thing 🌭",
+    "hook": "THE HOT DOG CAN'T HEAR HIM",
+    "about": "Kai Cenat tries to talk to a guy in a hot dog outfit through broken audio.",
+    "first_comment": "What do you think the hot dog guy was trying to say? 🌭",
+    "key_words": [
+     "hot",
+     "dog",
+     "hear"
+    ],
+    "message": null,
+    "duo": true,
+    "guest": "",
+    "layout": "split"
+   }
+  },
+  "4b1a89467b0fe66f55dd": {
+   "day": "2026-12-30",
+   "task": "edit",
+   "result": {
+    "start": 53.2,
+    "end": 73.5,
+    "peak": 60,
+    "what_happened": "Asked to name an acid, Jynxzi types \"penis\" as a joke, the game turns it into a real acid, and he screams as it scores a Deep Cut.",
+    "confidence": 0.88,
+    "factors": {
+     "hook": 7,
+     "reaction": 9,
+     "clarity": 8,
+     "emotion": 8,
+     "share": 8
+    },
+    "why_score": "Joke answer becomes real acid; huge face reaction, instantly understandable.",
+    "title": "Jynxzi typed the dumbest answer and the game accepted it 💀",
+    "hook": "NO WAY HE TYPED THAT",
+    "about": "Jynxzi's joke answer to \"Name an acid\" turns out to count as a real one.",
+    "first_comment": "Be honest, what would you have typed for \"Name an acid\"? 💀",
+    "key_words": [
+     "penis",
+     "acid"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "split"
+   }
   }
  },
  "templates": {
@@ -3665,5 +3787,5 @@
   "text": "- Pick a moment nameable in one concrete sentence: who did what, with what consequence. Skip generic clutches, jump scares, freezes or \"cooked\" moments.\n- Top priority: a self-contradiction, instant regret, denial after being called out, or ill-timed crash or fail.\n- Favor moments viewers will argue about: picking sides, hot takes, money dilemmas. These drive comments.\n- A recognizable name or big franchise involved (pro player, game creator, Marvel) is a plus only if something clearly happens. A costume or cameo alone is weak.\n- Jynxzi chess blunders, overconfidence and comebacks are strong candidates: show the boast or move, then the realization.\n- Judge all streamers on the moment; TypicalGamer and ohnepixel need no extra bar. Calm reactions can win when the subject is specific and recognizable.\n- Cut 18-29 s. Go over 30 s only if setup is essential; never over 45 s.\n- Open within 1 s on the claim, countdown or problem that sets up the payoff. No greetings or warm-up.\n- Prefer full-cam or split with a large face; pip needs a stronger moment; avoid gameplay-only.\n- End 1-3 s after the payoff. A stranger must understand it without context.",
   "learned": "Specific, instantly explainable events, like TypicalGamer denying the side he just picked (18,588 views), far outperform generic loud reactions."
  },
- "auth_ok": "2026-12-30T21:55:44+00:00"
+ "auth_ok": "2026-12-30T22:02:59+00:00"
 }
