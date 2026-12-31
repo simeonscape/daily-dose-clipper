@@ -431,7 +431,8 @@
     ],
     "2967878539": [
       8193.17,
-      677.0
+      677.0,
+      7576.0
     ],
     "2969510108": [
       10321.43
@@ -474,6 +475,9 @@
     ],
     "2974260911": [
       9641.0
+    ],
+    "2973405040": [
+      13566.0
     ]
   },
   "posted": [
@@ -5640,6 +5644,72 @@
       "written_by": "claude",
       "liked": false,
       "fast": true
+    },
+    {
+      "streamer": "Kai Cenat",
+      "moment": "2967878539",
+      "t": 7576.0,
+      "score": 1125,
+      "viral": 0.3118,
+      "source": "clips",
+      "video_id": "wd2xjKhlu4w",
+      "title": "Kai Cenat got a fan letter with a kiss on it... and it kept going",
+      "clip_title": "Kai got a 7 PAGE love letter with a kiss on it \ud83d\ude2d\ud83d\udc8b",
+      "clip_ids": [
+        "TenaciousIcyMuleKeepo-0hsi55HwkCWUuSs3"
+      ],
+      "day": "2026-12-31",
+      "at": "2026-12-31T22:00:02+00:00",
+      "slot": "2026-12-31T22:00:00+00:00",
+      "quota_day": "2026-12-31",
+      "layout": "cam",
+      "hook": "WHOSE LIPS ARE THESE?",
+      "viral_score": 5.2,
+      "factors": {
+        "hook": 5,
+        "reaction": 5,
+        "clarity": 8,
+        "emotion": 4,
+        "share": 4
+      },
+      "fallback": true,
+      "summary": "Kai Cenat finds a kiss mark on a fan letter, asks whose lips those are, then discovers it is seven pages long.",
+      "judged_by": "Claude (viral 5.2/10 = hook 5, reaction 5, clarity 8, emotion 4, share 4, confidence 0.7)",
+      "written_by": "claude",
+      "liked": false
+    },
+    {
+      "streamer": "Jynxzi",
+      "moment": "2973405040",
+      "t": 13566.0,
+      "score": 4992,
+      "viral": 0.5838,
+      "source": "clips",
+      "video_id": "CatN7L9CA9w",
+      "title": "Jynxzi falls for a beginner chess trap, then his monitor quits",
+      "clip_title": "LOL jynxzi mad",
+      "clip_ids": [
+        "MuddyObservantConsoleBrokeBack-8DcbCy9g0N6MSORn"
+      ],
+      "day": "2026-12-31",
+      "at": "2026-12-31T23:00:02+00:00",
+      "slot": "2026-12-31T23:00:00+00:00",
+      "quota_day": "2026-12-31",
+      "layout": "game",
+      "hook": "HE FELL FOR THE OLDEST TRAP",
+      "viral_score": 6.0,
+      "factors": {
+        "hook": 6,
+        "reaction": 7,
+        "clarity": 6,
+        "emotion": 6,
+        "share": 5
+      },
+      "fallback": false,
+      "summary": "Jynxzi rages after losing to the fried liver, a beginner chess trap, and says his monitor broke too.",
+      "judged_by": "Claude (viral 6.0/10 = hook 6, reaction 7, clarity 6, emotion 6, share 5, confidence 0.7)",
+      "written_by": "claude",
+      "liked": false
     }
   ],
   "used_clips": [
@@ -5880,7 +5950,9 @@
     "FunnyWimpyTireEleGiggle-sFTJ7YTJSCEp0E3b",
     "ViscousFragilePicklesNotATK-Au3rIbtqRGJIGoaU",
     "AdorableAlertTrianglePhilosoraptor-55CsKBg69eaKb6vm",
-    "EnergeticWealthyDogeGivePLZ-hNEu6zkUUFTDr9Wu"
+    "EnergeticWealthyDogeGivePLZ-hNEu6zkUUFTDr9Wu",
+    "TenaciousIcyMuleKeepo-0hsi55HwkCWUuSs3",
+    "MuddyObservantConsoleBrokeBack-8DcbCy9g0N6MSORn"
   ],
   "rejected": [
     {
@@ -6592,6 +6664,24 @@
       "score": 5.2,
       "why": "Clear blunder and great face, but slow quiet middle.",
       "clip_title": "",
+      "day": "2026-12-31"
+    },
+    {
+      "streamer": "Kai Cenat",
+      "moment": "2967878539",
+      "t": 19487.0,
+      "score": 5.2,
+      "why": "Clear, festive group energy, but no twist or conflict.",
+      "clip_title": "xmas song \u2744\ufe0f\ud83c\udf84",
+      "day": "2026-12-31"
+    },
+    {
+      "streamer": "Kai Cenat",
+      "moment": "2967878539",
+      "t": 3161.0,
+      "score": 3.8,
+      "why": "Flashy chains, but calm browsing with a mild payoff.",
+      "clip_title": "secret santa Chain shopping got serious real quick \ud83e\udd76",
       "day": "2026-12-31"
     }
   ]

@@ -35,7 +35,7 @@
   "2026-12-28": 12,
   "2026-12-29": 17,
   "2026-12-30": 10,
-  "2026-12-31": 8
+  "2026-12-31": 9
  },
  "cache": {
   "7e3d454baa45af0e073e": {
@@ -3997,6 +3997,130 @@
      "blundered",
      "Forky",
      "mate"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "split"
+   }
+  },
+  "dd2b036e76e361a5dabe": {
+   "day": "2026-12-31",
+   "task": "edit",
+   "result": {
+    "start": 9.0,
+    "end": 30.8,
+    "peak": 22.0,
+    "what_happened": "Kai Cenat finds a kiss mark on a fan letter, asks whose lips those are, then discovers it is seven pages long.",
+    "confidence": 0.7,
+    "factors": {
+     "hook": 5,
+     "reaction": 5,
+     "clarity": 8,
+     "emotion": 4,
+     "share": 4
+    },
+    "why_score": "Clear, relatable fan letter moment, but the reaction is mild.",
+    "title": "Kai Cenat got a fan letter with a kiss on it... and it kept going",
+    "hook": "WHOSE LIPS ARE THESE?",
+    "about": "Kai Cenat opens a kiss-marked fan letter that turns out to be seven pages.",
+    "first_comment": "Would you read all 7 pages or skip to the end? 👀",
+    "key_words": [
+     "kiss",
+     "seven",
+     "pages"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "cam"
+   }
+  },
+  "f16154ade1093a2bb2db": {
+   "day": "2026-12-31",
+   "task": "edit",
+   "result": {
+    "start": 9.0,
+    "end": 29.0,
+    "peak": 21.5,
+    "what_happened": "Kai Cenat's group counts down, sings We Wish You a Merry Christmas together, then breaks into loud cheering on Happy New Year.",
+    "confidence": 0.75,
+    "factors": {
+     "hook": 4,
+     "reaction": 6,
+     "clarity": 8,
+     "emotion": 5,
+     "share": 3
+    },
+    "why_score": "Clear, festive group energy, but no twist or conflict.",
+    "title": "Kai Cenat's crew gets one last take at a Christmas carol 🎄",
+    "hook": "ONE LAST JINGLE",
+    "about": "Kai Cenat and friends belt out a Christmas song and erupt at the end.",
+    "first_comment": "Who in the group was carrying the vocals? 🎤",
+    "key_words": [
+     "Christmas",
+     "Year"
+    ],
+    "message": null,
+    "duo": true,
+    "guest": ""
+   }
+  },
+  "5d981a1e698994d2e589": {
+   "day": "2026-12-31",
+   "task": "edit",
+   "result": {
+    "start": 1,
+    "end": 27,
+    "peak": 24.5,
+    "what_happened": "Kai Cenat inspects iced-out chains at a jewelry counter and reacts with \"Damn\" and \"Holy crap\" as the jeweler shows them.",
+    "confidence": 0.5,
+    "factors": {
+     "hook": 3,
+     "reaction": 4,
+     "clarity": 6,
+     "emotion": 3,
+     "share": 3
+    },
+    "why_score": "Flashy chains, but calm browsing with a mild payoff.",
+    "title": "Kai Cenat's Secret Santa chain shopping gets serious 🥶",
+    "hook": "SECRET SANTA JUST GOT SERIOUS",
+    "about": "Kai Cenat checks out iced-out chains while Secret Santa shopping.",
+    "first_comment": "What's the most you'd spend on a Secret Santa gift?",
+    "key_words": [
+     "Damn",
+     "Holy crap"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": ""
+   }
+  },
+  "dc87d7711529a6f8fb28": {
+   "day": "2026-12-31",
+   "task": "edit",
+   "result": {
+    "start": 31.0,
+    "end": 61.5,
+    "peak": 45.0,
+    "what_happened": "Jynxzi rages after losing to the fried liver, a beginner chess trap, and says his monitor broke too.",
+    "confidence": 0.7,
+    "factors": {
+     "hook": 6,
+     "reaction": 7,
+     "clarity": 6,
+     "emotion": 6,
+     "share": 5
+    },
+    "why_score": "Clear rage at beginner trap; face mostly hidden midway.",
+    "title": "Jynxzi falls for a beginner chess trap, then his monitor quits",
+    "hook": "HE FELL FOR THE OLDEST TRAP",
+    "about": "Jynxzi walks into the fried liver, loses, and fumes while his monitor acts up.",
+    "first_comment": "What's the most basic trap you've ever fallen for?",
+    "key_words": [
+     "fried",
+     "liver",
+     "kindergarten"
     ],
     "message": null,
     "duo": false,
