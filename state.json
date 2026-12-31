@@ -462,6 +462,9 @@
     ],
     "2972459424": [
       2663.88
+    ],
+    "2972797841": [
+      11231.0
     ]
   },
   "posted": [
@@ -5497,6 +5500,39 @@
       "judged_by": "Claude (viral 8.0/10 = hook 7, reaction 9, clarity 8, emotion 8, share 8, confidence 0.88)",
       "written_by": "claude",
       "liked": false
+    },
+    {
+      "streamer": "TypicalGamer",
+      "moment": "2972797841",
+      "t": 11231.0,
+      "score": 296,
+      "viral": 0.2986,
+      "source": "clips",
+      "video_id": "VxtsdFd-seM",
+      "title": "TypicalGamer checks one last backpack and finds a surprise",
+      "clip_title": "tg agrees with me",
+      "clip_ids": [
+        "ViscousFragilePicklesNotATK-Au3rIbtqRGJIGoaU"
+      ],
+      "day": "2026-12-31",
+      "at": "2026-12-31T00:00:02+00:00",
+      "slot": "2026-12-31T00:00:00+00:00",
+      "quota_day": "2026-12-30",
+      "layout": "pip",
+      "hook": "WHAT'S IN THE BACKPACK?",
+      "viral_score": 2.8,
+      "factors": {
+        "hook": 3,
+        "reaction": 3,
+        "clarity": 3,
+        "emotion": 3,
+        "share": 2
+      },
+      "fallback": true,
+      "summary": "TypicalGamer searches a body's gear and backpack in a looting game and reacts to finding \"ten bands\".",
+      "judged_by": "Claude (viral 2.8/10 = hook 3, reaction 3, clarity 3, emotion 3, share 2, confidence 0.25)",
+      "written_by": "claude",
+      "liked": false
     }
   ],
   "used_clips": [
@@ -5734,7 +5770,8 @@
     "YawningProductiveWallabyCopyThis-jmhGID1E0B2JQvOu",
     "ExpensiveThoughtfulSalamanderJebaited-cWA3Pm0Zq9cil6vQ",
     "BovineBeautifulPenguinBuddhaBar-v2-Giof6PYkP_iCM",
-    "FunnyWimpyTireEleGiggle-sFTJ7YTJSCEp0E3b"
+    "FunnyWimpyTireEleGiggle-sFTJ7YTJSCEp0E3b",
+    "ViscousFragilePicklesNotATK-Au3rIbtqRGJIGoaU"
   ],
   "rejected": [
     {
@@ -6401,6 +6438,15 @@
       "score": 5.4,
       "why": "Clear brag-to-regret arc, but quiet thinking slows it",
       "clip_title": "",
+      "day": "2026-12-30"
+    },
+    {
+      "streamer": "TypicalGamer",
+      "moment": "2968030472",
+      "t": 18264.0,
+      "score": 3.4,
+      "why": "Calm stream outro; clear announcement but little reaction or payoff.",
+      "clip_title": "\ud83d\udd34 IRL CHRISTMAS COOKING STREAM! \ud83d\udd34",
       "day": "2026-12-30"
     }
   ]

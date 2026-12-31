@@ -34,7 +34,7 @@
   "2026-12-27": 0,
   "2026-12-28": 12,
   "2026-12-29": 17,
-  "2026-12-30": 9
+  "2026-12-30": 10
  },
  "cache": {
   "7e3d454baa45af0e073e": {
@@ -3691,6 +3691,67 @@
     "duo": false,
     "guest": "",
     "layout": "split"
+   }
+  },
+  "4f7fda6336fed299577d": {
+   "day": "2026-12-30",
+   "task": "edit",
+   "result": {
+    "start": 9,
+    "end": 29,
+    "peak": 26,
+    "what_happened": "TypicalGamer searches a body's gear and backpack in a looting game and reacts to finding \"ten bands\".",
+    "confidence": 0.25,
+    "factors": {
+     "hook": 3,
+     "reaction": 3,
+     "clarity": 3,
+     "emotion": 3,
+     "share": 2
+    },
+    "why_score": "Quiet looting, small payoff, needs game knowledge",
+    "title": "TypicalGamer checks one last backpack and finds a surprise",
+    "hook": "WHAT'S IN THE BACKPACK?",
+    "about": "TypicalGamer loots a body and reacts to what's in the backpack.",
+    "first_comment": "Do you always check the backpack, or grab the gear and run?",
+    "key_words": [
+     "Ten",
+     "bands"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "split"
+   }
+  },
+  "b1d4ba810bd74cf430db": {
+   "day": "2026-12-30",
+   "task": "edit",
+   "result": {
+    "start": 4,
+    "end": 24,
+    "peak": 18,
+    "what_happened": "TypicalGamer asks chat if they want more IRL streams, then declares he's becoming an IRL streamer in 2027.",
+    "confidence": 0.5,
+    "factors": {
+     "hook": 3,
+     "reaction": 3,
+     "clarity": 6,
+     "emotion": 3,
+     "share": 2
+    },
+    "why_score": "Calm stream outro; clear announcement but little reaction or payoff.",
+    "title": "TypicalGamer lets chat decide his 2027 plans",
+    "hook": "SHOULD HE SWITCH IN 2027?",
+    "about": "TypicalGamer polls chat and announces IRL streams for 2027.",
+    "first_comment": "Yes or no: should TypicalGamer do more IRL streams?",
+    "key_words": [
+     "IRL",
+     "2027"
+    ],
+    "message": null,
+    "duo": true,
+    "guest": ""
    }
   }
  },
