@@ -471,6 +471,9 @@
     ],
     "2973745947": [
       13614.2
+    ],
+    "2974260911": [
+      9641.0
     ]
   },
   "posted": [
@@ -5605,6 +5608,38 @@
       "judged_by": "Claude (viral 5.2/10 = hook 4, reaction 5, clarity 6, emotion 6, share 5, confidence 0.7)",
       "written_by": "claude",
       "liked": false
+    },
+    {
+      "streamer": "Jynxzi",
+      "moment": "2974260911",
+      "t": 9641.0,
+      "score": 0.0,
+      "viral": 0.0,
+      "source": "live",
+      "video_id": "pzmrCNoZp6Q",
+      "title": "Jynxzi called himself a grandmaster one move too early",
+      "clip_title": "",
+      "clip_ids": [],
+      "day": "2026-12-31",
+      "at": "2026-12-31T21:41:51+00:00",
+      "slot": null,
+      "quota_day": "2026-12-31",
+      "layout": "split",
+      "hook": "HE THINKS HE'S A GRANDMASTER",
+      "viral_score": 6.0,
+      "factors": {
+        "hook": 7,
+        "reaction": 5,
+        "clarity": 7,
+        "emotion": 6,
+        "share": 5
+      },
+      "fallback": false,
+      "summary": "Jynxzi declares himself a grandmaster after calculating a long chess combination, then discovers he missed a reply and blundered.",
+      "judged_by": "Claude (viral 6.0/10 = hook 7, reaction 5, clarity 7, emotion 6, share 5, confidence 0.8)",
+      "written_by": "claude",
+      "liked": false,
+      "fast": true
     }
   ],
   "used_clips": [
