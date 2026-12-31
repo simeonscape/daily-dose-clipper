@@ -35,7 +35,7 @@
   "2026-12-28": 12,
   "2026-12-29": 17,
   "2026-12-30": 10,
-  "2026-12-31": 7
+  "2026-12-31": 8
  },
  "cache": {
   "7e3d454baa45af0e073e": {
@@ -3971,6 +3971,38 @@
     "guest": "",
     "layout": "split"
    }
+  },
+  "612daa859d2aeed3ca57": {
+   "day": "2026-12-31",
+   "task": "edit",
+   "result": {
+    "start": 3.1,
+    "end": 47.8,
+    "peak": 44,
+    "what_happened": "Jynxzi announces his opponent just blundered the whole game, spots a fork against himself, and then gets checkmated.",
+    "confidence": 0.75,
+    "factors": {
+     "hook": 6,
+     "reaction": 6,
+     "clarity": 7,
+     "emotion": 6,
+     "share": 5
+    },
+    "why_score": "Clear boast-to-checkmate arc, but quieter middle and ending.",
+    "title": "Jynxzi said his opponent threw the game. Then came checkmate 💀",
+    "hook": "HE THINKS HE ALREADY WON",
+    "about": "Jynxzi celebrates his opponent's blunder right before getting checkmated himself.",
+    "first_comment": "Did he actually have a winning move there, or was he cooked already? 👀",
+    "key_words": [
+     "blundered",
+     "Forky",
+     "mate"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "split"
+   }
   }
  },
  "templates": {
@@ -4097,5 +4129,5 @@
   "text": "- Pick a moment nameable in one concrete sentence: who did what, with what consequence. Skip generic clutches, jump scares, freezes or \"cooked\" moments.\n- Top priority: a self-contradiction, instant regret, denial after being called out, or ill-timed crash or fail.\n- Favor moments viewers will argue about: picking sides, hot takes, money dilemmas. These drive comments.\n- A recognizable name or big franchise involved (pro player, game creator, Marvel) is a plus only if something clearly happens. A costume or cameo alone is weak.\n- Jynxzi chess blunders, overconfidence and comebacks are strong candidates: show the boast or move, then the realization.\n- Judge all streamers on the moment; TypicalGamer and ohnepixel need no extra bar. Calm reactions can win when the subject is specific and recognizable.\n- Cut 18-29 s. Go over 30 s only if setup is essential; never over 45 s.\n- Open within 1 s on the claim, countdown or problem that sets up the payoff. No greetings or warm-up.\n- Prefer full-cam or split with a large face; pip needs a stronger moment; avoid gameplay-only.\n- End 1-3 s after the payoff. A stranger must understand it without context.",
   "learned": "Specific, instantly explainable events, like TypicalGamer denying the side he just picked (18,588 views), far outperform generic loud reactions."
  },
- "auth_ok": "2026-12-31T21:40:12+00:00"
+ "auth_ok": "2026-12-31T22:45:24+00:00"
 }
