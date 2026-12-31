@@ -465,6 +465,12 @@
     ],
     "2972797841": [
       11231.0
+    ],
+    "2924046310": [
+      8455.83
+    ],
+    "2973745947": [
+      13614.2
     ]
   },
   "posted": [
@@ -5533,6 +5539,72 @@
       "judged_by": "Claude (viral 2.8/10 = hook 3, reaction 3, clarity 3, emotion 3, share 2, confidence 0.25)",
       "written_by": "claude",
       "liked": false
+    },
+    {
+      "streamer": "ohnepixel",
+      "moment": "2924046310",
+      "t": 8455.83,
+      "score": 276,
+      "viral": 0.2272,
+      "source": "clips",
+      "video_id": "mQqdqEU3cjg",
+      "title": "ohnepixel tries a Japan-only KitKat and instantly regrets it",
+      "clip_title": "2",
+      "clip_ids": [
+        "AdorableAlertTrianglePhilosoraptor-55CsKBg69eaKb6vm"
+      ],
+      "day": "2026-12-31",
+      "at": "2026-12-31T20:00:04+00:00",
+      "slot": "2026-12-31T20:00:00+00:00",
+      "quota_day": "2026-12-31",
+      "layout": "cam",
+      "hook": "JAPAN ONLY KITKAT TASTE TEST",
+      "viral_score": 6.2,
+      "factors": {
+        "hook": 5,
+        "reaction": 6,
+        "clarity": 8,
+        "emotion": 6,
+        "share": 6
+      },
+      "fallback": false,
+      "summary": "ohnepixel bites a Japan-only Mount Fuji KitKat, hates it and says it tastes like toothpaste.",
+      "judged_by": "Claude (viral 6.2/10 = hook 5, reaction 6, clarity 8, emotion 6, share 6, confidence 0.75)",
+      "written_by": "claude",
+      "liked": true
+    },
+    {
+      "streamer": "CaseOh",
+      "moment": "2973745947",
+      "t": 13614.2,
+      "score": 3070,
+      "viral": 0.4569,
+      "source": "clips",
+      "video_id": "NpMxU4Sk2To",
+      "title": "CaseOh's pizza toss goes so wrong he has to walk away",
+      "clip_title": "\"OH you mean this",
+      "clip_ids": [
+        "EnergeticWealthyDogeGivePLZ-hNEu6zkUUFTDr9Wu"
+      ],
+      "day": "2026-12-31",
+      "at": "2026-12-31T21:00:02+00:00",
+      "slot": "2026-12-31T21:00:00+00:00",
+      "quota_day": "2026-12-31",
+      "layout": "game",
+      "hook": "ONE SIMPLE PIZZA TOSS",
+      "viral_score": 5.2,
+      "factors": {
+        "hook": 4,
+        "reaction": 5,
+        "clarity": 6,
+        "emotion": 6,
+        "share": 5
+      },
+      "fallback": true,
+      "summary": "CaseOh tosses pizza dough in a cooking game, it sticks to the ceiling, and he pauses and leaves his seat.",
+      "judged_by": "Claude (viral 5.2/10 = hook 4, reaction 5, clarity 6, emotion 6, share 5, confidence 0.7)",
+      "written_by": "claude",
+      "liked": false
     }
   ],
   "used_clips": [
@@ -5771,7 +5843,9 @@
     "ExpensiveThoughtfulSalamanderJebaited-cWA3Pm0Zq9cil6vQ",
     "BovineBeautifulPenguinBuddhaBar-v2-Giof6PYkP_iCM",
     "FunnyWimpyTireEleGiggle-sFTJ7YTJSCEp0E3b",
-    "ViscousFragilePicklesNotATK-Au3rIbtqRGJIGoaU"
+    "ViscousFragilePicklesNotATK-Au3rIbtqRGJIGoaU",
+    "AdorableAlertTrianglePhilosoraptor-55CsKBg69eaKb6vm",
+    "EnergeticWealthyDogeGivePLZ-hNEu6zkUUFTDr9Wu"
   ],
   "rejected": [
     {
@@ -6456,6 +6530,24 @@
       "score": 5.8,
       "why": "Clear boast-to-collapse, but the reaction is fairly subdued.",
       "clip_title": "",
+      "day": "2026-12-31"
+    },
+    {
+      "streamer": "CaseOh",
+      "moment": "2972785726",
+      "t": 6486.0,
+      "score": 4.2,
+      "why": "Clever name swap, but calm delivery and slow opening",
+      "clip_title": "YAYYY",
+      "day": "2026-12-31"
+    },
+    {
+      "streamer": "CaseOh",
+      "moment": "2973745947",
+      "t": 13792.0,
+      "score": 5.8,
+      "why": "Clear visual fail and face-in-hands, but quiet middle stretch",
+      "clip_title": "\ud83d\ude06 \ud83e\udd23 \ud83d\ude02",
       "day": "2026-12-31"
     }
   ]

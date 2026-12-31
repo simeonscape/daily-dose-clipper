@@ -35,7 +35,7 @@
   "2026-12-28": 12,
   "2026-12-29": 17,
   "2026-12-30": 10,
-  "2026-12-31": 1
+  "2026-12-31": 5
  },
  "cache": {
   "7e3d454baa45af0e073e": {
@@ -3786,6 +3786,128 @@
     "guest": "",
     "layout": "split"
    }
+  },
+  "adb640440338459f4961": {
+   "day": "2026-12-31",
+   "task": "edit",
+   "result": {
+    "start": 62,
+    "end": 100,
+    "peak": 88,
+    "what_happened": "ohnepixel bites a Japan-only Mount Fuji KitKat, hates it and says it tastes like toothpaste.",
+    "confidence": 0.75,
+    "factors": {
+     "hook": 5,
+     "reaction": 6,
+     "clarity": 8,
+     "emotion": 6,
+     "share": 6
+    },
+    "why_score": "Clear taste-test regret, but slow bite and calm delivery.",
+    "title": "ohnepixel tries a Japan-only KitKat and instantly regrets it",
+    "hook": "JAPAN ONLY KITKAT TASTE TEST",
+    "about": "ohnepixel taste-tests the Mount Fuji KitKat and it goes badly.",
+    "first_comment": "What's the worst KitKat flavor you've ever tried?",
+    "key_words": [
+     "toothpaste",
+     "fail"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "cam"
+   }
+  },
+  "f7ca0f59d935f6820c3c": {
+   "day": "2026-12-31",
+   "task": "edit",
+   "result": {
+    "start": 33.8,
+    "end": 54,
+    "peak": 39,
+    "what_happened": "CaseOh tosses pizza dough in a cooking game, it sticks to the ceiling, and he pauses and leaves his seat.",
+    "confidence": 0.7,
+    "factors": {
+     "hook": 4,
+     "reaction": 5,
+     "clarity": 6,
+     "emotion": 6,
+     "share": 5
+    },
+    "why_score": "Clear ceiling fail, but quiet audio and empty chair after",
+    "title": "CaseOh's pizza toss goes so wrong he has to walk away",
+    "hook": "ONE SIMPLE PIZZA TOSS",
+    "about": "CaseOh's pizza dough ends up stuck on the ceiling.",
+    "first_comment": "How long is that dough staying up there? 🍕",
+    "key_words": [
+     "pizza",
+     "toss"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": ""
+   }
+  },
+  "10cd8ff8c37cb0f4ce63": {
+   "day": "2026-12-31",
+   "task": "edit",
+   "result": {
+    "start": 49,
+    "end": 69,
+    "peak": 57,
+    "what_happened": "CaseOh reads an in-game quote aloud and renames its author, Philip K. Dick, to Philip K. Richard, and chat starts laughing.",
+    "confidence": 0.7,
+    "factors": {
+     "hook": 3,
+     "reaction": 3,
+     "clarity": 7,
+     "emotion": 4,
+     "share": 4
+    },
+    "why_score": "Clever name swap, but calm delivery and slow opening",
+    "title": "CaseOh found a stream-safe way to read this author's name",
+    "hook": "WATCH HOW HE READS THE NAME",
+    "about": "CaseOh reads a Philip K. Dick quote and calls him Philip K. Richard.",
+    "first_comment": "Smooth save or would you have just said it? 😂",
+    "key_words": [
+     "Richard"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "split"
+   }
+  },
+  "0fca5647bf1af6883133": {
+   "day": "2026-12-31",
+   "task": "edit",
+   "result": {
+    "start": 32,
+    "end": 59,
+    "peak": 39,
+    "what_happened": "CaseOh gets a second pizza dough stuck on the ceiling, buries his face in his hands, and says this one pizza is taking an act of Congress.",
+    "confidence": 0.7,
+    "factors": {
+     "hook": 5,
+     "reaction": 6,
+     "clarity": 7,
+     "emotion": 6,
+     "share": 5
+    },
+    "why_score": "Clear visual fail and face-in-hands, but quiet middle stretch",
+    "title": "CaseOh needs an act of Congress to make one pizza",
+    "hook": "HOW IS ONE PIZZA THIS HARD",
+    "about": "CaseOh's pizza dough keeps ending up stuck on the ceiling.",
+    "first_comment": "How many dough ceiling tiles before he gets fired? 🍕",
+    "key_words": [
+     "Congress",
+     "pizza"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "split"
+   }
   }
  },
  "templates": {
@@ -3912,5 +4034,5 @@
   "text": "- Pick a moment nameable in one concrete sentence: who did what, with what consequence. Skip generic clutches, jump scares, freezes or \"cooked\" moments.\n- Top priority: a self-contradiction, instant regret, denial after being called out, or ill-timed crash or fail.\n- Favor moments viewers will argue about: picking sides, hot takes, money dilemmas. These drive comments.\n- A recognizable name or big franchise involved (pro player, game creator, Marvel) is a plus only if something clearly happens. A costume or cameo alone is weak.\n- Jynxzi chess blunders, overconfidence and comebacks are strong candidates: show the boast or move, then the realization.\n- Judge all streamers on the moment; TypicalGamer and ohnepixel need no extra bar. Calm reactions can win when the subject is specific and recognizable.\n- Cut 18-29 s. Go over 30 s only if setup is essential; never over 45 s.\n- Open within 1 s on the claim, countdown or problem that sets up the payoff. No greetings or warm-up.\n- Prefer full-cam or split with a large face; pip needs a stronger moment; avoid gameplay-only.\n- End 1-3 s after the payoff. A stranger must understand it without context.",
   "learned": "Specific, instantly explainable events, like TypicalGamer denying the side he just picked (18,588 views), far outperform generic loud reactions."
  },
- "auth_ok": "2026-12-31T00:24:28+00:00"
+ "auth_ok": "2026-12-31T20:08:03+00:00"
 }
