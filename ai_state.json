@@ -34,7 +34,8 @@
   "2026-12-27": 0,
   "2026-12-28": 12,
   "2026-12-29": 17,
-  "2026-12-30": 10
+  "2026-12-30": 10,
+  "2026-12-31": 1
  },
  "cache": {
   "7e3d454baa45af0e073e": {
@@ -3753,6 +3754,38 @@
     "duo": true,
     "guest": ""
    }
+  },
+  "3d25faa3e3c1e18b8ea6": {
+   "day": "2026-12-31",
+   "task": "edit",
+   "result": {
+    "start": 12.8,
+    "end": 52,
+    "peak": 33,
+    "what_happened": "Jynxzi declares he isn't losing and that his opponent blundered the game, then gets his own queen trapped and loses.",
+    "confidence": 0.8,
+    "factors": {
+     "hook": 7,
+     "reaction": 4,
+     "clarity": 7,
+     "emotion": 6,
+     "share": 5
+    },
+    "why_score": "Clear boast-to-collapse, but the reaction is fairly subdued.",
+    "title": "Jynxzi called the comeback, then lost his own queen 💀",
+    "hook": "WE'RE NOT LOSING THIS GAME",
+    "about": "Jynxzi celebrates his opponent's blunder right before trapping his own queen.",
+    "first_comment": "Was that comeback ever real, or was he doomed the whole time?",
+    "key_words": [
+     "losing",
+     "trapped",
+     "queen"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "split"
+   }
   }
  },
  "templates": {
@@ -3879,5 +3912,5 @@
   "text": "- Pick a moment nameable in one concrete sentence: who did what, with what consequence. Skip generic clutches, jump scares, freezes or \"cooked\" moments.\n- Top priority: a self-contradiction, instant regret, denial after being called out, or ill-timed crash or fail.\n- Favor moments viewers will argue about: picking sides, hot takes, money dilemmas. These drive comments.\n- A recognizable name or big franchise involved (pro player, game creator, Marvel) is a plus only if something clearly happens. A costume or cameo alone is weak.\n- Jynxzi chess blunders, overconfidence and comebacks are strong candidates: show the boast or move, then the realization.\n- Judge all streamers on the moment; TypicalGamer and ohnepixel need no extra bar. Calm reactions can win when the subject is specific and recognizable.\n- Cut 18-29 s. Go over 30 s only if setup is essential; never over 45 s.\n- Open within 1 s on the claim, countdown or problem that sets up the payoff. No greetings or warm-up.\n- Prefer full-cam or split with a large face; pip needs a stronger moment; avoid gameplay-only.\n- End 1-3 s after the payoff. A stranger must understand it without context.",
   "learned": "Specific, instantly explainable events, like TypicalGamer denying the side he just picked (18,588 views), far outperform generic loud reactions."
  },
- "auth_ok": "2026-12-30T23:42:20+00:00"
+ "auth_ok": "2026-12-31T00:24:28+00:00"
 }
