@@ -483,6 +483,12 @@
     ],
     "2974387082": [
       21130.01
+    ],
+    "2823142534": [
+      5267.0
+    ],
+    "2968823827": [
+      1377.6
     ]
   },
   "posted": [
@@ -5812,6 +5818,73 @@
       "judged_by": "Claude (viral 6.0/10 = hook 5, reaction 6, clarity 7, emotion 6, share 6, confidence 0.7)",
       "written_by": "claude",
       "liked": false
+    },
+    {
+      "streamer": "Kai Cenat",
+      "moment": "2823142534",
+      "t": 5267.0,
+      "score": 227,
+      "viral": 0.3541,
+      "source": "clips",
+      "video_id": "3RB6UmxxQuU",
+      "title": "Kai Cenat asks about his Goyard bag and gets an honest answer",
+      "clip_title": "w ray",
+      "clip_ids": [
+        "AuspiciousSpikyCiderDendiFace-3iJUHGTFJ1yDm5aR"
+      ],
+      "day": "2027-01-01",
+      "at": "2027-01-01T22:00:02+00:00",
+      "slot": "2027-01-01T22:00:00+00:00",
+      "quota_day": "2027-01-01",
+      "layout": "game",
+      "hook": "HOW MUCH IS THAT BAG?",
+      "viral_score": 6.2,
+      "factors": {
+        "hook": 6,
+        "reaction": 6,
+        "clarity": 7,
+        "emotion": 6,
+        "share": 6
+      },
+      "fallback": false,
+      "summary": "Kai Cenat grabs his guest's Goyard bag, asks what it cost, and the guest admits he rents it.",
+      "judged_by": "Claude (viral 6.2/10 = hook 6, reaction 6, clarity 7, emotion 6, share 6, confidence 0.7)",
+      "written_by": "claude",
+      "liked": false
+    },
+    {
+      "streamer": "Jynxzi",
+      "moment": "2968823827",
+      "t": 1377.6,
+      "score": 11524,
+      "viral": 0.4126,
+      "source": "clips",
+      "video_id": "4uTavxLdILs",
+      "title": "Jynxzi sings Katy Perry by heart, then fumbles the title \ud83d\udc80",
+      "clip_title": "Jynxzi  got a one in a krillion",
+      "clip_ids": [
+        "VenomousCuteSamosaDancingBaby-CSgpqq3M7PB6yR2h",
+        "SpinelessAmericanNoodleOneHand-YggepuD6nyUOtO_8"
+      ],
+      "day": "2027-01-01",
+      "at": "2027-01-01T23:00:02+00:00",
+      "slot": "2027-01-01T23:00:00+00:00",
+      "quota_day": "2027-01-01",
+      "layout": "split",
+      "hook": "HE KNOWS THIS SONG TOO WELL",
+      "viral_score": 6.6,
+      "factors": {
+        "hook": 6,
+        "reaction": 7,
+        "clarity": 7,
+        "emotion": 7,
+        "share": 6
+      },
+      "fallback": false,
+      "summary": "Jynxzi sings Katy Perry's lyrics from memory, then types the song title wrong, gets nothing and screams.",
+      "judged_by": "Claude (viral 6.6/10 = hook 6, reaction 7, clarity 7, emotion 7, share 6, confidence 0.75)",
+      "written_by": "claude",
+      "liked": false
     }
   ],
   "used_clips": [
@@ -6056,7 +6129,10 @@
     "TenaciousIcyMuleKeepo-0hsi55HwkCWUuSs3",
     "MuddyObservantConsoleBrokeBack-8DcbCy9g0N6MSORn",
     "GiantHelpfulJayTF2John-u85QSmfvw9LMA7og",
-    "RefinedCulturedHareBCWarrior-Pe8tipWh2VOmUIxp"
+    "RefinedCulturedHareBCWarrior-Pe8tipWh2VOmUIxp",
+    "AuspiciousSpikyCiderDendiFace-3iJUHGTFJ1yDm5aR",
+    "VenomousCuteSamosaDancingBaby-CSgpqq3M7PB6yR2h",
+    "SpinelessAmericanNoodleOneHand-YggepuD6nyUOtO_8"
   ],
   "rejected": [
     {
@@ -6831,6 +6907,15 @@
       "score": 3.4,
       "why": "Relatable self-roast, but calm delivery and little visible payoff.",
       "clip_title": "",
+      "day": "2027-01-01"
+    },
+    {
+      "streamer": "Kai Cenat",
+      "moment": "2966107028",
+      "t": 9371.0,
+      "score": 4.6,
+      "why": "Relatable mix-up with animated explaining, but mild payoff.",
+      "clip_title": "kai cenat buying his viewer gift \ud83c\udf81\ud83e\udde7",
       "day": "2027-01-01"
     }
   ]
