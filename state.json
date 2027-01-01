@@ -297,7 +297,8 @@
       4035.51,
       17524.12,
       11810.34,
-      5297.16
+      5297.16,
+      17303.0
     ],
     "2952581724": [
       2515.37
@@ -5710,6 +5711,37 @@
       "judged_by": "Claude (viral 6.0/10 = hook 6, reaction 7, clarity 6, emotion 6, share 5, confidence 0.7)",
       "written_by": "claude",
       "liked": false
+    },
+    {
+      "streamer": "ohnepixel",
+      "moment": "2957503924",
+      "t": 17303.0,
+      "score": 0.0848,
+      "viral": 0.0848,
+      "source": "chat",
+      "video_id": "RhducixnqOo",
+      "title": "ohnepixel watches FalleN win with his family there after 22 years",
+      "clip_title": "",
+      "clip_ids": [],
+      "day": "2027-01-01",
+      "at": "2027-01-01T05:36:26+00:00",
+      "slot": "2027-01-01T00:00:00+00:00",
+      "quota_day": "2026-12-31",
+      "layout": "split",
+      "hook": "22 YEARS. ONLY HIS SECOND TIME.",
+      "viral_score": 5.8,
+      "factors": {
+        "hook": 5,
+        "reaction": 4,
+        "clarity": 7,
+        "emotion": 7,
+        "share": 6
+      },
+      "fallback": true,
+      "summary": "After winning the Major, FalleN says he brought his family to watch for only the second time in 22 years, and ohnepixel covers his face.",
+      "judged_by": "Claude (viral 5.8/10 = hook 5, reaction 4, clarity 7, emotion 7, share 6, confidence 0.62)",
+      "written_by": "claude",
+      "liked": false
     }
   ],
   "used_clips": [
@@ -6710,6 +6742,24 @@
       "why": "Clear milestone payoff, but slow opening and little dialogue.",
       "clip_title": "TG gets infinite level 100",
       "day": "2026-12-31"
+    },
+    {
+      "streamer": "ohnepixel",
+      "moment": "2957503924",
+      "t": 18127.0,
+      "score": 4.8,
+      "why": "Wholesome, clear story with recognizable pros, but calm reaction.",
+      "clip_title": "",
+      "day": "2027-01-01"
+    },
+    {
+      "streamer": "ohnepixel",
+      "moment": "2957503924",
+      "t": 4349.0,
+      "score": 3.4,
+      "why": "Relatable self-roast, but calm delivery and little visible payoff.",
+      "clip_title": "",
+      "day": "2027-01-01"
     }
   ]
 }

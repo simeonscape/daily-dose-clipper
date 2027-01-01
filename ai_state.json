@@ -35,7 +35,8 @@
   "2026-12-28": 12,
   "2026-12-29": 17,
   "2026-12-30": 10,
-  "2026-12-31": 12
+  "2026-12-31": 12,
+  "2027-01-01": 3
  },
  "cache": {
   "7e3d454baa45af0e073e": {
@@ -4220,6 +4221,101 @@
     "guest": "",
     "layout": "split"
    }
+  },
+  "6f389edbc52b56886361": {
+   "day": "2027-01-01",
+   "task": "edit",
+   "result": {
+    "start": 74.5,
+    "end": 104,
+    "peak": 99,
+    "what_happened": "After winning the Major, FalleN says he brought his family to watch for only the second time in 22 years, and ohnepixel covers his face.",
+    "confidence": 0.62,
+    "factors": {
+     "hook": 5,
+     "reaction": 4,
+     "clarity": 7,
+     "emotion": 7,
+     "share": 6
+    },
+    "why_score": "Heartfelt legend speech, clear story, but quiet streamer reaction.",
+    "title": "ohnepixel watches FalleN win with his family there after 22 years",
+    "hook": "22 YEARS. ONLY HIS SECOND TIME.",
+    "about": "FalleN's emotional winner's speech about his family, with ohnepixel watching.",
+    "first_comment": "Is this the best way for FalleN to retire, or should he keep playing?",
+    "key_words": [
+     "22",
+     "years",
+     "worth"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "split"
+   }
+  },
+  "29f9b4d055b896589d8b": {
+   "day": "2027-01-01",
+   "task": "edit",
+   "result": {
+    "start": 45,
+    "end": 66,
+    "peak": 62,
+    "what_happened": "ohnepixel looks up how Flusha once donated about $1.4K so FalleN's team could travel to a 2015 tournament, then gives Flusha a huge W.",
+    "confidence": 0.6,
+    "factors": {
+     "hook": 4,
+     "reaction": 4,
+     "clarity": 6,
+     "emotion": 5,
+     "share": 5
+    },
+    "why_score": "Wholesome, clear story with recognizable pros, but calm reaction.",
+    "title": "ohnepixel finds out what Flusha's $1.4K did for FalleN",
+    "hook": "ONE DONATION CHANGED HIS CAREER",
+    "about": "ohnepixel looks up the 2015 donation that helped FalleN's team reach Katowice.",
+    "first_comment": "What's the best W move by a pro player you know?",
+    "key_words": [
+     "donated",
+     "W",
+     "Flusha"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "split"
+   }
+  },
+  "674d828bb24f8363b443": {
+   "day": "2027-01-01",
+   "task": "edit",
+   "result": {
+    "start": 99,
+    "end": 119,
+    "peak": 108.5,
+    "what_happened": "While watching NAVI play FURIA, ohnepixel admits he feels slow in the head today and blames not sleeping enough.",
+    "confidence": 0.25,
+    "factors": {
+     "hook": 3,
+     "reaction": 3,
+     "clarity": 5,
+     "emotion": 3,
+     "share": 3
+    },
+    "why_score": "Relatable self-roast, but calm delivery and little visible payoff.",
+    "title": "ohnepixel admits his brain isn't working today 💀",
+    "hook": "SOMETHING IS WRONG WITH HIM",
+    "about": "ohnepixel confesses he feels slow mid-match and blames his sleep.",
+    "first_comment": "How many hours of sleep before your brain stops working?",
+    "key_words": [
+     "slow",
+     "sleep"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "split"
+   }
   }
  },
  "templates": {
@@ -4346,5 +4442,5 @@
   "text": "- Pick a moment nameable in one concrete sentence: who did what, with what consequence. Skip generic clutches, jump scares, freezes or \"cooked\" moments.\n- Top priority: a self-contradiction, instant regret, denial after being called out, or ill-timed crash or fail.\n- Favor moments viewers will argue about: picking sides, hot takes, money dilemmas. These drive comments.\n- A recognizable name or big franchise involved (pro player, game creator, Marvel) is a plus only if something clearly happens. A costume or cameo alone is weak.\n- Jynxzi chess blunders, overconfidence and comebacks are strong candidates: show the boast or move, then the realization.\n- Judge all streamers on the moment; TypicalGamer and ohnepixel need no extra bar. Calm reactions can win when the subject is specific and recognizable.\n- Cut 18-29 s. Go over 30 s only if setup is essential; never over 45 s.\n- Open within 1 s on the claim, countdown or problem that sets up the payoff. No greetings or warm-up.\n- Prefer full-cam or split with a large face; pip needs a stronger moment; avoid gameplay-only.\n- End 1-3 s after the payoff. A stranger must understand it without context.",
   "learned": "Specific, instantly explainable events, like TypicalGamer denying the side he just picked (18,588 views), far outperform generic loud reactions."
  },
- "auth_ok": "2026-12-31T23:14:23+00:00"
+ "auth_ok": "2027-01-01T05:34:00+00:00"
 }
