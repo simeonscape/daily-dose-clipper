@@ -472,13 +472,17 @@
       8455.83
     ],
     "2973745947": [
-      13614.2
+      13614.2,
+      3663.0
     ],
     "2974260911": [
       9641.0
     ],
     "2973405040": [
       13566.0
+    ],
+    "2974387082": [
+      21130.01
     ]
   },
   "posted": [
@@ -5742,6 +5746,72 @@
       "judged_by": "Claude (viral 5.8/10 = hook 5, reaction 4, clarity 7, emotion 7, share 6, confidence 0.62)",
       "written_by": "claude",
       "liked": false
+    },
+    {
+      "streamer": "TypicalGamer",
+      "moment": "2974387082",
+      "t": 21130.01,
+      "score": 262,
+      "viral": 0.431,
+      "source": "clips",
+      "video_id": "l4UD0TTX04Y",
+      "title": "TypicalGamer makes top 3, then the storm gets him \ud83d\udc80",
+      "clip_title": "Bro tried to hit a clip",
+      "clip_ids": [
+        "GiantHelpfulJayTF2John-u85QSmfvw9LMA7og"
+      ],
+      "day": "2027-01-01",
+      "at": "2027-01-01T20:00:02+00:00",
+      "slot": "2027-01-01T20:00:00+00:00",
+      "quota_day": "2027-01-01",
+      "layout": "split",
+      "hook": "TOP 3 AND THE STORM'S CLOSING",
+      "viral_score": 4.0,
+      "factors": {
+        "hook": 4,
+        "reaction": 4,
+        "clarity": 5,
+        "emotion": 4,
+        "share": 3
+      },
+      "fallback": true,
+      "summary": "TypicalGamer, among the final three in Fortnite, gets caught in the storm and is eliminated in 3rd while complaining about how much he hates rolling.",
+      "judged_by": "Claude (viral 4.0/10 = hook 4, reaction 4, clarity 5, emotion 4, share 3, confidence 0.5)",
+      "written_by": "claude",
+      "liked": true
+    },
+    {
+      "streamer": "CaseOh",
+      "moment": "2973745947",
+      "t": 3663.0,
+      "score": 600,
+      "viral": 0.3855,
+      "source": "clips",
+      "video_id": "T0l1aQGQ22s",
+      "title": "CaseOh had to step up to bat as \"Biscuit\" \ud83d\ude2d",
+      "clip_title": "biscuit",
+      "clip_ids": [
+        "RefinedCulturedHareBCWarrior-Pe8tipWh2VOmUIxp"
+      ],
+      "day": "2027-01-01",
+      "at": "2027-01-01T21:00:02+00:00",
+      "slot": "2027-01-01T21:00:00+00:00",
+      "quota_day": "2027-01-01",
+      "layout": "cam",
+      "hook": "THE ANNOUNCER REALLY SAID THAT",
+      "viral_score": 6.0,
+      "factors": {
+        "hook": 5,
+        "reaction": 6,
+        "clarity": 7,
+        "emotion": 6,
+        "share": 6
+      },
+      "fallback": false,
+      "summary": "CaseOh recalls the PA announcer calling him \"biscuit\" at bat, the other team chuckling, and him hitting back with a three-run shot.",
+      "judged_by": "Claude (viral 6.0/10 = hook 5, reaction 6, clarity 7, emotion 6, share 6, confidence 0.7)",
+      "written_by": "claude",
+      "liked": false
     }
   ],
   "used_clips": [
@@ -5984,7 +6054,9 @@
     "AdorableAlertTrianglePhilosoraptor-55CsKBg69eaKb6vm",
     "EnergeticWealthyDogeGivePLZ-hNEu6zkUUFTDr9Wu",
     "TenaciousIcyMuleKeepo-0hsi55HwkCWUuSs3",
-    "MuddyObservantConsoleBrokeBack-8DcbCy9g0N6MSORn"
+    "MuddyObservantConsoleBrokeBack-8DcbCy9g0N6MSORn",
+    "GiantHelpfulJayTF2John-u85QSmfvw9LMA7og",
+    "RefinedCulturedHareBCWarrior-Pe8tipWh2VOmUIxp"
   ],
   "rejected": [
     {
