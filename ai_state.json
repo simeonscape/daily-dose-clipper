@@ -37,7 +37,7 @@
   "2026-12-30": 10,
   "2026-12-31": 12,
   "2027-01-01": 8,
-  "2027-01-02": 3
+  "2027-01-02": 6
  },
  "cache": {
   "7e3d454baa45af0e073e": {
@@ -4565,6 +4565,99 @@
     "guest": "",
     "layout": "split"
    }
+  },
+  "f02f55f9cd38ed574f35": {
+   "day": "2027-01-02",
+   "task": "edit",
+   "result": {
+    "start": 0.6,
+    "end": 21,
+    "peak": 7,
+    "what_happened": "TypicalGamer says babies aren't born with moustaches, then reveals he is on baby TG's Fortnite account.",
+    "confidence": 0.45,
+    "factors": {
+     "hook": 4,
+     "reaction": 3,
+     "clarity": 5,
+     "emotion": 4,
+     "share": 3
+    },
+    "why_score": "Cute baby news, but calm delivery and rambling shoutouts.",
+    "title": "TypicalGamer's baby already has a Fortnite account?! 👶",
+    "hook": "BABY TG IS ALREADY GAMING",
+    "about": "TypicalGamer jokes about baby moustaches and shows off baby TG's Fortnite account.",
+    "first_comment": "What should baby TG's first Fortnite skin be? 👶",
+    "key_words": [
+     "moustaches",
+     "account"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "split"
+   }
+  },
+  "68d2e107882fedcace4b": {
+   "day": "2027-01-02",
+   "task": "edit",
+   "result": {
+    "start": 9,
+    "end": 29,
+    "peak": 18,
+    "what_happened": "TypicalGamer uploads a photo to a game's face generator and says the eyepatch warrior it made looks a bit like him.",
+    "confidence": 0.5,
+    "factors": {
+     "hook": 4,
+     "reaction": 4,
+     "clarity": 6,
+     "emotion": 4,
+     "share": 4
+    },
+    "why_score": "Clear photo-to-character visual, but mild reaction and soft payoff.",
+    "title": "TypicalGamer uploads a photo and gets a pirate twin 😳",
+    "hook": "PHOTO TO GAME CHARACTER...",
+    "about": "TypicalGamer compares the game's generated face with the uploaded photo.",
+    "first_comment": "Rate the likeness from 1 to 10: twins or not even close?",
+    "key_words": [
+     "look",
+     "like me",
+     "vision"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "split"
+   }
+  },
+  "ff03543b31c233a68692": {
+   "day": "2027-01-02",
+   "task": "edit",
+   "result": {
+    "start": 8.5,
+    "end": 37.5,
+    "peak": 17,
+    "what_happened": "TypicalGamer urgently calls to get out, is eliminated in 21st place, then says he thinks he grabbed onto a tree.",
+    "confidence": 0.5,
+    "factors": {
+     "hook": 6,
+     "reaction": 4,
+     "clarity": 5,
+     "emotion": 4,
+     "share": 3
+    },
+    "why_score": "Clear fail and tree excuse, but a calm reaction",
+    "title": "TypicalGamer yells get out, then blames a tree 💀",
+    "hook": "JUST GET OUT!",
+    "about": "TypicalGamer's escape fails and he thinks a tree is to blame.",
+    "first_comment": "Was it really the tree, or was he just too late? 🌳",
+    "key_words": [
+     "tree"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "split"
+   }
   }
  },
  "templates": {
@@ -4691,5 +4784,5 @@
   "text": "- Pick a moment nameable in one concrete sentence: who did what, with what consequence. Skip generic clutches, jump scares, freezes or \"cooked\" moments.\n- Top priority: a self-contradiction, instant regret, denial after being called out, or ill-timed crash or fail.\n- Favor moments viewers will argue about: picking sides, hot takes, money dilemmas. These drive comments.\n- A recognizable name or big franchise involved (pro player, game creator, Marvel) is a plus only if something clearly happens. A costume or cameo alone is weak.\n- Jynxzi chess blunders, overconfidence and comebacks are strong candidates: show the boast or move, then the realization.\n- Judge all streamers on the moment; TypicalGamer and ohnepixel need no extra bar. Calm reactions can win when the subject is specific and recognizable.\n- Cut 18-29 s. Go over 30 s only if setup is essential; never over 45 s.\n- Open within 1 s on the claim, countdown or problem that sets up the payoff. No greetings or warm-up.\n- Prefer full-cam or split with a large face; pip needs a stronger moment; avoid gameplay-only.\n- End 1-3 s after the payoff. A stranger must understand it without context.",
   "learned": "Specific, instantly explainable events, like TypicalGamer denying the side he just picked (18,588 views), far outperform generic loud reactions."
  },
- "auth_ok": "2027-01-02T14:14:04+00:00"
+ "auth_ok": "2027-01-02T17:11:22+00:00"
 }

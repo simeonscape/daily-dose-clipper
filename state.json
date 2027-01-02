@@ -490,6 +490,9 @@
     ],
     "2968823827": [
       1377.6
+    ],
+    "2975526731": [
+      671.0
     ]
   },
   "posted": [
@@ -5919,6 +5922,39 @@
       "judged_by": "Claude (viral 5.6/10 = hook 6, reaction 5, clarity 7, emotion 5, share 5, confidence 0.55)",
       "written_by": "claude",
       "liked": true
+    },
+    {
+      "streamer": "TypicalGamer",
+      "moment": "2975526731",
+      "t": 671.0,
+      "score": 222,
+      "viral": 0.3029,
+      "source": "clips",
+      "video_id": "gTRP_n9DP3I",
+      "title": "TypicalGamer's baby already has a Fortnite account?! \ud83d\udc76",
+      "clip_title": "Wowie",
+      "clip_ids": [
+        "SquareColdOkapiTheThing-Be30ZzvRR2tghDbb"
+      ],
+      "day": "2027-01-02",
+      "at": "2027-01-02T18:00:02+00:00",
+      "slot": "2027-01-02T18:00:00+00:00",
+      "quota_day": "2027-01-02",
+      "layout": "pip",
+      "hook": "BABY TG IS ALREADY GAMING",
+      "viral_score": 3.8,
+      "factors": {
+        "hook": 4,
+        "reaction": 3,
+        "clarity": 5,
+        "emotion": 4,
+        "share": 3
+      },
+      "fallback": true,
+      "summary": "TypicalGamer says babies aren't born with moustaches, then reveals he is on baby TG's Fortnite account.",
+      "judged_by": "Claude (viral 3.8/10 = hook 4, reaction 3, clarity 5, emotion 4, share 3, confidence 0.45)",
+      "written_by": "claude",
+      "liked": false
     }
   ],
   "used_clips": [
@@ -6167,7 +6203,8 @@
     "AuspiciousSpikyCiderDendiFace-3iJUHGTFJ1yDm5aR",
     "VenomousCuteSamosaDancingBaby-CSgpqq3M7PB6yR2h",
     "SpinelessAmericanNoodleOneHand-YggepuD6nyUOtO_8",
-    "HandsomeIgnorantCoyoteEagleEye-XNz35qJLlmkWJcBZ"
+    "HandsomeIgnorantCoyoteEagleEye-XNz35qJLlmkWJcBZ",
+    "SquareColdOkapiTheThing-Be30ZzvRR2tghDbb"
   ],
   "rejected": [
     {
@@ -6969,6 +7006,24 @@
       "score": 5.2,
       "why": "Relatable blank on Coldplay, but quiet reaction and slow middle.",
       "clip_title": "ohnepixel coldplay",
+      "day": "2027-01-02"
+    },
+    {
+      "streamer": "TypicalGamer",
+      "moment": "2970901886",
+      "t": 15628.37,
+      "score": 4.4,
+      "why": "Clear photo-to-character visual, but mild reaction and soft payoff.",
+      "clip_title": "twins",
+      "day": "2027-01-02"
+    },
+    {
+      "streamer": "TypicalGamer",
+      "moment": "2973401411",
+      "t": 5224.26,
+      "score": 4.4,
+      "why": "Clear fail and tree excuse, but a calm reaction",
+      "clip_title": "dutchies",
       "day": "2027-01-02"
     }
   ]
