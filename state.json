@@ -452,7 +452,8 @@
       3843.6
     ],
     "2971825540": [
-      2987.0
+      2987.0,
+      13766.0
     ],
     "2970590878": [
       7904.0
@@ -5955,6 +5956,40 @@
       "judged_by": "Claude (viral 3.8/10 = hook 4, reaction 3, clarity 5, emotion 4, share 3, confidence 0.45)",
       "written_by": "claude",
       "liked": false
+    },
+    {
+      "streamer": "CaseOh",
+      "moment": "2971825540",
+      "t": 13766.0,
+      "score": 1921,
+      "viral": 0.3107,
+      "source": "clips",
+      "video_id": "MmAvxNOaImo",
+      "title": "CaseOh's boss says it's fine, then takes 3 months of pay \ud83d\udc80",
+      "clip_title": "help",
+      "clip_ids": [
+        "BenevolentShortCrocodileTooSpicy-ZQr_n2Q7x3Any2un",
+        "OutstandingFrozenHeronHeyGirl-ThMkNWR_bbEMcEKm"
+      ],
+      "day": "2027-01-02",
+      "at": "2027-01-02T21:00:13+00:00",
+      "slot": "2027-01-02T21:00:00+00:00",
+      "quota_day": "2027-01-02",
+      "layout": "split",
+      "hook": "TELLING THE BOSS IT'S GONE",
+      "viral_score": 6.0,
+      "factors": {
+        "hook": 7,
+        "reaction": 6,
+        "clarity": 6,
+        "emotion": 6,
+        "share": 5
+      },
+      "fallback": false,
+      "summary": "CaseOh admits in-game that the item was stolen, acting as if he got shot, then the boss makes him work three months unpaid and he protests.",
+      "judged_by": "Claude (viral 6.0/10 = hook 7, reaction 6, clarity 6, emotion 6, share 5, confidence 0.62)",
+      "written_by": "claude",
+      "liked": false
     }
   ],
   "used_clips": [
@@ -6204,7 +6239,9 @@
     "VenomousCuteSamosaDancingBaby-CSgpqq3M7PB6yR2h",
     "SpinelessAmericanNoodleOneHand-YggepuD6nyUOtO_8",
     "HandsomeIgnorantCoyoteEagleEye-XNz35qJLlmkWJcBZ",
-    "SquareColdOkapiTheThing-Be30ZzvRR2tghDbb"
+    "SquareColdOkapiTheThing-Be30ZzvRR2tghDbb",
+    "BenevolentShortCrocodileTooSpicy-ZQr_n2Q7x3Any2un",
+    "OutstandingFrozenHeronHeyGirl-ThMkNWR_bbEMcEKm"
   ],
   "rejected": [
     {
