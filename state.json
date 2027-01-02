@@ -159,7 +159,8 @@
     ],
     "2945234870": [
       1915.84,
-      9867.85
+      9867.85,
+      23534.54
     ],
     "2944459037": [
       5338.0
@@ -5885,6 +5886,39 @@
       "judged_by": "Claude (viral 6.6/10 = hook 6, reaction 7, clarity 7, emotion 7, share 6, confidence 0.75)",
       "written_by": "claude",
       "liked": false
+    },
+    {
+      "streamer": "ohnepixel",
+      "moment": "2945234870",
+      "t": 23534.54,
+      "score": 500,
+      "viral": 0.2797,
+      "source": "clips",
+      "video_id": "AOTonuELmFI",
+      "title": "ohnepixel blames his Bugatti: \"It's a boat!\" \ud83d\udea4",
+      "clip_title": "bugatti p2",
+      "clip_ids": [
+        "HandsomeIgnorantCoyoteEagleEye-XNz35qJLlmkWJcBZ"
+      ],
+      "day": "2027-01-02",
+      "at": "2027-01-02T15:00:02+00:00",
+      "slot": "2027-01-02T15:00:00+00:00",
+      "quota_day": "2027-01-02",
+      "layout": "split",
+      "hook": "IS IT THE CAR OR HIM?",
+      "viral_score": 5.6,
+      "factors": {
+        "hook": 6,
+        "reaction": 5,
+        "clarity": 7,
+        "emotion": 5,
+        "share": 5
+      },
+      "fallback": true,
+      "summary": "ohnepixel complains that his GTA 6 Bugatti is impossible to drive and a boat, then keeps crashing it all the way into a gated lot.",
+      "judged_by": "Claude (viral 5.6/10 = hook 6, reaction 5, clarity 7, emotion 5, share 5, confidence 0.55)",
+      "written_by": "claude",
+      "liked": true
     }
   ],
   "used_clips": [
@@ -6132,7 +6166,8 @@
     "RefinedCulturedHareBCWarrior-Pe8tipWh2VOmUIxp",
     "AuspiciousSpikyCiderDendiFace-3iJUHGTFJ1yDm5aR",
     "VenomousCuteSamosaDancingBaby-CSgpqq3M7PB6yR2h",
-    "SpinelessAmericanNoodleOneHand-YggepuD6nyUOtO_8"
+    "SpinelessAmericanNoodleOneHand-YggepuD6nyUOtO_8",
+    "HandsomeIgnorantCoyoteEagleEye-XNz35qJLlmkWJcBZ"
   ],
   "rejected": [
     {
@@ -6917,6 +6952,24 @@
       "why": "Relatable mix-up with animated explaining, but mild payoff.",
       "clip_title": "kai cenat buying his viewer gift \ud83c\udf81\ud83e\udde7",
       "day": "2027-01-01"
+    },
+    {
+      "streamer": "ohnepixel",
+      "moment": "2944253931",
+      "t": 1897.65,
+      "score": 5.6,
+      "why": "Relatable brain freeze, arguable wording, but modest reaction.",
+      "clip_title": "s",
+      "day": "2027-01-02"
+    },
+    {
+      "streamer": "ohnepixel",
+      "moment": "2943252066",
+      "t": 3108.03,
+      "score": 5.2,
+      "why": "Relatable blank on Coldplay, but quiet reaction and slow middle.",
+      "clip_title": "ohnepixel coldplay",
+      "day": "2027-01-02"
     }
   ]
 }

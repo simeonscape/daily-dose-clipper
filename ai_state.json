@@ -36,7 +36,8 @@
   "2026-12-29": 17,
   "2026-12-30": 10,
   "2026-12-31": 12,
-  "2027-01-01": 8
+  "2027-01-01": 8,
+  "2027-01-02": 3
  },
  "cache": {
   "7e3d454baa45af0e073e": {
@@ -4469,6 +4470,101 @@
     "guest": "",
     "layout": "split"
    }
+  },
+  "124df2bae7474ee23190": {
+   "day": "2027-01-02",
+   "task": "edit",
+   "result": {
+    "start": 43,
+    "end": 68,
+    "peak": 50,
+    "what_happened": "ohnepixel complains that his GTA 6 Bugatti is impossible to drive and a boat, then keeps crashing it all the way into a gated lot.",
+    "confidence": 0.55,
+    "factors": {
+     "hook": 6,
+     "reaction": 5,
+     "clarity": 7,
+     "emotion": 5,
+     "share": 5
+    },
+    "why_score": "Clear complaint then crashes, but reaction stays fairly calm.",
+    "title": "ohnepixel blames his Bugatti: \"It's a boat!\" 🚤",
+    "hook": "IS IT THE CAR OR HIM?",
+    "about": "ohnepixel fights his Bugatti in GTA 6 and keeps hitting things.",
+    "first_comment": "Be honest: is it the car or the driver? 😭",
+    "key_words": [
+     "impossible",
+     "boat"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "split"
+   }
+  },
+  "46f8fac08de16e0e38e2": {
+   "day": "2027-01-02",
+   "task": "edit",
+   "result": {
+    "start": 94.3,
+    "end": 116.5,
+    "peak": 104.5,
+    "what_happened": "ohnepixel can't understand a simple trivia question, rages as the timer runs out, then gets it and blames the wording.",
+    "confidence": 0.62,
+    "factors": {
+     "hook": 6,
+     "reaction": 5,
+     "clarity": 7,
+     "emotion": 5,
+     "share": 5
+    },
+    "why_score": "Relatable brain freeze, arguable wording, but modest reaction.",
+    "title": "ohnepixel vs the most confusing question ever asked",
+    "hook": "DO YOU UNDERSTAND THIS QUESTION?",
+    "about": "ohnepixel's brain stalls on a smartphone trivia question while the timer runs out.",
+    "first_comment": "Was the question worded badly, or was it just him? 🤔",
+    "key_words": [
+     "understand",
+     "clock",
+     "reverse"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "split"
+   }
+  },
+  "99c37a66bbe969b3d554": {
+   "day": "2027-01-02",
+   "task": "edit",
+   "result": {
+    "start": 22,
+    "end": 59,
+    "peak": 40,
+    "what_happened": "ohnepixel struggles to name a single Coldplay song, tries random words, lands on Viva la Vida, then asks chat if they think less of him.",
+    "confidence": 0.5,
+    "factors": {
+     "hook": 5,
+     "reaction": 4,
+     "clarity": 7,
+     "emotion": 5,
+     "share": 5
+    },
+    "why_score": "Relatable blank on Coldplay, but quiet reaction and slow middle.",
+    "title": "ohnepixel has to name ONE Coldplay song 💀",
+    "hook": "NAME ONE COLDPLAY SONG",
+    "about": "ohnepixel blanks on Coldplay songs in a trivia game and starts guessing random words.",
+    "first_comment": "Which Coldplay song would you have typed without looking it up? 👀",
+    "key_words": [
+     "Viva",
+     "la",
+     "vida"
+    ],
+    "message": null,
+    "duo": false,
+    "guest": "",
+    "layout": "split"
+   }
   }
  },
  "templates": {
@@ -4595,5 +4691,5 @@
   "text": "- Pick a moment nameable in one concrete sentence: who did what, with what consequence. Skip generic clutches, jump scares, freezes or \"cooked\" moments.\n- Top priority: a self-contradiction, instant regret, denial after being called out, or ill-timed crash or fail.\n- Favor moments viewers will argue about: picking sides, hot takes, money dilemmas. These drive comments.\n- A recognizable name or big franchise involved (pro player, game creator, Marvel) is a plus only if something clearly happens. A costume or cameo alone is weak.\n- Jynxzi chess blunders, overconfidence and comebacks are strong candidates: show the boast or move, then the realization.\n- Judge all streamers on the moment; TypicalGamer and ohnepixel need no extra bar. Calm reactions can win when the subject is specific and recognizable.\n- Cut 18-29 s. Go over 30 s only if setup is essential; never over 45 s.\n- Open within 1 s on the claim, countdown or problem that sets up the payoff. No greetings or warm-up.\n- Prefer full-cam or split with a large face; pip needs a stronger moment; avoid gameplay-only.\n- End 1-3 s after the payoff. A stranger must understand it without context.",
   "learned": "Specific, instantly explainable events, like TypicalGamer denying the side he just picked (18,588 views), far outperform generic loud reactions."
  },
- "auth_ok": "2027-01-01T22:03:35+00:00"
+ "auth_ok": "2027-01-02T14:14:04+00:00"
 }
